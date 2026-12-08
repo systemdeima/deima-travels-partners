@@ -227,3 +227,80 @@ legend{font-size:13.5px;font-weight:700;color:var(--navy);margin-bottom:10px}
 .certbox img{display:block;max-width:100%;max-height:88vh;margin:0 auto}
 .certbox form{position:sticky;top:0;display:flex;justify-content:flex-end;padding:8px}
 .certbox .x{width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);color:#fff;font-size:18px;cursor:pointer}
+
+/* route map */
+.rmap{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px;padding:18px;align-items:start}
+@media(max-width:640px){.rmap{grid-template-columns:1fr}.mapbox{max-width:320px;margin:0 auto}}
+.mapbox{background:linear-gradient(180deg,#EAF4FE,#D7EAFC);border-radius:16px;padding:6px;overflow:hidden}
+.map{display:block;width:100%;height:auto}
+.map .isle{fill:#fff;stroke:#9CC3EC;stroke-width:1.4}
+.map .rt{fill:none;stroke:#1E5BD8;stroke-width:2.4;stroke-dasharray:6 5;stroke-linejoin:round}
+.map .m1{fill:#1E5BD8;stroke:#fff;stroke-width:2}
+.map .m0{fill:#071E4A;stroke:#7CC4FA;stroke-width:2.4}
+.map text{font-weight:700;font-family:'DM Sans',system-ui,sans-serif;fill:#0B2B6B;paint-order:stroke;stroke:#EEF6FE;stroke-linejoin:round}
+html[lang=ko] .map text{font-family:'Noto Sans KR',sans-serif}html[lang=ja] .map text{font-family:'Noto Sans JP',sans-serif}
+.rmap .route{padding:0}
+.mini{margin:18px 0 8px;font-size:15px;color:var(--navy)}
+
+/* season grid */
+.sea{margin-top:26px;padding:14px 16px}
+.sea .scroll{overflow-x:auto}
+.sea table{width:100%;min-width:620px;border-collapse:separate;border-spacing:4px;font-size:13px}
+.rmap .sea{margin-top:0;padding:0;box-shadow:none}.rmap .sea table{min-width:420px;font-size:12px}
+.sea th{font-weight:700;color:var(--soft);text-align:center;white-space:nowrap}
+.sea tbody th{text-align:left;color:var(--navy);padding-right:8px;font-size:13.5px}
+.sea td{height:30px;border-radius:7px;position:relative}
+.lv2{background:#1E5BD8}.lv1{background:#9CC8F5}.lv0{background:#E3EAF3;background-image:repeating-linear-gradient(135deg,transparent 0 5px,rgba(90,106,138,.18) 5px 7px)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:10px;font-size:13.5px;color:var(--soft)}
+.legend span{display:inline-flex;align-items:center;gap:7px}.legend i{display:inline-block;width:22px;height:14px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.snotes{margin:18px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.snotes li{background:#fff;border-radius:16px;padding:16px 18px;font-size:14.5px;color:#2C3D63;box-shadow:0 1px 0 var(--line)}
+
+/* travel info */
+.trv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:28px}
+.trv .card{padding:24px}
+.trv .ib{display:inline-flex;width:46px;height:46px;border-radius:14px;background:#E6F0FC;color:var(--blue);align-items:center;justify-content:center}
+.trv .k{margin:14px 0 0;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--blue)}
+.trv h3{margin:4px 0 8px;font-size:19px;color:var(--navy)}
+.trv p:last-child{margin:0;font-size:15px;color:var(--soft)}
+
+/* calculator */
+.calc{padding:22px}
+.calc h3{margin:0 0 14px;font-size:18px;color:var(--navy)}
+.crow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;font-size:14.5px;font-weight:700;color:var(--navy)}
+.step{display:flex;align-items:center;border:1.5px solid #D3E2F4;border-radius:999px;overflow:hidden}
+.step button{width:44px;height:44px;border:0;background:#F0F6FD;color:var(--navy);font-size:20px;cursor:pointer}
+.step input{width:56px;height:44px;border:0;text-align:center;font:inherit;font-size:17px;font-weight:700;color:var(--navy);-moz-appearance:textfield}
+.step input::-webkit-inner-spin-button{-webkit-appearance:none}
+.calc select{font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid #D3E2F4;border-radius:12px;background:#F7FAFE;color:var(--navy);min-height:44px}
+.cres{margin:6px 0 0;border-top:1px solid #E4EDF8;padding-top:10px;display:grid;gap:6px}
+.cres div{display:flex;justify-content:space-between;gap:10px;font-size:14.5px}
+.cres dt{color:var(--soft)}.cres dd{margin:0;font-weight:700;color:var(--navy);white-space:nowrap}
+.cres .tot{border-top:1px dashed #C9DBF2;padding-top:8px;margin-top:2px}.cres .tot dd{font-size:20px;color:var(--blue)}
+.cnote{margin:10px 0 0;font-size:12.5px;color:var(--soft)}
+
+/* share + footer QR */
+.share{display:flex;gap:14px;align-items:center;padding:16px}
+.share img{width:110px;height:110px;flex:none;border-radius:10px;border:1px solid #E4EDF8}
+.share h3{margin:0;font-size:16px;color:var(--navy)}.share p{margin:4px 0 6px;font-size:13.5px;color:var(--soft)}.share a{font-size:13.5px;font-weight:700}
+#printBtn{width:100%}
+.fqr{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.fqr img{width:104px;height:104px;border-radius:10px;background:#fff}
+.fqr p{margin:0!important;font-size:13px;line-height:1.4!important}
+
+/* print: clean, contact-free tour sheet */
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;font-size:11pt}
+  .top,.ft,.noprint,.more,.dark,.crumb button,.calc .step button{display:none!important}
+  .thero{padding:0}.thero .box{height:210px;border-radius:12px}
+  .facts{margin-top:10px;box-shadow:none;border:1px solid #DCE8F6}
+  .tlay{display:block;padding-top:18px}
+  .side{position:static;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px;break-inside:avoid}
+  .price{background:#fff;color:var(--navy);border:2px solid var(--navy)}.price p{color:var(--soft)}
+  .card{box-shadow:none;border:1px solid #DCE8F6}
+  .days li,.ie .card,.rmap,.htab{break-inside:avoid}
+  .lv2,.lv1,.lv0,.mapbox{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:inherit;text-decoration:none}
+}

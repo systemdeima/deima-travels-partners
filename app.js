@@ -6,7 +6,7 @@ const IX = { en: 0, ko: 1, ja: 2 };
 /* Interface text: [English, Korean, Japanese] */
 const S = {
   home: ['Home', '홈', 'ホーム'], tours: ['Tours', '투어 상품', 'ツアー'], compare: ['Compare', '투어 비교', 'ツアー比較'],
-  services: ['Services', '서비스', 'サービス'], licences: ['Licences', '인가', '認可'], how: ['How it works', '진행 절차', 'ご利用の流れ'], 
+  services: ['Services', '서비스', 'サービス'], licences: ['Licences', '인가', '認可'], seasonNav: ['When to go', '여행 시기', '旅行時期'], travelNav: ['Getting there', '가는 방법', 'アクセス'], how: ['How it works', '진행 절차', 'ご利用の流れ'], 
   heroEy: ['B2B · for travel agencies & tour operators', 'B2B · 해외 여행사와 투어 운영사 전용', 'B2B · 海外の旅行会社・ツアーオペレーターの皆さまへ'],
   heroA: ['Your ground partner in', '스리랑카 현지,', 'スリランカの'],
   heroB: ['Sri Lanka', '믿을 수 있는 지상 파트너', '現地パートナーとして。'],
@@ -48,6 +48,33 @@ const S = {
   kgTour: ['Add a professional Korean-speaking guide to this tour.', '이 투어에 한국어 전문 가이드를 추가할 수 있습니다.', 'このツアーにプロの韓国語ガイドを追加できます。'],
   licEy: ['Our credentials', '인가 현황', '認可・登録'], licH: ['Licensed and registered', '정식 인가 및 등록', '正式な認可と登録'],
   licView: ['View certificate', '증명서 보기', '証明書を見る'], close: ['Close', '닫기', '閉じる'], holder: ['Holder', '명의', '名義'],
+  seaEy: ['When to go', '여행 시기', '旅行時期'], seaH: ['Best time to travel', '여행하기 좋은 시기', 'ベストシーズン'],
+  months: [['Jan', '1월', '1月'], ['Feb', '2월', '2月'], ['Mar', '3월', '3月'], ['Apr', '4월', '4月'], ['May', '5월', '5月'], ['Jun', '6월', '6月'], ['Jul', '7월', '7月'], ['Aug', '8월', '8月'], ['Sep', '9월', '9月'], ['Oct', '10월', '10月'], ['Nov', '11월', '11月'], ['Dec', '12월', '12月']],
+  lvl: [['Rainy spells', '비가 잦음', '雨が多い時期'], ['Good', '좋음', '良好'], ['Best', '최적', 'ベスト']],
+  seaNotes: [
+    ['May–September: the south-west monsoon brings rain and rough seas to the west and south coasts, while the Cultural Triangle stays mostly dry.', '5–9월: 남서 몬순으로 서부·남부 해안에 비가 오고 파도가 높습니다. 문화 삼각지대는 대체로 건조합니다.', '5〜9月：南西モンスーンにより西・南海岸は雨が多く、波も高くなります。文化三角地帯は比較的乾燥しています。'],
+    ['October–November: inter-monsoon showers across the island, usually in the afternoon.', '10–11월: 몬순 사이 기간으로 섬 전역에 주로 오후에 소나기가 내립니다.', '10〜11月：モンスーンの切り替え期で、島全体で主に午後にスコールがあります。'],
+    ['December–April: the main season for the west and south coasts and the hill country. Whales are seen off Mirissa roughly from November to April.', '12–4월: 서부·남부 해안과 고원 지대의 성수기입니다. 미리사 고래 관찰은 대략 11월부터 4월까지입니다.', '12〜4月：西・南海岸と高原地帯のベストシーズン。ミリッサ沖のクジラは概ね11月〜4月に見られます。']
+  ],
+  seaNote: ['General climate guidance; weather varies from year to year.', '일반적인 기후 안내이며 해마다 날씨는 다를 수 있습니다.', '一般的な気候の目安です。天候は年によって異なります。'],
+  trvEy: ['For Korean and Japanese travellers', '한국·일본 여행객을 위한 안내', '韓国・日本からの旅行者へ'], trvH: ['Getting to Sri Lanka', '스리랑카 가는 방법', 'スリランカへのアクセス'],
+  trv: [
+    [['Free tourist visa (ETA)', '무료 관광 비자 (ETA)', '無料の観光ビザ（ETA）'], ['Since 25 May 2026, citizens of South Korea and Japan get a free tourist visa through Sri Lanka’s online ETA system. Apply before travelling. It is valid for 30 days with double entry and can be extended for a fee.', '2026년 5월 25일부터 한국과 일본 국민은 스리랑카 온라인 ETA 시스템으로 무료 관광 비자를 받을 수 있습니다. 출발 전에 신청해야 하며, 30일간 유효하고 2회 입국이 가능합니다. 유료로 연장할 수 있습니다.', '2026年5月25日から、韓国・日本国籍の方はスリランカのオンラインETAで無料の観光ビザを取得できます。渡航前に申請が必要で、有効期間は30日、2回入国が可能。有料で延長できます。'], 'eta.gov.lk'],
+    [['From Seoul', '서울 출발', 'ソウルから'], ['Non-stop from Incheon (ICN) to Colombo (CMB) on SriLankan Airlines, also sold as a Korean Air codeshare. About 8 h 40 min, a few flights a week.', '스리랑카항공의 인천(ICN)–콜롬보(CMB) 직항으로, 대한항공 공동운항편으로도 판매됩니다. 약 8시간 40분, 주 몇 회 운항합니다.', 'スリランカ航空の仁川（ICN）〜コロンボ（CMB）直行便。大韓航空のコードシェア便としても販売されています。所要約8時間40分、週数便。'], 'ICN → CMB'],
+    [['From Tokyo', '도쿄 출발', '東京から'], ['Non-stop from Narita (NRT) to Colombo (CMB) on SriLankan Airlines. About 9 h 15 min, around four flights a week.', '스리랑카항공의 나리타(NRT)–콜롬보(CMB) 직항. 약 9시간 15분, 주 4회 안팎 운항합니다.', 'スリランカ航空の成田（NRT）〜コロンボ（CMB）直行便。所要約9時間15分、週4便程度。'], 'NRT → CMB']
+  ],
+  trvNote: ['Flight schedules change by season; check current timetables with the airline.', '운항 일정은 시즌별로 바뀌니 항공사에서 최신 시간표를 확인하세요.', '運航スケジュールは季節により変わります。最新の時刻表は航空会社でご確認ください。'],
+  calH: ['Price estimate', '요금 계산', '料金シミュレーション'], calPax: ['Travellers', '인원', '人数'], calGuide: ['Korean guide days', '한국어 가이드 일수', '韓国語ガイド日数'],
+  calTour: ['Tour', '투어', 'ツアー'], calGd: ['Korean guide', '한국어 가이드', '韓国語ガイド'], calTotal: ['Estimated total', '예상 합계', '合計（目安）'], calPP: ['Per person', '1인당', 'お一人様あたり'],
+  calNote: ['Estimate from the published rate, sharing double or twin rooms. Single rooms, children and large groups are priced separately.', '공시 요금(2인 1실) 기준 예상 금액입니다. 1인실, 아동, 대규모 단체는 별도 요금입니다.', '公示料金（2名1室）に基づく目安です。1名1室、お子さま、大人数の団体は別料金です。'],
+  none: ['None', '없음', 'なし'], daysU: ['days', '일', '日'], fewer: ['Fewer', '줄이기', '減らす'], more: ['More', '늘리기', '増やす'],
+  routeNote: ['Straight lines between overnight stops, not road routes.', '숙박지를 직선으로 연결한 그림이며 실제 도로 경로가 아닙니다.', '宿泊地を直線で結んだ図で、実際の道路ルートではありません。'],
+  mapAlt: ['Map of Sri Lanka showing this tour’s overnight stops', '이 투어의 숙박지를 표시한 스리랑카 지도', 'このツアーの宿泊地を示したスリランカの地図'],
+  print: ['Print or save as PDF', '인쇄 / PDF 저장', '印刷・PDF保存'],
+  qrH: ['Share this tour', '이 투어 공유하기', 'このツアーを共有'],
+  qrP: ['Scan to open this tour page in English.', '스캔하면 이 투어 페이지가 한국어로 열립니다.', 'スキャンするとこのツアーページが日本語で開きます。'],
+  qrHome: ['Scan to open this site in English', '스캔하여 한국어 사이트 열기', 'スキャンで日本語サイトを開く'],
+  qrDl: ['Download QR code', 'QR 코드 다운로드', 'QRコードをダウンロード'],
   fTag: ['Your Journey, Our Expertise', 'Your Journey, Our Expertise', 'Your Journey, Our Expertise'],
   /* tour page */
   fDur: ['Duration', '기간', '期間'], fDurV: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
@@ -85,6 +112,8 @@ const icon = {
   car: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h2l1-5h12l1 5h2M6 17v2M18 17v2M7 12l1.5-4h7L17 12"/></g></svg>',
   ppl: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.8-3.5 3.2-5 6-5s5.2 1.5 6 5M15 15c3 0 5 1.5 6 5"/></g></svg>',
   talk: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></g></svg>',
+  doc2: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></g></svg>',
+  printer: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7z"/></g></svg>',
   plane: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/></svg>',
   doc: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:28px;height:28px"><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></g></svg>'
 };
@@ -107,7 +136,7 @@ function vHome() {
   const svc = S.svc.map(([h, p], i) => `<div class="card"><span class="ib">${svcIc[i]}</span><h3 class="bb">${T(h)}</h3><p>${T(p)}</p></div>`).join('');
   return `
 <section class="hero"><div class="box">
-<img class="bg" src="img/hero-home.jpg" alt="" fetchpriority="high">
+<img class="bg" src="img/hero-home.webp" alt="" fetchpriority="high">
 <div class="veil"></div>
 <div class="w in">
 <div>
@@ -149,6 +178,19 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <p class="note">${T(S.cmpNote)}</p>
 </section>
 
+<section class="w" id="season" style="padding-top:clamp(64px,8vw,96px)">
+<p class="ey">${T(S.seaEy)}</p><h2 class="h2 bb">${T(S.seaH)}</h2>
+${seasonTable(D.tours)}
+<ul class="snotes">${S.seaNotes.map((n) => `<li>${T(n)}</li>`).join('')}</ul>
+<p class="note">${T(S.seaNote)}</p>
+</section>
+
+<section class="w" id="travel" style="padding-top:clamp(64px,8vw,96px)">
+<p class="ey">${T(S.trvEy)}</p><h2 class="h2 bb">${T(S.trvH)}</h2>
+<div class="trv">${S.trv.map(([h, p, k], i) => `<div class="card"><span class="ib">${i ? icon.plane : icon.doc2}</span><p class="k">${esc(k)}</p><h3>${T(h)}</h3><p>${T(p)}</p></div>`).join('')}</div>
+<p class="note">${T(S.trvNote)}</p>
+</section>
+
 <section class="w" id="services" style="padding-top:clamp(72px,9vw,110px);padding-bottom:clamp(72px,9vw,110px)">
 <div class="center"><p class="ey">${T(S.svcEy)}</p><h2 class="h2 bb">${T(S.svcA)} <span class="sc">${T(S.svcB)}</span></h2></div>
 <div class="svc">${svc}</div>
@@ -157,6 +199,59 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 
 `;
 }
+
+
+function seasonTable(list) {
+  const head = S.months.map((m) => `<th scope="col">${T(m)}</th>`).join('');
+  const rows = list.map((x) => `<tr><th scope="row">${T(x.theme)}</th>${D.season[x.id].map((v, i) => `<td class="lv${v}" title="${T(S.months[i])}: ${T(S.lvl[v])}"><span class="sr">${T(S.lvl[v])}</span></td>`).join('')}</tr>`).join('');
+  const legend = [2, 1, 0].map((v) => `<span><i class="lv${v}"></i>${T(S.lvl[v])}</span>`).join('');
+  return `<div class="sea card"><div class="scroll"><table><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table></div><div class="legend">${legend}</div></div>`;
+}
+
+function mapSvg(x) {
+  const pr = (lon, lat) => [(lon - 79.55) * 110, (9.95 - lat) * 110];
+  const stops = uniq(x.route);
+  const pts = stops.map((r) => pr(D.map.places[r][0], D.map.places[r][1]));
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  let x0 = Math.min(...xs) - 100, x1 = Math.max(...xs) + 135, y0 = Math.min(...ys) - 40, y1 = Math.max(...ys) + 40;
+  let w = x1 - x0, h = y1 - y0;
+  if (w / h < 0.9) { const nw = h * 0.9; x0 -= (nw - w) / 2; w = nw; } else if (w / h > 1.1) { const nh = w / 1.1; y0 -= (nh - h) / 2; h = nh; }
+  const k = w / 240;
+  const line = x.route.map((r) => pr(D.map.places[r][0], D.map.places[r][1]).map((v) => v.toFixed(1)).join(',')).join(' ');
+  const dots = stops.map((r, i) => {
+    const [, , anc, dx, dy] = (x.lbl && x.lbl[r]) ? [0, 0, ...x.lbl[r]] : D.map.places[r];
+    const [px, py] = pts[i];
+    const start = r === 'Colombo';
+    return `<g><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${((start ? 6.5 : 5) * k).toFixed(1)}" class="${start ? 'm0' : 'm1'}" style="stroke-width:${(2 * k).toFixed(1)}"/><text x="${(px + dx * k).toFixed(1)}" y="${(py + dy * k).toFixed(1)}" text-anchor="${anc}" style="font-size:${(12 * k).toFixed(1)}px;stroke-width:${(4 * k).toFixed(1)}px">${P(r)}</text></g>`;
+  }).join('');
+  return `<svg class="map" viewBox="${x0.toFixed(1)} ${y0.toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}" role="img" aria-label="${T(S.mapAlt)}"><path class="isle" d="${D.map.outline}" style="stroke-width:${(1.4 * k).toFixed(1)}"/><polyline class="rt" points="${line}" style="stroke-width:${(2.4 * k).toFixed(1)};stroke-dasharray:${(6 * k).toFixed(1)} ${(5 * k).toFixed(1)}"/>${dots}</svg>`;
+}
+
+function calcHtml(x) {
+  const opts = [0, 1, 2, 3, 4, 5, 6, 7].map((n) => `<option value="${n}" ${n === 0 ? 'selected' : ''}>${n ? n + ' ' + T(S.daysU) : T(S.none)}</option>`).join('');
+  return `<div class="card calc" data-price="${x.price}">
+<h3>${T(S.calH)}</h3>
+<div class="crow"><label for="pax">${T(S.calPax)}</label><div class="step"><button type="button" data-step="-1" aria-label="${T(S.fewer)}">−</button><input id="pax" type="number" inputmode="numeric" min="2" max="60" value="2"><button type="button" data-step="1" aria-label="${T(S.more)}">+</button></div></div>
+<div class="crow"><label for="gdays">${T(S.calGuide)}</label><select id="gdays">${opts}</select></div>
+<dl class="cres"><div><dt>${T(S.calTour)}</dt><dd id="cTour"></dd></div><div><dt>${T(S.calGd)}</dt><dd id="cGuide"></dd></div><div class="tot"><dt>${T(S.calTotal)}</dt><dd id="cTotal"></dd></div><div><dt>${T(S.calPP)}</dt><dd id="cPP"></dd></div></dl>
+<p class="cnote">${T(S.calNote)}</p></div>`;
+}
+function calcInit() {
+  const c = document.querySelector('.calc'); if (!c) return;
+  const price = +c.dataset.price, pax = c.querySelector('#pax'), gd = c.querySelector('#gdays');
+  const upd = () => {
+    let n = Math.round(+pax.value || 2); n = Math.max(2, Math.min(60, n));
+    const tour = price * n, guide = D.guideFee * (+gd.value), tot = tour + guide;
+    c.querySelector('#cTour').textContent = usd(tour);
+    c.querySelector('#cGuide').textContent = +gd.value ? usd(guide) : '—';
+    c.querySelector('#cTotal').textContent = usd(tot);
+    c.querySelector('#cPP').textContent = usd(Math.round(tot / n));
+  };
+  c.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => { pax.value = Math.max(2, Math.min(60, (+pax.value || 2) + +b.dataset.step)); upd(); }));
+  pax.addEventListener('input', upd); pax.addEventListener('change', () => { pax.value = Math.max(2, Math.min(60, Math.round(+pax.value || 2))); upd(); });
+  gd.addEventListener('change', upd); upd();
+}
+function qrName(v) { return (lang === 'en' ? '' : lang + '-') + v; }
 
 function uniq(a) { return a.filter((v, i) => a.indexOf(v) === i); }
 
@@ -182,7 +277,7 @@ function vTour(x) {
 <div>
 <p class="intro">${T(x.intro)}</p>
 <h2 class="h3 bb">${T(S.routeH)}</h2>
-<ol class="route card">${x.route.map((r) => `<li><span>${P(r)}</span></li>`).join('')}</ol>
+<div class="rmap card"><div class="mapbox">${mapSvg(x)}</div><div><ol class="route">${x.route.map((r) => `<li><span>${P(r)}</span></li>`).join('')}</ol><p class="note">${T(S.routeNote)}</p><h3 class="mini">${T(S.seaEy)}</h3>${seasonTable([x])}</div></div>
 <h2 class="h3 bb">${T(S.daysH)}</h2>
 <ol class="days">${days}</ol>
 <h2 class="h3 bb">${T(S.hotH)}</h2>
@@ -198,9 +293,12 @@ function vTour(x) {
 <aside class="side">
 <div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${x.price.toLocaleString('en-US')}</p><p>${T(S.rateNote)} · ${T(x.meals)}</p><p>${T(S.rateTerms)}</p>
 </div>
+${calcHtml(x)}
 <div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p></div>
 <div class="card" style="padding:22px;font-size:15px;color:#2C3D63"><b style="color:var(--navy)">${T(S.mine)}</b><p style="margin:6px 0 0">${T(S.mineP)}</p>
 </div>
+<div class="card share noprint"><img src="img/qr/${qrName('tour-' + x.id)}.png" alt="QR code" width="120" height="120"><div><h3>${T(S.qrH)}</h3><p>${T(S.qrP)}</p><a href="img/qr/${qrName('tour-' + x.id)}.png" download="Deima-${x.id}-${lang}-QR.png">${T(S.qrDl)}</a></div></div>
+<button class="btn ghost noprint" id="printBtn">${icon.printer} ${T(S.print)}</button>
 </aside>
 </div>
 <section class="dark"><div class="w" style="padding-top:56px;padding-bottom:64px">
@@ -216,6 +314,7 @@ function footer() {
 <div><img src="img/logo-white.png" alt="Deima Travels" width="499" height="160" style="height:54px;width:auto"><p>${T(S.fAbout)}</p></div>
 <div><b>${T(S.tours)}</b><p>${D.tours.map((x) => `<a href="#${pre()}tour-${x.id}" data-tour="${x.id}" style="color:rgba(255,255,255,.8);text-decoration:none">${T(x.theme)}</a>`).join('<br>')}</p></div>
 <div><b>${T(S.fLic)}</b><p>${T(S.fLic1)}<br>${T(S.fLic2)}<br>${T(S.fLic3)}</p></div>
+<div class="fqr"><img src="img/qr/${lang === 'en' ? 'home' : lang}.png" alt="QR code" width="104" height="104"><p>${T(S.qrHome)}</p></div>
 </div><div class="w bot">© ${new Date().getFullYear()} Deima Travels &amp; Tours · ${T(S.fTag)}</div>`;
 }
 
@@ -251,6 +350,7 @@ function render(scrollTop) {
   chrome();
   if (scrollTop) window.scrollTo(0, 0);
   if (view === 'home') carousel();
+  if (view.startsWith('tour-')) { calcInit(); const pb = document.getElementById('printBtn'); if (pb) pb.onclick = () => { try { window.print(); } catch (err) { /* printing blocked in this frame */ } }; }
 }
 function guess() {
   const n = (navigator.language || 'en').toLowerCase();
@@ -259,7 +359,7 @@ function guess() {
 
 function chrome() {
   const nav = document.getElementById('nav');
-  const items = [['home', S.home], ['licences', S.licences], ['tours', S.tours], ['compare', S.compare], ['services', S.services]];
+  const items = [['licences', S.licences], ['tours', S.tours], ['compare', S.compare], ['season', S.seasonNav], ['travel', S.travelNav], ['services', S.services]];
   nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }
