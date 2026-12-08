@@ -288,3 +288,16 @@ html[lang=ko] .map text{font-family:'Noto Sans KR',sans-serif}html[lang=ja] .map
   .mapbox{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   a{color:inherit;text-decoration:none}
 }
+
+/* contact */
+.ctin{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center;padding-top:clamp(56px,7vw,80px);padding-bottom:clamp(56px,7vw,80px)}
+@media(max-width:900px){.ctin{grid-template-columns:1fr}}
+.ctl{margin:12px 0 0;font-size:17px;color:rgba(255,255,255,.88);max-width:480px}
+.ctc{display:grid;gap:12px}
+.ct{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:16px 18px;color:#fff;text-decoration:none}
+a.ct:hover{background:rgba(255,255,255,.2);color:#fff}
+.ct .ib{flex:none;width:44px;height:44px;border-radius:12px;background:#fff;color:var(--blue);display:flex;align-items:center;justify-content:center}
+.ct small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:#9CCBFB;text-transform:uppercase}
+.ct b{display:block;font-size:16.5px;line-height:1.5;overflow-wrap:anywhere}.ct b a{color:#fff;text-decoration:none}.ct b a:hover{text-decoration:underline}
+.tct{margin:12px 0 0;font-size:14px;line-height:1.8}
+.tct a{font-weight:700;white-space:nowrap}

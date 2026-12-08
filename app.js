@@ -66,6 +66,12 @@ const S = {
   qrP: ['Scan to open this tour page in English.', '스캔하면 이 투어 페이지가 한국어로 열립니다.', 'スキャンするとこのツアーページが日本語で開きます。'],
   qrHome: ['Scan to open this site in English', '스캔하여 한국어 사이트 열기', 'スキャンで日本語サイトを開く'],
   qrDl: ['Download QR code', 'QR 코드 다운로드', 'QRコードをダウンロード'],
+  ctEy: ['Inbound partner desk', '인바운드 파트너 데스크', 'インバウンド パートナーデスク'],
+  ctA: ['Talk to', '스리랑카 투어 문의는', 'スリランカのご相談は'], ctB: ['our team', '저희 팀에게', '私たちのチームへ'],
+  ctLead: ['For rates, group quotes, Korean guides and custom itineraries, contact the partner desk in Colombo.', '요금, 단체 견적, 한국어 가이드, 맞춤 일정은 콜롬보의 파트너 데스크로 문의해 주세요.', '料金、団体のお見積もり、韓国語ガイド、オーダーメイドの行程は、コロンボのパートナーデスクへお問い合わせください。'],
+  ctMail: ['Email', '이메일', 'メール'], ctPhone: ['Phone', '전화', '電話'], ctAddr: ['Office', '사무소', 'オフィス'],
+  ctAddrV: ['No. 483 1/1 Galle Road, Colombo 03, Sri Lanka', 'No. 483 1/1 Galle Road, Colombo 03, Sri Lanka (스리랑카 콜롬보)', 'No. 483 1/1 Galle Road, Colombo 03, Sri Lanka（スリランカ・コロンボ）'],
+  ctNav: ['Contact', '문의', 'お問い合わせ'],
   fTag: ['Your Journey, Our Expertise', 'Your Journey, Our Expertise', 'Your Journey, Our Expertise'],
   /* tour page */
   fDur: ['Duration', '기간', '期間'], fDurV: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
@@ -105,6 +111,9 @@ const icon = {
   talk: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></g></svg>',
   doc2: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></g></svg>',
   printer: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7z"/></g></svg>',
+  mail: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 7 8.5-7"/></g></svg>',
+  phone: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>',
+  pin2: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></g></svg>',
   plane: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/></svg>',
   doc: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:28px;height:28px"><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></g></svg>'
 };
@@ -179,6 +188,15 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <div class="center"><p class="ey">${T(S.svcEy)}</p><h2 class="h2 bb">${T(S.svcA)} <span class="sc">${T(S.svcB)}</span></h2></div>
 <div class="svc">${svc}</div>
 </section>
+
+<section class="kit" id="contact"><img src="img/hero-beach.webp" alt="" loading="lazy"><div class="w ctin">
+<div class="cth"><p class="ey" style="color:#9CCBFB">${T(S.ctEy)}</p><h2 class="h2 bb" style="color:#fff">${T(S.ctA)} <span class="sc" style="color:#9CCBFB">${T(S.ctB)}</span></h2><p class="ctl">${T(S.ctLead)}</p></div>
+<div class="ctc">
+<a class="ct" href="mailto:inboundtravel@deimagroup.com"><span class="ib">${icon.mail}</span><span><small>${T(S.ctMail)}</small><b>inboundtravel@deimagroup.com</b></span></a>
+<div class="ct"><span class="ib">${icon.phone}</span><span><small>${T(S.ctPhone)}</small><b><a href="tel:+94112366966">+94 112 366 966</a><br><a href="tel:+94713321321">+94 713 321 321</a></b></span></div>
+<div class="ct"><span class="ib">${icon.pin2}</span><span><small>${T(S.ctAddr)}</small><b>${T(S.ctAddrV)}</b></span></div>
+</div>
+</div></section>
 <dialog id="certbox" class="certbox"><form method="dialog"><button class="x" aria-label="${T(S.close)}">✕</button></form><img id="certimg" alt=""></dialog>
 
 `;
@@ -273,7 +291,7 @@ function vTour(x) {
 ${calcHtml(x)}
 <div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p></div>
 <div class="card" style="padding:22px;font-size:15px;color:#2C3D63"><b style="color:var(--navy)">${T(S.mine)}</b><p style="margin:6px 0 0">${T(S.mineP)}</p>
-</div>
+<p class="tct"><a href="mailto:inboundtravel@deimagroup.com">inboundtravel@deimagroup.com</a><br><a href="tel:+94112366966">+94 112 366 966</a> · <a href="tel:+94713321321">+94 713 321 321</a></p></div>
 <div class="card share noprint"><img src="img/qr/${qrName('tour-' + x.id)}.png" alt="QR code" width="120" height="120"><div><h3>${T(S.qrH)}</h3><p>${T(S.qrP)}</p><a href="img/qr/${qrName('tour-' + x.id)}.png" download="Deima-${x.id}-${lang}-QR.png">${T(S.qrDl)}</a></div></div>
 <button class="btn ghost noprint" id="printBtn">${icon.printer} ${T(S.print)}</button>
 </aside>
@@ -291,6 +309,7 @@ function footer() {
 <div><img src="img/logo-white.png" alt="Deima Travels" width="499" height="160" style="height:54px;width:auto"><p>${T(S.fAbout)}</p></div>
 <div><b>${T(S.tours)}</b><p>${D.tours.map((x) => `<a href="#${pre()}tour-${x.id}" data-tour="${x.id}" style="color:rgba(255,255,255,.8);text-decoration:none">${T(x.theme)}</a>`).join('<br>')}</p></div>
 <div><b>${T(S.fLic)}</b><p>${T(S.fLic1)}<br>${T(S.fLic2)}<br>${T(S.fLic3)}</p></div>
+<div><b>${T(S.ctEy)}</b><p><a href="mailto:inboundtravel@deimagroup.com">inboundtravel@deimagroup.com</a><br><a href="tel:+94112366966" style="color:rgba(255,255,255,.8)">+94 112 366 966</a><br><a href="tel:+94713321321" style="color:rgba(255,255,255,.8)">+94 713 321 321</a><br>No. 483 1/1 Galle Road, Colombo 03</p></div>
 <div class="fqr"><img src="img/qr/${lang === 'en' ? 'home' : lang}.png" alt="QR code" width="104" height="104"><p>${T(S.qrHome)}</p></div>
 </div><div class="w bot">© ${new Date().getFullYear()} Deima Travels &amp; Tours · ${T(S.fTag)}</div>`;
 }
@@ -336,7 +355,7 @@ function guess() {
 
 function chrome() {
   const nav = document.getElementById('nav');
-  const items = [['licences', S.licences], ['tours', S.tours], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services]];
+  const items = [['licences', S.licences], ['tours', S.tours], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services], ['contact', S.ctNav]];
   nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }

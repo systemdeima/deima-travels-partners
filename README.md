@@ -1,6 +1,6 @@
 # Deima Travels · Partner information site (B2B)
 
-Information-only website showing Deima Travels' six signature Sri Lanka tours to overseas travel agencies and tour operators, in English, Korean and Japanese. It has no contact details or contact form.
+Information-only website showing Deima Travels' six signature Sri Lanka tours to overseas travel agencies and tour operators, in English, Korean and Japanese. It lists the partner desk contact details (no contact form).
 No build step: GitHub Pages serves the folder as it is.
 
 - `index.html`, `style.css`: page shell and design
