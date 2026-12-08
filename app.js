@@ -72,6 +72,9 @@ const S = {
   ctMail: ['Email', '이메일', 'メール'], ctPhone: ['Phone', '전화', '電話'], ctAddr: ['Office', '사무소', 'オフィス'],
   ctAddrV: ['No. 483 1/1 Galle Road, Colombo 03, Sri Lanka', 'No. 483 1/1 Galle Road, Colombo 03, Sri Lanka (스리랑카 콜롬보)', 'No. 483 1/1 Galle Road, Colombo 03, Sri Lanka（スリランカ・コロンボ）'],
   ctNav: ['Contact', '문의', 'お問い合わせ'],
+  galEy: ['Guest spotlight', '고객 스포트라이트', 'ゲストの思い出'], galA: ['Trips we have', '저희가 함께한', '私たちが届けた'], galB: ['made happen', '여행의 순간', '旅の思い出'],
+  galP: ['Real Deima guests from Korea, Japan and around the world. A new photo every few seconds.', '한국, 일본, 그리고 전 세계에서 온 실제 Deima 고객들입니다. 몇 초마다 새로운 사진이 나타납니다.', '韓国・日本をはじめ世界中から来た、実際のDeimaのお客さまです。数秒ごとに写真が切り替わります。'],
+  galPause: ['Pause slideshow', '슬라이드 멈춤', 'スライドを一時停止'], galPlay: ['Play slideshow', '슬라이드 재생', 'スライドを再生'], galNav: ['Gallery', '갤러리', 'ギャラリー'],
   fTag: ['Your Journey, Our Expertise', 'Your Journey, Our Expertise', 'Your Journey, Our Expertise'],
   /* tour page */
   fDur: ['Duration', '기간', '期間'], fDurV: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
@@ -167,6 +170,18 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <div class="tgrid">${cards}</div>
 </div></section>
 
+<section class="w" id="gallery" style="padding-top:clamp(64px,8vw,96px)"><div class="gal">
+<div class="gtxt">
+<p class="ey">${T(S.galEy)}</p>
+<h2 class="h2 bb">${T(S.galA)} <span class="sc">${T(S.galB)}</span></h2>
+<p class="gp">${T(S.galP)}</p>
+<div class="gbar"><i id="gbar"></i></div>
+<div class="gctl"><button id="gprev" aria-label="${T(S.prev)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M15 6l-6 6 6 6"/></svg></button><button id="gplay" aria-label="${T(S.galPause)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path id="gplayic" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="gnext" aria-label="${T(S.next)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 6l6 6-6 6"/></svg></button><span class="gnum"><b id="gnum">01</b> / ${String(D.gallery.length).padStart(2, '0')}</span></div>
+<div class="gstrip"><div id="gstrip">${D.gallery.map(([n], i) => `<span data-g="${i}"><img src="img/gallery/g${String(n).padStart(2, '0')}.webp" alt="" draggable="false" loading="lazy"></span>`).join('')}</div></div>
+</div>
+<div class="gbig nz" id="gbig" aria-live="off">${D.gallery.map(([n, c], i) => `<figure class="${i === 0 ? 'on' : ''}"><img src="img/gallery/g${String(n).padStart(2, '0')}.webp" alt="${T(c)}" draggable="false" ${i > 1 ? 'loading="lazy"' : ''}><figcaption>${T(c)}</figcaption></figure>`).join('')}</div>
+</div></section>
+
 <section class="w" id="korean-guides" style="padding-top:clamp(56px,7vw,80px)"><div class="kg">
 <div><p class="ey">${T(S.kgEy)}</p><h2 class="h2 bb">${T(S.kgH)}</h2><p class="kgp">${T(S.kgP)}</p></div>
 <div class="kgfee"><span class="ib">${icon.talk}</span><p class="amt"><small>USD</small>150</p><p>${T(S.kgFee)}</p></div>
@@ -245,6 +260,33 @@ function calcInit() {
   c.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => { pax.value = Math.max(2, Math.min(60, (+pax.value || 2) + +b.dataset.step)); upd(); }));
   pax.addEventListener('input', upd); pax.addEventListener('change', () => { pax.value = Math.max(2, Math.min(60, Math.round(+pax.value || 2))); upd(); });
   gd.addEventListener('change', upd); upd();
+}
+let galTimer = null;
+function galleryInit() {
+  const big = document.getElementById('gbig'); if (!big) return;
+  const figs = [...big.children], thumbs = [...document.querySelectorAll('#gstrip span')], n = figs.length;
+  const bar = document.getElementById('gbar'), num = document.getElementById('gnum'), strip = document.getElementById('gstrip');
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i = 0, playing = !reduce, hover = false;
+  const show = (k) => {
+    i = (k + n) % n;
+    figs.forEach((f, j) => f.classList.toggle('on', j === i));
+    thumbs.forEach((t, j) => t.classList.toggle('on', j === i));
+    num.textContent = String(i + 1).padStart(2, '0');
+    const t = thumbs[i]; strip.style.transform = `translateX(${-Math.max(0, t.offsetLeft - 8)}px)`;
+    bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = playing && !hover ? 'gbar 4s linear' : 'none';
+  };
+  const tick = () => { clearTimeout(galTimer); if (playing && !hover) galTimer = setTimeout(() => { show(i + 1); tick(); }, 4000); };
+  const setPlay = (p) => { playing = p; const b = document.getElementById('gplay'); b.setAttribute('aria-label', t(p ? S.galPause : S.galPlay)); document.getElementById('gplayic').setAttribute('d', p ? 'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z' : 'M8 5l11 7-11 7z'); show(i); tick(); };
+  document.getElementById('gprev').onclick = () => { show(i - 1); tick(); };
+  document.getElementById('gnext').onclick = () => { show(i + 1); tick(); };
+  document.getElementById('gplay').onclick = () => setPlay(!playing);
+  thumbs.forEach((th, j) => th.addEventListener('click', () => { show(j); tick(); }));
+  big.addEventListener('mouseenter', () => { hover = true; show(i); clearTimeout(galTimer); });
+  big.addEventListener('mouseleave', () => { hover = false; show(i); tick(); });
+  big.addEventListener('contextmenu', (e) => e.preventDefault());
+  document.getElementById('gallery').addEventListener('contextmenu', (e) => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+  setPlay(playing);
 }
 function qrName(v) { return (lang === 'en' ? '' : lang + '-') + v; }
 
@@ -345,7 +387,8 @@ function render(scrollTop) {
   document.getElementById('foot').innerHTML = footer();
   chrome();
   if (scrollTop) window.scrollTo(0, 0);
-  if (view === 'home') carousel();
+  clearTimeout(galTimer);
+  if (view === 'home') { carousel(); galleryInit(); }
   if (view.startsWith('tour-')) { calcInit(); const pb = document.getElementById('printBtn'); if (pb) pb.onclick = () => { try { window.print(); } catch (err) { /* printing blocked in this frame */ } }; }
 }
 function guess() {
@@ -355,7 +398,7 @@ function guess() {
 
 function chrome() {
   const nav = document.getElementById('nav');
-  const items = [['licences', S.licences], ['tours', S.tours], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services], ['contact', S.ctNav]];
+  const items = [['licences', S.licences], ['tours', S.tours], ['gallery', S.galNav], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services], ['contact', S.ctNav]];
   nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }

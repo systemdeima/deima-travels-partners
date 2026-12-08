@@ -301,3 +301,26 @@ a.ct:hover{background:rgba(255,255,255,.2);color:#fff}
 .ct b{display:block;font-size:16.5px;line-height:1.5;overflow-wrap:anywhere}.ct b a{color:#fff;text-decoration:none}.ct b a:hover{text-decoration:underline}
 .tct{margin:12px 0 0;font-size:14px;line-height:1.8}
 .tct a{font-weight:700;white-space:nowrap}
+
+/* customer gallery (spotlight) */
+.gal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:clamp(28px,5vw,70px);align-items:center;background:linear-gradient(180deg,#EAF4FE,#F3F8FD);border-radius:30px;padding:clamp(24px,4vw,56px)}
+@media(max-width:900px){.gal{grid-template-columns:1fr}.gbig{order:-1}}
+.gp{margin:14px 0 0;max-width:440px;font-size:17px;color:var(--soft)}
+.gbar{margin-top:30px;max-width:420px;height:4px;background:#D6E6F8;border-radius:4px;overflow:hidden}
+.gbar i{display:block;height:100%;background:var(--blue);transform-origin:left;transform:scaleX(0)}
+@keyframes gbar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.gctl{display:flex;align-items:center;gap:10px;margin-top:16px}
+.gctl button{width:44px;height:44px;border-radius:50%;border:1.5px solid #C9DBF2;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.gctl button:hover{border-color:var(--blue);color:var(--blue)}
+.gnum{margin-left:8px;font-family:'Bebas Neue',sans-serif;font-size:28px;color:#8AA4C8}.gnum b{font-weight:400;color:var(--navy);font-size:36px}
+.gstrip{margin-top:18px;max-width:480px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 75%,transparent);mask-image:linear-gradient(90deg,#000 75%,transparent)}
+#gstrip{display:flex;gap:10px;padding:5px 5px 5px 6px;transition:transform .6s ease}
+#gstrip span{flex:none;width:84px;height:84px;border-radius:14px;overflow:hidden;opacity:.5;cursor:pointer;transition:opacity .3s,box-shadow .3s}
+#gstrip span.on{opacity:1;box-shadow:0 0 0 3px var(--blue)}
+#gstrip img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none;user-select:none}
+.gbig{position:relative;width:100%;aspect-ratio:1;border-radius:28px;overflow:hidden;background:#0B2B6B;box-shadow:0 40px 70px -30px rgba(7,30,74,.7);-webkit-touch-callout:none;user-select:none}
+.gbig figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease}
+.gbig figure.on{opacity:1}
+.gbig img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none;user-select:none}
+.gbig figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 24px 18px;background:linear-gradient(0deg,rgba(7,30,74,.75),transparent);color:#fff;font:400 44px/1 Allura,cursive}
+html[lang=ko] .gbig figcaption,html[lang=ja] .gbig figcaption{font-family:inherit;font-size:24px;font-weight:700;line-height:1.2}
