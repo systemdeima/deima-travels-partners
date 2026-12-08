@@ -6,7 +6,7 @@ const IX = { en: 0, ko: 1, ja: 2 };
 /* Interface text: [English, Korean, Japanese] */
 const S = {
   home: ['Home', '홈', 'ホーム'], tours: ['Tours', '투어 상품', 'ツアー'], compare: ['Compare', '투어 비교', 'ツアー比較'],
-  services: ['Services', '서비스', 'サービス'], licences: ['Licences', '인가', '認可'], seasonNav: ['When to go', '여행 시기', '旅行時期'], travelNav: ['Getting there', '가는 방법', 'アクセス'], how: ['How it works', '진행 절차', 'ご利用の流れ'], 
+  services: ['Services', '서비스', 'サービス'], licences: ['Licences', '인가', '認可'], travelNav: ['Getting there', '가는 방법', 'アクセス'], how: ['How it works', '진행 절차', 'ご利用の流れ'], 
   heroEy: ['B2B · for travel agencies & tour operators', 'B2B · 해외 여행사와 투어 운영사 전용', 'B2B · 海外の旅行会社・ツアーオペレーターの皆さまへ'],
   heroA: ['Your ground partner in', '스리랑카 현지,', 'スリランカの'],
   heroB: ['Sri Lanka', '믿을 수 있는 지상 파트너', '現地パートナーとして。'],
@@ -48,15 +48,6 @@ const S = {
   kgTour: ['Add a professional Korean-speaking guide to this tour.', '이 투어에 한국어 전문 가이드를 추가할 수 있습니다.', 'このツアーにプロの韓国語ガイドを追加できます。'],
   licEy: ['Our credentials', '인가 현황', '認可・登録'], licH: ['Licensed and registered', '정식 인가 및 등록', '正式な認可と登録'],
   licView: ['View certificate', '증명서 보기', '証明書を見る'], close: ['Close', '닫기', '閉じる'], holder: ['Holder', '명의', '名義'],
-  seaEy: ['When to go', '여행 시기', '旅行時期'], seaH: ['Best time to travel', '여행하기 좋은 시기', 'ベストシーズン'],
-  months: [['Jan', '1월', '1月'], ['Feb', '2월', '2月'], ['Mar', '3월', '3月'], ['Apr', '4월', '4月'], ['May', '5월', '5月'], ['Jun', '6월', '6月'], ['Jul', '7월', '7月'], ['Aug', '8월', '8月'], ['Sep', '9월', '9月'], ['Oct', '10월', '10月'], ['Nov', '11월', '11月'], ['Dec', '12월', '12月']],
-  lvl: [['Rainy spells', '비가 잦음', '雨が多い時期'], ['Good', '좋음', '良好'], ['Best', '최적', 'ベスト']],
-  seaNotes: [
-    ['May–September: the south-west monsoon brings rain and rough seas to the west and south coasts, while the Cultural Triangle stays mostly dry.', '5–9월: 남서 몬순으로 서부·남부 해안에 비가 오고 파도가 높습니다. 문화 삼각지대는 대체로 건조합니다.', '5〜9月：南西モンスーンにより西・南海岸は雨が多く、波も高くなります。文化三角地帯は比較的乾燥しています。'],
-    ['October–November: inter-monsoon showers across the island, usually in the afternoon.', '10–11월: 몬순 사이 기간으로 섬 전역에 주로 오후에 소나기가 내립니다.', '10〜11月：モンスーンの切り替え期で、島全体で主に午後にスコールがあります。'],
-    ['December–April: the main season for the west and south coasts and the hill country. Whales are seen off Mirissa roughly from November to April.', '12–4월: 서부·남부 해안과 고원 지대의 성수기입니다. 미리사 고래 관찰은 대략 11월부터 4월까지입니다.', '12〜4月：西・南海岸と高原地帯のベストシーズン。ミリッサ沖のクジラは概ね11月〜4月に見られます。']
-  ],
-  seaNote: ['General climate guidance; weather varies from year to year.', '일반적인 기후 안내이며 해마다 날씨는 다를 수 있습니다.', '一般的な気候の目安です。天候は年によって異なります。'],
   trvEy: ['For Korean and Japanese travellers', '한국·일본 여행객을 위한 안내', '韓国・日本からの旅行者へ'], trvH: ['Getting to Sri Lanka', '스리랑카 가는 방법', 'スリランカへのアクセス'],
   trv: [
     [['Free tourist visa (ETA)', '무료 관광 비자 (ETA)', '無料の観光ビザ（ETA）'], ['Since 25 May 2026, citizens of South Korea and Japan get a free tourist visa through Sri Lanka’s online ETA system. Apply before travelling. It is valid for 30 days with double entry and can be extended for a fee.', '2026년 5월 25일부터 한국과 일본 국민은 스리랑카 온라인 ETA 시스템으로 무료 관광 비자를 받을 수 있습니다. 출발 전에 신청해야 하며, 30일간 유효하고 2회 입국이 가능합니다. 유료로 연장할 수 있습니다.', '2026年5月25日から、韓国・日本国籍の方はスリランカのオンラインETAで無料の観光ビザを取得できます。渡航前に申請が必要で、有効期間は30日、2回入国が可能。有料で延長できます。'], 'eta.gov.lk'],
@@ -178,13 +169,6 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <p class="note">${T(S.cmpNote)}</p>
 </section>
 
-<section class="w" id="season" style="padding-top:clamp(64px,8vw,96px)">
-<p class="ey">${T(S.seaEy)}</p><h2 class="h2 bb">${T(S.seaH)}</h2>
-${seasonTable(D.tours)}
-<ul class="snotes">${S.seaNotes.map((n) => `<li>${T(n)}</li>`).join('')}</ul>
-<p class="note">${T(S.seaNote)}</p>
-</section>
-
 <section class="w" id="travel" style="padding-top:clamp(64px,8vw,96px)">
 <p class="ey">${T(S.trvEy)}</p><h2 class="h2 bb">${T(S.trvH)}</h2>
 <div class="trv">${S.trv.map(([h, p, k], i) => `<div class="card"><span class="ib">${i ? icon.plane : icon.doc2}</span><p class="k">${esc(k)}</p><h3>${T(h)}</h3><p>${T(p)}</p></div>`).join('')}</div>
@@ -200,13 +184,6 @@ ${seasonTable(D.tours)}
 `;
 }
 
-
-function seasonTable(list) {
-  const head = S.months.map((m) => `<th scope="col">${T(m)}</th>`).join('');
-  const rows = list.map((x) => `<tr><th scope="row">${T(x.theme)}</th>${D.season[x.id].map((v, i) => `<td class="lv${v}" title="${T(S.months[i])}: ${T(S.lvl[v])}"><span class="sr">${T(S.lvl[v])}</span></td>`).join('')}</tr>`).join('');
-  const legend = [2, 1, 0].map((v) => `<span><i class="lv${v}"></i>${T(S.lvl[v])}</span>`).join('');
-  return `<div class="sea card"><div class="scroll"><table><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table></div><div class="legend">${legend}</div></div>`;
-}
 
 function mapSvg(x) {
   const pr = (lon, lat) => [(lon - 79.55) * 110, (9.95 - lat) * 110];
@@ -277,7 +254,7 @@ function vTour(x) {
 <div>
 <p class="intro">${T(x.intro)}</p>
 <h2 class="h3 bb">${T(S.routeH)}</h2>
-<div class="rmap card"><div class="mapbox">${mapSvg(x)}</div><div><ol class="route">${x.route.map((r) => `<li><span>${P(r)}</span></li>`).join('')}</ol><p class="note">${T(S.routeNote)}</p><h3 class="mini">${T(S.seaEy)}</h3>${seasonTable([x])}</div></div>
+<div class="rmap card"><div class="mapbox">${mapSvg(x)}</div><div><ol class="route">${x.route.map((r) => `<li><span>${P(r)}</span></li>`).join('')}</ol><p class="note">${T(S.routeNote)}</p></div></div>
 <h2 class="h3 bb">${T(S.daysH)}</h2>
 <ol class="days">${days}</ol>
 <h2 class="h3 bb">${T(S.hotH)}</h2>
@@ -359,7 +336,7 @@ function guess() {
 
 function chrome() {
   const nav = document.getElementById('nav');
-  const items = [['licences', S.licences], ['tours', S.tours], ['compare', S.compare], ['season', S.seasonNav], ['travel', S.travelNav], ['services', S.services]];
+  const items = [['licences', S.licences], ['tours', S.tours], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services]];
   nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }

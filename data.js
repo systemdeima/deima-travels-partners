@@ -15,15 +15,6 @@ window.DT = {
       'Southern Coast': [80.430, 5.970, 'middle', 0, 20], 'Tangalle': [80.797, 6.024, 'start', 8, 12], 'Yala Coast': [81.300, 6.280, 'start', 8, 4]
     }
   },
-  /* Month-by-month guide, Jan..Dec. 2 = best, 1 = good, 0 = rainy spells likely. General climate guidance. */
-  season: {
-    culture:   [2, 2, 2, 2, 1, 1, 1, 1, 1, 0, 0, 1],
-    tea:       [2, 2, 2, 2, 1, 1, 1, 1, 1, 0, 0, 1],
-    beach:     [2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 1, 2],
-    culinary:  [2, 2, 2, 2, 1, 1, 1, 1, 1, 0, 0, 1],
-    ayurveda:  [2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2],
-    adventure: [2, 2, 2, 2, 1, 1, 1, 1, 1, 0, 0, 1]
-  },
 
   places: {
     'Colombo': ['Colombo', '콜롬보', 'コロンボ'],
