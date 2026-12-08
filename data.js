@@ -1,0 +1,202 @@
+/* Deima Travels partner site: all tour content and interface text.
+   Every text is [English, Korean, Japanese]. Source: Deima Travels itinerary PDFs (6N/7D series). */
+window.DT = {
+  pdfs: true,
+  places: {
+    'Colombo': ['Colombo', '콜롬보', 'コロンボ'],
+    'Anuradhapura': ['Anuradhapura', '아누라다푸라', 'アヌラーダプラ'],
+    'Sigiriya': ['Sigiriya', '시기리야', 'シーギリヤ'],
+    'Dambulla': ['Dambulla', '담불라', 'ダンブッラ'],
+    'Kandy': ['Kandy', '캔디', 'キャンディ'],
+    'Matale': ['Matale', '마탈레', 'マータレー'],
+    'Nuwara Eliya': ['Nuwara Eliya', '누와라엘리야', 'ヌワラエリヤ'],
+    'Horton Plains': ['Horton Plains', '호튼 플레인스', 'ホートン・プレインズ'],
+    'Ella': ['Ella', '엘라', 'エッラ'],
+    'Haputale': ['Haputale', '하푸탈레', 'ハプタレー'],
+    'Mirissa': ['Mirissa', '미리사', 'ミリッサ'],
+    'Galle': ['Galle', '갈레', 'ゴール'],
+    'Bentota': ['Bentota', '벤토타', 'ベントタ'],
+    'Tangalle': ['Tangalle', '탕갈레', 'タンガッラ'],
+    'Yala Coast': ['Yala Coast', '얄라 해안', 'ヤーラ海岸'],
+    'Kitulgala': ['Kitulgala', '키툴갈라', 'キトゥルガラ'],
+    'Knuckles': ['Knuckles', '너클스', 'ナックルズ'],
+    'Southern Coast': ['Southern Coast', '남부 해안', '南海岸']
+  },
+
+  common: {
+    inc: [
+      ['6 nights in the listed hotels or similar, on the stated meal basis', '명시된 호텔 또는 동급 호텔 6박 (명시된 식사 조건)', '記載ホテルまたは同等クラスで6泊（記載の食事条件）'],
+      ['Luxury air-conditioned private vehicle', '에어컨 완비 고급 전용 차량', 'エアコン付き高級専用車'],
+      ['English-speaking chauffeur', '영어 가능 전용 기사', '英語を話す専属ドライバー'],
+      ['All current taxes', '현행 세금 일체', '現行の諸税'],
+      ['Parking and highway tolls', '주차비 및 고속도로 통행료', '駐車料金・高速道路料金']
+    ],
+    exc: [
+      ['Sri Lanka visa', '스리랑카 비자', 'スリランカのビザ'],
+      ['International airfare and airport taxes', '국제선 항공권 및 공항세', '国際航空券・空港税'],
+      ['Lunch and dinner unless stated in the itinerary', '일정에 명시되지 않은 점심·저녁 식사', '行程に記載のない昼食・夕食'],
+      ['Camera and video fees at monuments', '유적지 카메라·비디오 촬영료', '遺跡でのカメラ・ビデオ撮影料'],
+      ['Tips, laundry, bar and phone bills (tipping is expected)', '팁, 세탁, 바, 전화 요금 (팁은 관례입니다)', 'チップ、ランドリー、バー、電話代（チップは慣習です）'],
+      ['Changes in published taxes, and any other expense', '공시 세금 변동 및 기타 개인 경비', '公示税率の変更、その他の個人的費用']
+    ],
+    free: [
+      ['Welcome with orchid garlands on arrival', '도착 시 난초 화환 환영', '到着時の蘭の花輪でのお出迎え'],
+      ['Meet-and-assist at the airport', '공항 미팅 및 수속 지원', '空港でのお出迎えとサポート'],
+      ['500 ml mineral water per person per day', '1인 1일 생수 500ml 제공', 'お一人様1日500mlのミネラルウォーター']
+    ]
+  },
+
+  tours: [
+  {
+    id: 'culture', pdf: 'pdf/Deima-Cultural-Heritage-7D6N.pdf',
+    img: 'img/tour-culture.jpg', hero: 'img/hero-culture.jpg',
+    price: 1360, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Culture', '문화', '文化'],
+    name: ['Cultural Heritage Expedition', '문화유산 탐방', '文化遺産をめぐる旅'],
+    blurb: ['Ancient capitals, the Lion Rock, cave temples and the Temple of the Tooth, finishing in colonial Galle.', '고대 왕도, 사자 바위, 석굴 사원과 불치사를 지나 콜로니얼 도시 갈레까지.', '古都、シーギリヤ・ロック、石窟寺院、仏歯寺をめぐり、コロニアルな港町ゴールへ。'],
+    intro: ['Sri Lanka’s ancient capitals, sacred UNESCO World Heritage sites and architectural wonders in one week: from the sacred city of Anuradhapura to the rock fortress of Sigiriya, the cave temples of Dambulla, the Temple of the Tooth in Kandy, tea country and the colonial charm of Galle.', '스리랑카의 고대 왕도와 유네스코 세계유산, 건축의 걸작을 일주일에 담았습니다. 성스러운 도시 아누라다푸라에서 시기리야 바위 요새, 담불라 석굴 사원, 캔디의 불치사, 차 산지를 지나 갈레의 콜로니얼 풍경까지 이어집니다.', 'スリランカの古都、ユネスコ世界遺産、建築の傑作を1週間で。聖地アヌラーダプラからシーギリヤ・ロック、ダンブッラの石窟寺院、キャンディの仏歯寺、紅茶の高原を経て、ゴールのコロニアルな街並みへ。'],
+    pace: ['Moderate', '보통', '標準'], best: ['First-time visitors', '첫 방문객', '初めての方'],
+    key: ['5 UNESCO sites', '유네스코 유산 5곳', 'ユネスコ遺産5か所'],
+    route: ['Colombo', 'Anuradhapura', 'Sigiriya', 'Kandy', 'Nuwara Eliya', 'Mirissa', 'Colombo'],
+    moments: ['Sigiriya climb, Dambulla caves, Kandyan dance, Galle Fort', '시기리야 등반, 담불라 석굴, 캔디 전통 무용, 갈레 요새', 'シーギリヤ登頂、ダンブッラ石窟、キャンディアンダンス、ゴール旧市街'],
+    hotels: [['Anuradhapura', 'Rajarata Hotel'], ['Sigiriya', 'Camellia Resort & Spa'], ['Kandy', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Green City'], ['Mirissa', 'Mandara Resort'], ['Colombo', 'Cinnamon Lakeside']],
+    inc: [['Entrance fees: Anuradhapura, Sigiriya, Dambulla, Temple of the Tooth and Galle Fort', '입장료: 아누라다푸라, 시기리야, 담불라, 불치사, 갈레 요새', '入場料：アヌラーダプラ、シーギリヤ、ダンブッラ、仏歯寺、ゴール旧市街']],
+    exc: [],
+    days: [
+      [['Colombo → Anuradhapura', '콜롬보 → 아누라다푸라', 'コロンボ → アヌラーダプラ'], ['Drive to Sri Lanka’s first capital, with its towering stupas, ancient monasteries and the sacred Sri Maha Bodhi tree, then tour the ruins, reservoirs and carved stone pillars.', '스리랑카 최초의 왕도로 이동합니다. 거대한 불탑과 고대 사원, 성스러운 스리 마하 보디 나무를 만나고 유적과 저수지, 석주를 둘러봅니다.', 'スリランカ最初の都へ。巨大な仏塔や古代の僧院、聖なるスリー・マハー菩提樹を訪ね、遺跡や貯水池、石柱をめぐります。']],
+      [['Anuradhapura → Sigiriya', '아누라다푸라 → 시기리야', 'アヌラーダプラ → シーギリヤ'], ['Climb the 5th-century Sigiriya Rock Fortress: the painted maidens, the Mirror Wall, the Lion’s Paws and the palace ruins on the summit with 360° views.', '5세기 시기리야 바위 요새에 오릅니다. 미녀 벽화, 거울 벽, 사자의 발, 정상의 왕궁 터와 360도 전망을 즐깁니다.', '5世紀のシーギリヤ・ロックに登ります。美女のフレスコ画、ミラーウォール、獅子の足、頂上の宮殿跡と360度の眺望。']],
+      [['Sigiriya → Dambulla → Kandy', '시기리야 → 담불라 → 캔디', 'シーギリヤ → ダンブッラ → キャンディ'], ['The Dambulla Cave Temple, with over 150 Buddha statues, then the Temple of the Tooth Relic and an evening of Kandyan drumming and fire dancing.', '150개가 넘는 불상이 있는 담불라 석굴 사원을 거쳐 캔디의 불치사를 방문하고, 저녁에는 전통 북 공연과 불춤을 관람합니다.', '150体以上の仏像が並ぶダンブッラ石窟寺院を経て仏歯寺へ。夜はキャンディの太鼓と火の舞を鑑賞します。']],
+      [['Kandy → Nuwara Eliya', '캔디 → 누와라엘리야', 'キャンディ → ヌワラエリヤ'], ['Kandy’s markets or the Peradeniya Botanical Gardens, then up past waterfalls to a working tea factory and cool “Little England”.', '캔디 시장이나 페라데니야 식물원을 둘러본 뒤, 폭포를 지나 차 공장을 방문하고 서늘한 ‘리틀 잉글랜드’에 도착합니다.', 'キャンディの市場やペラデニヤ植物園の後、滝を眺めながら紅茶工場へ。涼しい「リトル・イングランド」に到着します。']],
+      [['Nuwara Eliya → Galle → Mirissa', '누와라엘리야 → 갈레 → 미리사', 'ヌワラエリヤ → ゴール → ミリッサ'], ['Down to the south coast for an afternoon in UNESCO-listed Galle Fort: ramparts, cobbled streets, the lighthouse and the stilt fishermen.', '남부 해안으로 내려가 유네스코 유산 갈레 요새에서 성벽, 돌길, 등대와 장대 낚시꾼을 만납니다.', '南海岸へ下り、世界遺産ゴール旧市街を散策。城壁、石畳、灯台、伝統の竿釣り漁を見学します。']],
+      [['Mirissa → Colombo', '미리사 → 콜롬보', 'ミリッサ → コロンボ'], ['A slow morning on the coast, then a Colombo city tour: the Fort district, Pettah bazaar, Galle Face Green and Independence Square.', '해변에서 여유로운 아침을 보낸 뒤 콜롬보 시내 관광: 포트 지구, 페타 시장, 골페이스 그린, 독립 광장.', '海辺でゆっくり過ごした後、コロンボ市内観光。フォート地区、ペター・バザール、ゴール・フェイス・グリーン、独立記念広場。']],
+      [['Colombo → departure', '콜롬보 → 출국', 'コロンボ → 出国'], ['A relaxed morning, then transfer to Bandaranaike International Airport.', '여유로운 아침 후 반다라나이케 국제공항으로 이동합니다.', 'ゆったりした朝の後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  },
+  {
+    id: 'tea', pdf: 'pdf/Deima-Ceylon-Tea-Country-7D6N.pdf',
+    img: 'img/tour-tea.jpg', hero: 'img/hero-tea.jpg',
+    price: 1570, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Tea country', '티 컨트리', '紅茶の里'],
+    name: ['Ceylon Tea Country Expedition', '실론 티 컨트리', 'セイロンティーの里'],
+    blurb: ['Tea factories, colonial high tea, the scenic train to Ella and Lipton’s Seat.', '홍차 공장, 콜로니얼 하이티, 엘라행 산악 열차와 립톤 시트.', '紅茶工場、コロニアルなハイティー、エッラへの絶景列車とリプトンズ・シート。'],
+    intro: ['The heritage, misty landscapes and refined traditions of world-famous Ceylon tea: from Kandy, the cradle of tea, to the colonial hill station of Nuwara Eliya, the tea valleys of Ella and the plantations of Haputale, with tasting masterclasses and the famous highland train.', '세계적인 실론 티의 역사와 안개 낀 풍경, 품격 있는 전통을 만나는 여정입니다. 차의 발상지 캔디에서 콜로니얼 고원 도시 누와라엘리야, 엘라의 차 계곡, 하푸탈레의 다원까지 테이스팅 클래스와 유명한 산악 열차를 함께합니다.', '世界に名高いセイロンティーの歴史と、霧に包まれた景色、洗練された伝統をたどる旅。紅茶発祥の地キャンディから、コロニアルな高原の町ヌワラエリヤ、エッラの茶畑の谷、ハプタレーの農園へ。テイスティング講座と名物の高原列車も。'],
+    pace: ['Easy to moderate', '쉬움~보통', 'やさしい〜標準'], best: ['Couples and slow travellers', '커플, 여유로운 여행객', 'ご夫婦・ゆったり旅派'],
+    key: ['Scenic train ride', '산악 열차 탑승', '絶景列車に乗車'],
+    route: ['Colombo', 'Kandy', 'Nuwara Eliya', 'Ella', 'Haputale', 'Colombo'],
+    moments: ['Tea tasting, World’s End, Nanu Oya–Ella train, Nine Arches Bridge', '홍차 테이스팅, 월즈 엔드, 나누오야–엘라 열차, 나인 아치 브리지', '紅茶テイスティング、ワールズエンド、ナヌオヤ〜エッラ列車、ナインアーチ橋'],
+    hotels: [['Kandy', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Green City'], ['Nuwara Eliya', 'Araliya Green City'], ['Ella', 'MOI Ella by DBI'], ['Ella', 'MOI Ella by DBI'], ['Colombo', 'Cinnamon Lakeside']],
+    inc: [['Reserved seats on the scenic train, Nanu Oya to Ella', '나누오야–엘라 산악 열차 지정석', 'ナヌオヤ〜エッラ間の絶景列車 指定席'], ['Entrance fees and guided tours: Ceylon Tea Museum or tea factory, Horton Plains and Lipton’s Seat', '입장료 및 가이드 투어: 실론 티 박물관 또는 차 공장, 호튼 플레인스, 립톤 시트', '入場料・ガイド付き見学：セイロン紅茶博物館または紅茶工場、ホートン・プレインズ、リプトンズ・シート']],
+    exc: [['Colonial high tea, if not pre-booked', '사전 예약하지 않은 콜로니얼 하이티', '事前予約のないコロニアル・ハイティー']],
+    days: [
+      [['Colombo → Kandy', '콜롬보 → 캔디', 'コロンボ → キャンディ'], ['Visit the Ceylon Tea Museum or a historic estate near Kandy, with 19th-century machinery and the story of James Taylor, who planted the first commercial tea in 1867.', '캔디 인근의 실론 티 박물관 또는 역사적인 다원을 방문해 19세기 기계와 1867년 첫 상업 차밭을 만든 제임스 테일러의 이야기를 만납니다.', 'キャンディ近郊のセイロン紅茶博物館または歴史ある茶園へ。19世紀の機械と、1867年に初の商業茶園を開いたジェームス・テイラーの物語。']],
+      [['Kandy → Nuwara Eliya', '캔디 → 누와라엘리야', 'キャンディ → ヌワラエリヤ'], ['Past Ramboda Falls to a colonial-era tea factory: learn “two leaves and a bud” plucking, follow the whole process and finish with a tasting. Evening walk by Lake Gregory.', '람보다 폭포를 지나 콜로니얼 시대의 차 공장으로. ‘두 잎과 한 싹’ 채엽법과 전 공정을 보고 테이스팅을 합니다. 저녁엔 그레고리 호수 산책.', 'ランボダの滝を経て植民地時代の紅茶工場へ。「一芯二葉」の摘み方と製造工程を見学し、テイスティング。夕方はグレゴリー湖を散策。']],
+      [['Horton Plains & tea trails', '호튼 플레인스 & 티 트레일', 'ホートン・プレインズと茶畑の道'], ['Early trek to World’s End and Baker’s Falls, then an afternoon high tea at a colonial heritage hotel.', '이른 아침 월즈 엔드와 베이커스 폭포 트레킹 후, 오후에는 콜로니얼 헤리티지 호텔에서 하이티를 즐깁니다.', '早朝、ワールズエンドとベーカーズ滝へトレッキング。午後はコロニアルな老舗ホテルでハイティー。']],
+      [['Nuwara Eliya → Ella', '누와라엘리야 → 엘라', 'ヌワラエリヤ → エッラ'], ['Board the Highland Scenic Train at Nanu Oya, through tunnels, pine forests and tea, then see the Nine Arches Bridge.', '나누오야역에서 산악 열차를 타고 터널과 소나무 숲, 차밭을 지나 엘라로. 나인 아치 브리지를 방문합니다.', 'ナヌオヤ駅から高原列車に乗り、トンネルや松林、茶畑を抜けてエッラへ。ナインアーチ橋を訪ねます。']],
+      [['Ella → Haputale → Ella', '엘라 → 하푸탈레 → 엘라', 'エッラ → ハプタレー → エッラ'], ['Through Dambatenne Estate to Lipton’s Seat, with views to the coast on a clear day, and the Dambatenne Tea Factory, built in 1890.', '담바테네 다원을 지나 맑은 날 해안까지 보이는 립톤 시트에 오르고, 1890년에 지어진 담바테네 차 공장을 방문합니다.', 'ダンバテンネ茶園を抜け、晴れた日には海まで見渡せるリプトンズ・シートへ。1890年建造のダンバテンネ紅茶工場も見学。']],
+      [['Ella → Colombo', '엘라 → 콜롬보', 'エッラ → コロンボ'], ['Down from the hills to Colombo for a tea-blending masterclass in a city tea lounge, or shopping for single-estate teas.', '고원을 내려와 콜롬보의 티 라운지에서 블렌딩 클래스를 하거나 싱글 이스테이트 홍차를 쇼핑합니다.', '高原を下りコロンボへ。ティーラウンジでブレンド体験、またはシングルエステート紅茶のお買い物。']],
+      [['Colombo → departure', '콜롬보 → 출국', 'コロンボ → 出国'], ['A relaxed morning, then transfer to Bandaranaike International Airport.', '여유로운 아침 후 반다라나이케 국제공항으로 이동합니다.', 'ゆったりした朝の後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  },
+  {
+    id: 'beach', pdf: 'pdf/Deima-Tropical-Beach-Coastal-7D6N.pdf',
+    img: 'img/tour-beach.jpg', hero: 'img/hero-beach.jpg',
+    price: 1555, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Beach', '비치', 'ビーチ'],
+    name: ['Tropical Beach & Coastal Expedition', '트로피컬 비치 & 해안', 'トロピカルビーチ＆海岸'],
+    blurb: ['Golden beaches, Galle Fort, whale watching and sea-turtle conservation.', '황금빛 해변, 갈레 요새, 고래 관찰과 바다거북 보호소.', '黄金色のビーチ、ゴール旧市街、ホエールウォッチングとウミガメ保護。'],
+    intro: ['A sun-drenched coastal escape: from Colombo to the golden sands of Bentota, the ramparts of Galle, whale-watching in Mirissa and the wild beaches of Tangalle and the Yala coast, with snorkelling, marine safaris and Indian Ocean sunsets.', '햇살 가득한 해안 여행. 콜롬보에서 벤토타의 황금빛 모래사장, 갈레 성벽, 미리사의 고래 관찰, 탕갈레와 얄라 해안의 한적한 해변까지 스노클링과 바다 사파리, 인도양의 석양을 즐깁니다.', '陽光あふれる海岸の旅。コロンボからベントタの黄金の砂浜、ゴールの城壁、ミリッサのホエールウォッチング、タンガッラとヤーラ海岸の手つかずのビーチへ。シュノーケリング、海のサファリ、インド洋の夕日。'],
+    pace: ['Relaxed', '여유로움', 'ゆったり'], best: ['Families and honeymooners', '가족, 신혼여행', 'ご家族・ハネムーン'],
+    key: ['Whale-watching coast', '고래 관찰 해안', 'クジラの海岸'],
+    route: ['Colombo', 'Bentota', 'Galle', 'Mirissa', 'Tangalle', 'Yala Coast', 'Colombo'],
+    moments: ['Whale & dolphin safari, turtle hatchery, Galle rampart sunsets', '고래·돌고래 사파리, 바다거북 부화장, 갈레 성벽 석양', 'クジラ・イルカのサファリ、ウミガメ孵化場、ゴール城壁の夕日'],
+    hotels: [['Bentota', 'Moi Induruwa by DBI'], ['Galle', 'Radisson Blu'], ['Mirissa', 'Mandara Resort'], ['Tangalle', 'Lagoon Paradise'], ['Yala Coast', 'Mandara Rosen'], ['Colombo', 'Pegasus Reef']],
+    inc: [['Entrance fees and boat arrangements for Galle Fort and coastal visits', '갈레 요새 및 해안 방문 입장료와 보트 수배', 'ゴール旧市街・海岸観光の入場料とボート手配']],
+    exc: [['Optional add-ons: whale-watching boat ticket, water-sports rentals, turtle hatchery donations', '선택 사항: 고래 관찰 보트 티켓, 수상 스포츠 장비 대여, 거북 부화장 기부금', 'オプション：ホエールウォッチング乗船券、マリンスポーツ用具、ウミガメ孵化場への寄付']],
+    days: [
+      [['Colombo → Bentota', '콜롬보 → 벤토타', 'コロンボ → ベントタ'], ['Down the southern coastal highway to Bentota’s wide golden beaches and calm lagoon. Afternoon under the palms and a sunset on the Indian Ocean.', '남부 해안 고속도로를 따라 넓은 황금빛 해변과 잔잔한 석호의 벤토타로. 야자수 아래 오후와 인도양 석양을 즐깁니다.', '南部海岸道路でベントタへ。広い黄金の砂浜と穏やかなラグーン。ヤシの木陰で過ごし、インド洋の夕日を。']],
+      [['Bentota → Galle', '벤토타 → 갈레', 'ベントタ → ゴール'], ['A turtle hatchery on the way, then UNESCO-listed Galle Fort: Dutch colonial streets, cafés and sunset from the ramparts.', '가는 길에 바다거북 부화장을 들른 뒤, 유네스코 유산 갈레 요새의 네덜란드풍 거리와 카페, 성벽 위 석양을 즐깁니다.', '途中でウミガメ孵化場へ。世界遺産ゴール旧市街のオランダ植民地時代の街並みとカフェ、城壁からの夕日。']],
+      [['Galle → Mirissa', '갈레 → 미리사', 'ゴール → ミリッサ'], ['Mirissa’s crescent beach for swimming, then Parrot Rock or Coconut Tree Hill for the view.', '초승달 모양의 미리사 해변에서 수영하고, 패럿 록이나 코코넛 트리 힐에서 전망을 즐깁니다.', '三日月形のミリッサ・ビーチで泳ぎ、パロット・ロックやココナッツ・ツリー・ヒルから眺望を。']],
+      [['Mirissa → Tangalle', '미리사 → 탕갈레', 'ミリッサ → タンガッラ'], ['An early whale and dolphin safari from Mirissa harbour, one of the best places in the world to see blue whales, then on to Tangalle’s quieter beaches.', '세계적인 흰긴수염고래 관찰지 미리사 항구에서 이른 아침 고래·돌고래 사파리를 즐긴 뒤 한적한 탕갈레 해변으로.', '世界有数のシロナガスクジラ観察地、ミリッサ港から早朝のクジラ・イルカサファリ。その後、静かなタンガッラのビーチへ。']],
+      [['Tangalle → Yala Coast', '탕갈레 → 얄라 해안', 'タンガッラ → ヤーラ海岸'], ['Quiet coves or the Rekawa turtle conservation project, then to an eco-lodge where Yala’s dry wilderness meets the ocean.', '한적한 만이나 레카와 바다거북 보호 프로젝트를 둘러본 뒤, 얄라의 야생과 바다가 만나는 에코 롯지로.', '静かな入り江やレカワのウミガメ保護プロジェクトを訪ね、ヤーラの原野と海が出会うエコロッジへ。']],
+      [['Yala Coast → Colombo', '얄라 해안 → 콜롬보', 'ヤーラ海岸 → コロンボ'], ['Back via the Southern Expressway for craft shopping and street food on Galle Face Green.', '남부 고속도로로 콜롬보에 돌아와 공예품 쇼핑과 골페이스 그린의 길거리 음식을 즐깁니다.', '南部高速道路でコロンボへ戻り、クラフトのお買い物とゴール・フェイス・グリーンの屋台料理。']],
+      [['Colombo → departure', '콜롬보 → 출국', 'コロンボ → 出国'], ['A relaxed morning, then transfer to Bandaranaike International Airport.', '여유로운 아침 후 반다라나이케 국제공항으로 이동합니다.', 'ゆったりした朝の後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  },
+  {
+    id: 'culinary', pdf: 'pdf/Deima-Culinary-Food-7D6N.pdf',
+    img: 'img/tour-culinary.jpg', hero: 'img/hero-culinary.jpg',
+    price: 1520, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Culinary', '미식', '食'],
+    name: ['Culinary & Food Expedition', '미식 & 푸드', '食と料理の旅'],
+    blurb: ['Street food, village cooking, spice gardens and a seaside cooking class.', '길거리 음식, 마을 요리 체험, 향신료 정원, 해변 쿠킹 클래스.', '屋台料理、村の料理体験、スパイスガーデン、海辺の料理教室。'],
+    intro: ['Taste your way across the spice island: Colombo’s street food, village kitchens near Sigiriya, the spice gardens of Matale, tea country and the seafood of Galle, learning secret curry blends and how to make hoppers and kottu roti along the way.', '향신료의 섬을 맛으로 여행합니다. 콜롬보의 길거리 음식, 시기리야 마을 부엌, 마탈레의 향신료 정원, 차 산지와 갈레의 해산물까지. 커리 블렌딩과 호퍼, 코투 로티 만드는 법도 배웁니다.', 'スパイスの島を味わう旅。コロンボの屋台、シーギリヤ近くの村の台所、マータレーのスパイスガーデン、紅茶の高原、ゴールのシーフードへ。カレーの調合やホッパー、コットゥ・ロティ作りも学びます。'],
+    pace: ['Easy', '쉬움', 'やさしい'], best: ['Food lovers', '미식가', '食を楽しみたい方'],
+    key: ['3 cooking classes', '요리 체험 3회', '料理体験3回'],
+    route: ['Colombo', 'Sigiriya', 'Matale', 'Kandy', 'Nuwara Eliya', 'Galle', 'Colombo'],
+    moments: ['Village cooking, spice garden, high tea, seaside cooking class', '마을 요리 체험, 향신료 정원, 하이티, 해변 쿠킹 클래스', '村の料理体験、スパイスガーデン、ハイティー、海辺の料理教室'],
+    hotels: [['Colombo', 'Cinnamon Lakeside'], ['Sigiriya', 'Camellia Resort & Spa'], ['Kandy', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Green City'], ['Galle', 'Moi Induruwa'], ['Colombo', 'Cinnamon Lakeside']],
+    inc: [['Entrance fees and guided tours: spice garden, village cooking demonstration, tea-factory tasting and cooking masterclasses', '입장료 및 가이드 투어: 향신료 정원, 마을 요리 시연, 차 공장 테이스팅, 쿠킹 마스터클래스', '入場料・ガイド付き体験：スパイスガーデン、村の料理実演、紅茶工場テイスティング、料理マスタークラス']],
+    exc: [],
+    days: [
+      [['Colombo street food', '콜롬보 길거리 음식', 'コロンボの屋台料理'], ['A foodie walk through Colombo for “short eats”, fish cutlets and egg hoppers, then sizzling kottu roti and king coconut on Galle Face Green.', '콜롬보 거리에서 ‘쇼트 잇츠’, 생선 커틀릿, 에그 호퍼를 맛보고, 골페이스 그린에서 코투 로티와 킹 코코넛을 즐깁니다.', 'コロンボの街で「ショートイーツ」、フィッシュカツレツ、エッグホッパーを味わい、ゴール・フェイス・グリーンでコットゥ・ロティとキングココナッツを。']],
+      [['Colombo → Sigiriya', '콜롬보 → 시기리야', 'コロンボ → シーギリヤ'], ['Roadside fruit stalls, then a hands-on village cooking session: grinding spices on stone, hand-pressed coconut milk and curries served on a lotus leaf.', '길가 과일 노점을 들른 뒤 마을 요리 체험: 돌절구에 향신료를 갈고 코코넛 밀크를 짜서 연잎 위에 커리를 차립니다.', '道端の果物屋台に立ち寄り、村の料理体験へ。石臼でスパイスを挽き、ココナッツミルクを搾り、蓮の葉にカレーを盛り付けます。']],
+      [['Sigiriya → Matale → Kandy', '시기리야 → 마탈레 → 캔디', 'シーギリヤ → マータレー → キャンディ'], ['An organic spice garden in Matale (vanilla, cardamom, cinnamon) with a spiced lunch, then Kandy’s Central Market.', '마탈레의 유기농 향신료 정원(바닐라, 카다멈, 시나몬)과 향신료 점심, 이어서 캔디 중앙시장을 둘러봅니다.', 'マータレーの有機スパイスガーデン（バニラ、カルダモン、シナモン）とスパイスランチ。その後キャンディ中央市場へ。']],
+      [['Kandy → Nuwara Eliya', '캔디 → 누와라엘리야', 'キャンディ → ヌワラエリヤ'], ['A tea-factory tasting masterclass of black, green and silver-tip teas, then a classic high tea at a heritage colonial hotel.', '차 공장에서 홍차·녹차·실버팁 테이스팅 클래스를 하고, 콜로니얼 헤리티지 호텔에서 클래식 하이티를 즐깁니다.', '紅茶工場で紅茶・緑茶・シルバーチップのテイスティング講座。コロニアルな老舗ホテルで本格ハイティー。']],
+      [['Nuwara Eliya → Galle', '누와라엘리야 → 갈레', 'ヌワラエリヤ → ゴール'], ['Buffalo curd with kithul treacle on the way, food boutiques in Galle Fort, and a seafood dinner in southern coconut gravies.', '가는 길에 키툴 시럽을 곁들인 버팔로 커드를 맛보고, 갈레 요새의 식료품 부티크와 코코넛 소스 해산물 저녁을 즐깁니다.', '途中でキトゥル蜜をかけた水牛のカードを。ゴール旧市街のフードブティックと、ココナッツソースのシーフードディナー。']],
+      [['Galle → Colombo', '갈레 → 콜롬보', 'ゴール → コロンボ'], ['A seaside cooking class with an expert chef (fish ambul thiyal, tempered dhal), then a farewell dinner at a renowned Colombo restaurant.', '전문 셰프의 해변 쿠킹 클래스(피시 암불 티얄, 템퍼드 달) 후, 콜롬보의 유명 레스토랑에서 송별 만찬을 즐깁니다.', 'シェフによる海辺の料理教室（フィッシュ・アンブル・ティヤル、テンパード・ダール）。コロンボの名店でお別れディナー。']],
+      [['Colombo → departure', '콜롬보 → 출국', 'コロンボ → 出国'], ['A relaxed morning, then transfer to Bandaranaike International Airport.', '여유로운 아침 후 반다라나이케 국제공항으로 이동합니다.', 'ゆったりした朝の後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  },
+  {
+    id: 'ayurveda', pdf: 'pdf/Deima-Ayurveda-Wellness-Luxury-7D6N.pdf',
+    img: 'img/tour-ayurveda.jpg', hero: 'img/hero-ayurveda.jpg',
+    price: 2620, meals: ['Full board (Ayurvedic)', '전 식사 포함 (아유르베다식)', '3食付き（アーユルヴェーダ食）'],
+    theme: ['Ayurveda · Luxury', '아유르베다 · 럭셔리', 'アーユルヴェーダ'],
+    name: ['Ayurveda & Wellness Sanctuary', '아유르베다 & 웰니스', 'アーユルヴェーダ＆ウェルネス'],
+    blurb: ['Doctor consultations, tailored therapies, daily yoga and meditation, all meals included.', '전문의 상담, 맞춤 테라피, 매일의 요가와 명상, 전 식사 포함.', '医師のカウンセリング、オーダーメイド施術、毎日のヨガと瞑想、3食付き。'],
+    intro: ['Sri Lanka’s 5,000-year-old healing tradition in a luxury retreat: consultations with resident Ayurvedic doctors, tailored herbal therapies, Abhyanga oil massages, guided yoga and meditation, in sanctuaries from the beach at Bentota to the hills of Kandy and Nuwara Eliya.', '5,000년 전통의 스리랑카 치유법을 럭셔리 리트리트로 경험합니다. 상주 아유르베다 의사 상담, 맞춤 허브 테라피, 아비양가 오일 마사지, 요가와 명상을 벤토타 해변부터 캔디와 누와라엘리야의 고원까지 이어갑니다.', '5000年の歴史をもつスリランカの癒やしを、ラグジュアリーなリトリートで。常駐アーユルヴェーダ医師の診察、オーダーメイドのハーブ療法、アビヤンガ・オイルマッサージ、ヨガと瞑想を、ベントタの海辺からキャンディやヌワラエリヤの高原まで。'],
+    pace: ['Gentle', '편안함', 'ゆるやか'], best: ['Wellness travellers', '웰니스 여행객', '癒やしを求める方'],
+    key: ['Full board', '전 식사 포함', '3食付き'],
+    route: ['Colombo', 'Bentota', 'Kandy', 'Nuwara Eliya', 'Southern Coast', 'Colombo'],
+    moments: ['Dosha consultation, Shirodhara, herbal garden, sound healing', '도샤 진단, 시로다라, 허브 정원, 사운드 힐링', 'ドーシャ診断、シロダーラ、ハーブ園、サウンドヒーリング'],
+    hotels: [['Bentota', 'Barberyn Reef'], ['Kandy', 'Santani Wellness'], ['Kandy', 'Santani Wellness'], ['Nuwara Eliya', 'Araliya Green Hills'], ['Southern Coast', 'Barberyn Beach'], ['Southern Coast', 'Barberyn Beach']],
+    inc: [['Full-board Ayurvedic meal plan designed by Ayurvedic doctors', '아유르베다 의사가 설계한 전 식사 아유르베다 식단', 'アーユルヴェーダ医師監修の3食付き食事プラン'], ['Daily morning and evening yoga and meditation', '매일 아침·저녁 요가와 명상', '毎日朝夕のヨガと瞑想'], ['Daily personalised treatments and oil therapies prescribed by resident doctors', '상주 의사가 처방하는 매일의 맞춤 치료와 오일 테라피', '常駐医師が処方する毎日のオーダーメイド施術とオイル療法'], ['First and final doctor consultations with lifestyle charts', '첫·마지막 의사 상담과 생활 습관 가이드', '初回・最終の医師診察とライフスタイル指導']],
+    exc: [['Laboratory tests and long-term take-home herbal medicines', '진단 검사 및 장기 복용 허브 약', '臨床検査、持ち帰り用の長期ハーブ薬']],
+    free: [['Daily herbal teas and fresh organic juices', '매일 허브티와 신선한 유기농 주스', '毎日のハーブティーと新鮮なオーガニックジュース']],
+    days: [
+      [['Colombo → Bentota', '콜롬보 → 벤토타', 'コロンボ → ベントタ'], ['Check in to a beachfront Ayurvedic sanctuary. Your doctor reads your pulse and body type to set your treatment and diet plan; first Abhyanga massage and herbal steam bath.', '해변의 아유르베다 리조트에 체크인. 의사가 맥진과 체질 진단으로 치료와 식단을 정하고, 첫 아비양가 마사지와 허브 스팀 배스를 받습니다.', 'ビーチフロントのアーユルヴェーダ施設へ。医師が脈診と体質診断で施術と食事プランを決め、最初のアビヤンガとハーブスチームバス。']],
+      [['Bentota → Kandy', '벤토타 → 캔디', 'ベントタ → キャンディ'], ['Sunrise yoga and breathwork on the beach, a certified herbal garden in Matale on the way, and evening meditation above the forest.', '해변 일출 요가와 호흡 수련 후, 마탈레의 인증 허브 정원을 거쳐 캔디로. 저녁엔 숲을 내려다보며 명상합니다.', 'ビーチで朝日のヨガと呼吸法。マータレーの認定ハーブ園を経てキャンディへ。夜は森を見下ろして瞑想。']],
+      [['Kandy', '캔디', 'キャンディ'], ['Morning yoga, the Royal Botanical Gardens, a Shirodhara treatment in the afternoon and the Temple of the Tooth in the evening.', '아침 요가, 왕립 식물원, 오후 시로다라 치료, 저녁엔 불치사를 방문합니다.', '朝のヨガ、王立植物園、午後はシロダーラ、夜は仏歯寺へ。']],
+      [['Kandy → Nuwara Eliya', '캔디 → 누와라엘리야', 'キャンディ → ヌワラエリヤ'], ['Cool mountain air as natural therapy: a gentle walk by Lake Gregory or through tea, herbal infusions, foot reflexology and herbal compresses.', '서늘한 산 공기가 자연 치유가 됩니다. 그레고리 호수나 차밭을 산책하고, 허브차와 발 반사요법, 허브 찜질을 받습니다.', '涼しい高原の空気が自然療法に。グレゴリー湖や茶畑を散策し、ハーブティー、足裏リフレクソロジー、ハーブ温湿布。']],
+      [['Nuwara Eliya → south coast', '누와라엘리야 → 남부 해안', 'ヌワラエリヤ → 南海岸'], ['Down to a quiet wellness resort on the south coast for a detoxifying herbal body treatment and an Ayurvedic vegetarian dinner by the sea.', '남부 해안의 조용한 웰니스 리조트로 이동해 디톡스 허브 바디 트리트먼트와 바닷가의 아유르베다 채식 저녁을 즐깁니다.', '南海岸の静かなウェルネスリゾートへ。デトックスのハーブ・ボディトリートメントと、海辺のアーユルヴェーダ菜食ディナー。']],
+      [['South coast', '남부 해안', '南海岸'], ['Beach yoga, a final doctor consultation with advice on diet and daily routine, a herbal flower bath and singing-bowl sound healing.', '해변 요가, 식단과 생활 습관에 관한 마지막 의사 상담, 허브 꽃 목욕과 싱잉볼 사운드 힐링.', 'ビーチヨガ、食事と生活習慣についての最終診察、ハーブのフラワーバスとシンギングボウルのサウンドヒーリング。']],
+      [['South coast → departure', '남부 해안 → 출국', '南海岸 → 出国'], ['Sunrise yoga and breakfast, then transfer to Bandaranaike International Airport.', '일출 요가와 아침 식사 후 반다라나이케 국제공항으로 이동합니다.', '朝日のヨガと朝食の後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  },
+  {
+    id: 'adventure', pdf: 'pdf/Deima-Adventure-Adrenaline-7D6N.pdf',
+    img: 'img/tour-adventure.jpg', hero: 'img/hero-adventure.jpg',
+    price: 1390, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Adventure', '어드벤처', 'アドベンチャー'],
+    name: ['Adventure & Adrenaline Expedition', '어드벤처 & 액티비티', 'アドベンチャー＆アクティビティ'],
+    blurb: ['White-water rafting, ziplines, the World’s End trek and water sports.', '래프팅, 집라인, 월즈 엔드 트레킹과 수상 스포츠.', 'ラフティング、ジップライン、ワールズエンド・トレッキング、マリンスポーツ。'],
+    intro: ['An adrenaline week across Sri Lanka’s rivers, mountains and coast: white-water rafting in Kitulgala, the peaks of Ella, the World’s End trek, the wild Knuckles range and water sports in Bentota.', '스리랑카의 강과 산, 바다를 누비는 액티비티 일주일. 키툴갈라 래프팅, 엘라의 봉우리, 월즈 엔드 트레킹, 너클스 산맥과 벤토타의 수상 스포츠까지.', 'スリランカの川、山、海を駆けめぐる1週間。キトゥルガラのラフティング、エッラの山々、ワールズエンド・トレッキング、ナックルズ山脈、ベントタのマリンスポーツ。'],
+    pace: ['Active', '활동적', 'アクティブ'], best: ['Active groups and students', '활동적인 그룹, 학생', 'アクティブなグループ・学生'],
+    key: ['4 treks & rafting', '트레킹 4회 & 래프팅', 'トレッキング4回＆ラフティング'],
+    route: ['Colombo', 'Kitulgala', 'Ella', 'Nuwara Eliya', 'Knuckles', 'Bentota', 'Colombo'],
+    moments: ['Rafting, Ella Rock, Knuckles trek, jet ski, mangrove safari', '래프팅, 엘라 록, 너클스 트레킹, 제트스키, 맹그로브 사파리', 'ラフティング、エッラ・ロック、ナックルズ・トレッキング、ジェットスキー、マングローブ・サファリ'],
+    hotels: [['Kitulgala', 'Plantation Hotel or similar'], ['Ella', 'MOI Ella by DBI'], ['Nuwara Eliya', 'Araliya Green City'], ['Knuckles', 'The Riv Eco Villa or similar'], ['Bentota', 'Moi Induruwa'], ['Colombo', 'Cinnamon Lakeside / Amari Colombo']],
+    inc: [['Entrance fees for Horton Plains and the Knuckles trekking tracks', '호튼 플레인스 및 너클스 트레킹 코스 입장료', 'ホートン・プレインズとナックルズのトレッキングコース入場料']],
+    exc: [['Optional activities: rafting permits, zipline tickets, water-sports rentals', '선택 액티비티: 래프팅 허가, 집라인 티켓, 수상 스포츠 장비 대여', 'オプション：ラフティング許可、ジップライン、マリンスポーツ用具']],
+    days: [
+      [['Colombo → Kitulgala', '콜롬보 → 키툴갈라', 'コロンボ → キトゥルガラ'], ['To Sri Lanka’s adventure capital on the Kelani River for 5 km of white-water rafting, a river bath and an evening jungle trek.', '켈라니 강의 액티비티 중심지 키툴갈라에서 5km 급류 래프팅, 강 수영, 저녁 정글 트레킹을 즐깁니다.', 'ケラニ川沿いのアクティビティの拠点キトゥルガラで5kmのラフティング、川遊び、夕方のジャングル・トレッキング。']],
+      [['Kitulgala → Ella', '키툴갈라 → 엘라', 'キトゥルガラ → エッラ'], ['A scenic mountain drive, then Little Adam’s Peak or Ella Rock, with the option of the mega zipline over the canopy.', '아름다운 산길을 달려 엘라로. 리틀 아담스 피크나 엘라 록에 오르고, 원하면 숲 위를 가로지르는 메가 집라인을 탑니다.', '絶景の山道でエッラへ。リトル・アダムス・ピークまたはエッラ・ロックに登り、希望者は森の上を渡るメガ・ジップラインも。']],
+      [['Ella → Horton Plains → Nuwara Eliya', '엘라 → 호튼 플레인스 → 누와라엘리야', 'エッラ → ホートン・プレインズ → ヌワラエリヤ'], ['A guided trek across Sri Lanka’s highest plateau to World’s End, a 4,000-foot drop, and Baker’s Falls.', '스리랑카 최고 고원을 가이드와 함께 걸어 4,000피트 절벽 월즈 엔드와 베이커스 폭포에 갑니다.', 'スリランカ最高地の高原をガイドと歩き、高さ約1,200mの断崖ワールズエンドとベーカーズ滝へ。']],
+      [['Nuwara Eliya → Knuckles', '누와라엘리야 → 너클스', 'ヌワラエリヤ → ナックルズ'], ['A full-day guided trek in the UNESCO-listed Knuckles range: remote trails, waterfalls, rice terraces and natural rock pools.', '유네스코 유산 너클스 산맥에서 종일 가이드 트레킹: 외딴 길, 폭포, 계단식 논과 천연 바위 수영장.', '世界遺産ナックルズ山脈で終日ガイド付きトレッキング。秘境の道、滝、棚田、天然の岩のプール。']],
+      [['Knuckles → Bentota', '너클스 → 벤토타', 'ナックルズ → ベントタ'], ['Down to Sri Lanka’s water-sports capital for jet skiing, banana boats, windsurfing or snorkelling, and a sunset beach walk.', '스리랑카 수상 스포츠의 중심 벤토타에서 제트스키, 바나나 보트, 윈드서핑, 스노클링과 해질녘 해변 산책.', 'マリンスポーツの町ベントタでジェットスキー、バナナボート、ウィンドサーフィン、シュノーケリング。夕暮れのビーチ散歩。']],
+      [['Bentota → Colombo', '벤토타 → 콜롬보', 'ベントタ → コロンボ'], ['A Madu River mangrove safari by boat, then back to Colombo for a farewell dinner.', '보트를 타고 마두 강 맹그로브 사파리를 즐긴 뒤 콜롬보에서 송별 만찬.', 'ボートでマドゥ川のマングローブ・サファリ。コロンボに戻ってお別れディナー。']],
+      [['Colombo → departure', '콜롬보 → 출국', 'コロンボ → 出国'], ['A relaxed morning, then transfer to Bandaranaike International Airport.', '여유로운 아침 후 반다라나이케 국제공항으로 이동합니다.', 'ゆったりした朝の後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  }
+  ]
+};
