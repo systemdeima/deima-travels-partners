@@ -123,6 +123,15 @@ function vHome() {
 </div></div></section>
 
 <section class="w"><ul class="trust">${trust}</ul></section>
+<section class="w" id="licences" style="padding-top:clamp(28px,4vw,48px);padding-bottom:clamp(40px,5vw,64px)">
+<div class="center"><p class="ey">${T(S.licEy)}</p><h2 class="h2 bb">${T(S.licH)}</h2></div>
+<div class="certs">${D.certs.map((c, i) => `<article class="card cert">
+<button class="thumb" data-cert="${i}" aria-label="${T(S.licView)}: ${T(c.title)}"><img src="${c.img}" alt="" loading="lazy"></button>
+<div class="cb"><p class="iss">${T(c.issuer)}</p><h3>${T(c.title)}</h3>
+<dl><div><dt>${T(S.holder)}</dt><dd>${esc(c.holder)}</dd></div>${c.rows.map(([k, v]) => `<div><dt>${T(k)}</dt><dd>${T(v)}</dd></div>`).join('')}</dl>
+${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
+<button class="btn ghost" data-cert="${i}">${T(S.licView)}</button></div></article>`).join('')}</div>
+</section>
 
 <section class="dark" id="tours" style="margin-top:28px"><div class="w band">
 <div class="center"><p class="ey">${T(S.toursEy)}</p><h2 class="h2 bb">${T(S.toursA)} <span class="sc">${T(S.toursB)}</span></h2><p class="lead2">${T(S.toursLead)}</p></div>
@@ -140,19 +149,9 @@ function vHome() {
 <p class="note">${T(S.cmpNote)}</p>
 </section>
 
-<section class="w" id="services" style="padding-top:clamp(72px,9vw,110px);padding-bottom:clamp(64px,8vw,96px)">
+<section class="w" id="services" style="padding-top:clamp(72px,9vw,110px);padding-bottom:clamp(72px,9vw,110px)">
 <div class="center"><p class="ey">${T(S.svcEy)}</p><h2 class="h2 bb">${T(S.svcA)} <span class="sc">${T(S.svcB)}</span></h2></div>
 <div class="svc">${svc}</div>
-</section>
-
-<section class="w" id="licences" style="padding-bottom:clamp(72px,9vw,110px)">
-<div class="center"><p class="ey">${T(S.licEy)}</p><h2 class="h2 bb">${T(S.licH)}</h2></div>
-<div class="certs">${D.certs.map((c, i) => `<article class="card cert">
-<button class="thumb" data-cert="${i}" aria-label="${T(S.licView)}: ${T(c.title)}"><img src="${c.img}" alt="" loading="lazy"></button>
-<div class="cb"><p class="iss">${T(c.issuer)}</p><h3>${T(c.title)}</h3>
-<dl><div><dt>${T(S.holder)}</dt><dd>${esc(c.holder)}</dd></div>${c.rows.map(([k, v]) => `<div><dt>${T(k)}</dt><dd>${T(v)}</dd></div>`).join('')}</dl>
-${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
-<button class="btn ghost" data-cert="${i}">${T(S.licView)}</button></div></article>`).join('')}</div>
 </section>
 <dialog id="certbox" class="certbox"><form method="dialog"><button class="x" aria-label="${T(S.close)}">✕</button></form><img id="certimg" alt=""></dialog>
 
@@ -260,7 +259,7 @@ function guess() {
 
 function chrome() {
   const nav = document.getElementById('nav');
-  const items = [['home', S.home], ['tours', S.tours], ['compare', S.compare], ['services', S.services], ['licences', S.licences]];
+  const items = [['home', S.home], ['licences', S.licences], ['tours', S.tours], ['compare', S.compare], ['services', S.services]];
   nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }
