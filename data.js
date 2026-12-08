@@ -6,11 +6,11 @@ window.DT = {
   /* Customer gallery (watermarked, 800x800). Caption: [English, Korean, Japanese] */
   gallery: [
     [7, ['Sigiriya', '시기리야', 'シーギリヤ']], [3, ['Ella', '엘라', 'エッラ']], [19, ['Madu River', '마두 강', 'マドゥ川']],
-    [12, ['Mirissa', '미리사', 'ミリッサ']], [9, ['Habarana safari', '하바라나 사파리', 'ハバラナ・サファリ']], [1, ['Student group', '학생 단체', '学生グループ']],
-    [6, ['Dambulla', '담불라', 'ダンブッラ']], [16, ['Airport welcome', '공항 환영', '空港でのお出迎え']], [17, ['River safari', '리버 사파리', 'リバーサファリ']],
-    [4, ['Habarana', '하바라나', 'ハバラナ']], [5, ['Hill country', '고원 지대', '高原地帯']], [11, ['Lakeside lodge', '호숫가 롯지', '湖畔のロッジ']],
+    [12, ['Mirissa', '미리사', 'ミリッサ']], [9, ['Habarana safari', '하바라나 사파리', 'ハバラナ・サファリ']], [1, ['Student group', '학생 단체', '学生グループ']], [24, ['Jeep safari', '지프 사파리', 'ジープ・サファリ']],
+    [6, ['Dambulla', '담불라', 'ダンブッラ']], [21, ['Dambulla', '담불라', 'ダンブッラ']], [16, ['Airport welcome', '공항 환영', '空港でのお出迎え']], [17, ['River safari', '리버 사파리', 'リバーサファリ']],
+    [4, ['Habarana', '하바라나', 'ハバラナ']], [5, ['Hill country', '고원 지대', '高原地帯']], [22, ['Hill country railway', '고원 철도역', '高原の鉄道駅']], [11, ['Lakeside lodge', '호숫가 롯지', '湖畔のロッジ']], [20, ['Café stop', '카페 휴식', 'カフェでひと休み']],
     [8, ['Habarana safari', '하바라나 사파리', 'ハバラナ・サファリ']], [10, ['Boat ride', '보트 투어', 'ボートツアー']], [2, ['Family keepsakes', '가족 여행 기념품', '家族の旅の記念品']],
-    [18, ['Airport welcome', '공항 환영', '空港でのお出迎え']], [13, ['Bangkok', '방콕', 'バンコク']], [14, ['Bangkok', '방콕', 'バンコク']], [15, ['Pattaya', '파타야', 'パタヤ']]
+    [18, ['Airport welcome', '공항 환영', '空港でのお出迎え']], [13, ['Bangkok', '방콕', 'バンコク']], [14, ['Bangkok', '방콕', 'バンコク']], [15, ['Pattaya', '파타야', 'パタヤ']], [23, ['Bangkok river cruise', '방콕 리버 크루즈', 'バンコク・リバークルーズ']]
   ],
   guideFee: 150,
   map: {
