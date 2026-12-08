@@ -1,7 +1,7 @@
 /* Deima Travels partner site: all tour content and interface text.
    Every text is [English, Korean, Japanese]. Source: Deima Travels itinerary PDFs (6N/7D series). */
 window.DT = {
-  pdfs: true,
+  pdfs: false,
   places: {
     'Colombo': ['Colombo', '콜롬보', 'コロンボ'],
     'Anuradhapura': ['Anuradhapura', '아누라다푸라', 'アヌラーダプラ'],
