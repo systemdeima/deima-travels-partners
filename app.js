@@ -6,7 +6,7 @@ const IX = { en: 0, ko: 1, ja: 2 };
 /* Interface text: [English, Korean, Japanese] */
 const S = {
   home: ['Home', '홈', 'ホーム'], tours: ['Tours', '투어 상품', 'ツアー'], compare: ['Compare', '투어 비교', 'ツアー比較'],
-  services: ['Services', '서비스', 'サービス'], how: ['How it works', '진행 절차', 'ご利用の流れ'], 
+  services: ['Services', '서비스', 'サービス'], licences: ['Licences', '인가', '認可'], how: ['How it works', '진행 절차', 'ご利用の流れ'], 
   heroEy: ['B2B · for travel agencies & tour operators', 'B2B · 해외 여행사와 투어 운영사 전용', 'B2B · 海外の旅行会社・ツアーオペレーターの皆さまへ'],
   heroA: ['Your ground partner in', '스리랑카 현지,', 'スリランカの'],
   heroB: ['Sri Lanka', '믿을 수 있는 지상 파트너', '現地パートナーとして。'],
@@ -15,11 +15,11 @@ const S = {
   prev: ['Previous', '이전', '前へ'], next: ['Next', '다음', '次へ'],
   trust: [
     [['IATA Accredited', 'IATA 공인', 'IATA公認'], ['Air ticketing in-house', '항공권 자체 발권', '航空券を自社発券']],
-    [['Tourism Licensed', '관광청 인가', '観光局認可'], ['Sri Lanka Tourism', '스리랑카 관광청', 'スリランカ観光局']],
+    [['CAA licensed', '민간항공청 면허', '民間航空局 免許'], ['Air transport licence B-209', '항공 운송 면허 B-209', '航空運送事業免許 B-209']],
     [['Partner rates', '파트너 요금', 'パートナー料金'], ['Group and series terms', '그룹·시리즈 조건 협의', '団体・シリーズ条件をご相談']],
     [['Airport welcome', '공항 환영 서비스', '空港でのお出迎え'], ['Garlands and meet-and-assist', '화환 환영과 수속 지원', '花輪のお出迎えとサポート']],
     [['24/7 support', '24시간 지원', '24時間サポート'], ['While your guests travel', '여행 중 언제든지', 'ご旅行中いつでも']],
-    [['EN · 한국어 · 日本語', 'EN · 한국어 · 日本語', 'EN · 한국어 · 日本語'], ['Tours in your language', '귀사 언어로 된 투어 정보', '御社の言語でツアー情報']]
+    [['Korean-speaking guides', '한국어 전문 가이드', '韓国語ガイド'], ['Professional · USD 150 / day', '전문 가이드 · 1일 USD 150', 'プロのガイド · 1日 USD 150']]
   ],
   toursEy: ['Signature tours · 7 days / 6 nights', '시그니처 투어 · 7일 / 6박', 'シグネチャーツアー · 7日間 / 6泊'],
   toursA: ['Six ready-to-sell', '바로 판매할 수 있는', 'すぐに販売できる'], toursB: ['itineraries', '일정 6종', '6つの行程'],
@@ -34,10 +34,20 @@ const S = {
   svc: [
     [['Ground handling', '지상 수배', '地上手配'], ['Airport meet-and-greet, hotels from heritage bungalows to beach resorts, and private chauffeurs for any group size.', '공항 영접, 헤리티지 방갈로부터 해변 리조트까지 호텔, 인원에 맞춘 전용 기사 차량.', '空港でのお出迎え、歴史あるバンガローからビーチリゾートまでのホテル、人数に合わせた専用車。']],
     [['Groups, MICE & events', '그룹 · MICE · 이벤트', '団体・MICE・イベント'], ['Incentive trips, conferences and destination weddings, planned end to end on the island.', '인센티브 여행, 컨퍼런스, 데스티네이션 웨딩을 처음부터 끝까지 기획합니다.', '報奨旅行、会議、海外ウェディングを島内で一貫して手配します。']],
+    [['Professional Korean guides', '한국어 전문 가이드', '韓国語専門ガイド'], ['Professional Korean-speaking guides can join any tour or custom itinerary, for USD 150 per day.', '전문 한국어 가이드가 모든 투어와 맞춤 일정에 동행합니다. 가이드 비용은 1일 USD 150입니다.', 'プロの韓国語ガイドが、どのツアーやオーダーメイドの行程にも同行します。ガイド料金は1日150米ドルです。']],
     [['Flights, visas & add-ons', '항공 · 비자 · 추가 일정', '航空券・ビザ・追加プラン'], ['IATA ticketing, Sri Lanka visa guidance and a Maldives extension for any tour.', 'IATA 항공권 발권, 스리랑카 비자 안내, 모든 투어에 몰디브 연장 가능.', 'IATA航空券発券、スリランカのビザ案内、どのツアーにもモルディブ延泊を追加可能。']]
   ],
   fAbout: ['Inbound tours and ground handling across Sri Lanka. A Deima Group company.', '스리랑카 전역의 인바운드 투어와 지상 수배. Deima Group 계열사.', 'スリランカ全土のインバウンドツアーと地上手配。Deima Groupの一員です。'],
-  fLic: ['Licences', '인가', '認可'], fLic1: ['IATA Accredited', 'IATA 공인', 'IATA公認'], fLic2: ['Sri Lanka Tourism Licensed', '스리랑카 관광청 인가', 'スリランカ観光局認可'], fLic3: ['Licensed Travel Company', '정식 등록 여행사', '登録旅行会社'],
+  fLic: ['Licences', '인가', '認可'], fLic1: ['IATA Accredited', 'IATA 공인', 'IATA公認'], fLic2: ['CAA Air Transport Licence B-209', '민간항공청 항공 운송 면허 B-209', '民間航空局 航空運送事業免許 B-209'], fLic3: ['Company No. PV 00215901', '회사 번호 PV 00215901', '会社番号 PV 00215901'],
+  kgEy: ['For Korean groups', '한국 단체 고객을 위해', '韓国からのお客さまに'],
+  kgH: ['Professional Korean guides', '한국어 전문 가이드', '韓国語専門ガイド'],
+  kgP: ['Add a professional Korean-speaking guide to any of the six tours, or to a custom itinerary, so your guests hear Sri Lanka’s history, food and culture in their own language.', '6개 투어 또는 맞춤 일정에 한국어 전문 가이드를 추가할 수 있습니다. 고객이 스리랑카의 역사와 음식, 문화를 모국어로 들을 수 있습니다.', '6つのツアーやオーダーメイドの行程に、プロの韓国語ガイドを追加できます。スリランカの歴史や食、文化を韓国語でご案内します。'],
+  kgFee: ['per day', '1일 기준', '1日あたり'], kgPer: ['/ day', '/ 1일', '/ 1日'],
+  kgShort: ['Professional Korean guide', '한국어 전문 가이드', '韓国語専門ガイド'],
+  kgAdd: ['Optional add-on', '선택 추가', 'オプション'],
+  kgTour: ['Add a professional Korean-speaking guide to this tour.', '이 투어에 한국어 전문 가이드를 추가할 수 있습니다.', 'このツアーにプロの韓国語ガイドを追加できます。'],
+  licEy: ['Our credentials', '인가 현황', '認可・登録'], licH: ['Licensed and registered', '정식 인가 및 등록', '正式な認可と登録'],
+  licView: ['View certificate', '증명서 보기', '証明書を見る'], close: ['Close', '닫기', '閉じる'], holder: ['Holder', '명의', '名義'],
   fTag: ['Your Journey, Our Expertise', 'Your Journey, Our Expertise', 'Your Journey, Our Expertise'],
   /* tour page */
   fDur: ['Duration', '기간', '期間'], fDurV: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
@@ -74,6 +84,7 @@ const icon = {
   bed: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px"><path fill="none" stroke="#1E5BD8" stroke-width="2" stroke-linecap="round" d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5M7 12.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/></svg>',
   car: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h2l1-5h12l1 5h2M6 17v2M18 17v2M7 12l1.5-4h7L17 12"/></g></svg>',
   ppl: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.8-3.5 3.2-5 6-5s5.2 1.5 6 5M15 15c3 0 5 1.5 6 5"/></g></svg>',
+  talk: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></g></svg>',
   plane: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5Z"/></svg>',
   doc: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="width:28px;height:28px"><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></g></svg>'
 };
@@ -92,7 +103,7 @@ function vHome() {
     <td data-l="${T(S.cPace)}"><span class="pill">${T(x.pace)}</span></td>
     <td data-l="${T(S.cMeals)}">${T(x.meals)}</td>
     <td data-l="${T(S.cPrice)}" class="num">${usd(x.price)}</td></tr>`).join('');
-  const svcIc = [icon.car, icon.ppl, icon.plane];
+  const svcIc = [icon.car, icon.ppl, icon.talk, icon.plane];
   const svc = S.svc.map(([h, p], i) => `<div class="card"><span class="ib">${svcIc[i]}</span><h3 class="bb">${T(h)}</h3><p>${T(p)}</p></div>`).join('');
   return `
 <section class="hero"><div class="box">
@@ -118,16 +129,32 @@ function vHome() {
 <div class="tgrid">${cards}</div>
 </div></section>
 
+<section class="w" id="korean-guides" style="padding-top:clamp(56px,7vw,80px)"><div class="kg">
+<div><p class="ey">${T(S.kgEy)}</p><h2 class="h2 bb">${T(S.kgH)}</h2><p class="kgp">${T(S.kgP)}</p></div>
+<div class="kgfee"><span class="ib">${icon.talk}</span><p class="amt"><small>USD</small>150</p><p>${T(S.kgFee)}</p></div>
+</div></section>
+
 <section class="w" id="compare" style="padding-top:clamp(64px,8vw,96px)">
 <p class="ey">${T(S.cmpEy)}</p><h2 class="h2 bb">${T(S.cmpH)}</h2>
 <div class="cmp"><table><thead><tr><th>${T(S.cTour)}</th><th>${T(S.cStops)}</th><th>${T(S.cMom)}</th><th>${T(S.cPace)}</th><th>${T(S.cMeals)}</th><th style="text-align:right">${T(S.cPrice)}</th></tr></thead><tbody>${rows}</tbody></table></div>
 <p class="note">${T(S.cmpNote)}</p>
 </section>
 
-<section class="w" id="services" style="padding-top:clamp(72px,9vw,110px);padding-bottom:clamp(72px,9vw,110px)">
+<section class="w" id="services" style="padding-top:clamp(72px,9vw,110px);padding-bottom:clamp(64px,8vw,96px)">
 <div class="center"><p class="ey">${T(S.svcEy)}</p><h2 class="h2 bb">${T(S.svcA)} <span class="sc">${T(S.svcB)}</span></h2></div>
 <div class="svc">${svc}</div>
 </section>
+
+<section class="w" id="licences" style="padding-bottom:clamp(72px,9vw,110px)">
+<div class="center"><p class="ey">${T(S.licEy)}</p><h2 class="h2 bb">${T(S.licH)}</h2></div>
+<div class="certs">${D.certs.map((c, i) => `<article class="card cert">
+<button class="thumb" data-cert="${i}" aria-label="${T(S.licView)}: ${T(c.title)}"><img src="${c.img}" alt="" loading="lazy"></button>
+<div class="cb"><p class="iss">${T(c.issuer)}</p><h3>${T(c.title)}</h3>
+<dl><div><dt>${T(S.holder)}</dt><dd>${esc(c.holder)}</dd></div>${c.rows.map(([k, v]) => `<div><dt>${T(k)}</dt><dd>${T(v)}</dd></div>`).join('')}</dl>
+${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
+<button class="btn ghost" data-cert="${i}">${T(S.licView)}</button></div></article>`).join('')}</div>
+</section>
+<dialog id="certbox" class="certbox"><form method="dialog"><button class="x" aria-label="${T(S.close)}">✕</button></form><img id="certimg" alt=""></dialog>
 
 `;
 }
@@ -172,6 +199,7 @@ function vTour(x) {
 <aside class="side">
 <div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${x.price.toLocaleString('en-US')}</p><p>${T(S.rateNote)} · ${T(x.meals)}</p><p>${T(S.rateTerms)}</p>
 </div>
+<div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p></div>
 <div class="card" style="padding:22px;font-size:15px;color:#2C3D63"><b style="color:var(--navy)">${T(S.mine)}</b><p style="margin:6px 0 0">${T(S.mineP)}</p>
 </div>
 </aside>
@@ -232,7 +260,7 @@ function guess() {
 
 function chrome() {
   const nav = document.getElementById('nav');
-  const items = [['home', S.home], ['tours', S.tours], ['compare', S.compare], ['services', S.services]];
+  const items = [['home', S.home], ['tours', S.tours], ['compare', S.compare], ['services', S.services], ['licences', S.licences]];
   nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }
@@ -255,6 +283,8 @@ function carousel() {
 
 /* ---------- events ---------- */
 document.addEventListener('click', (e) => {
+  const cb = e.target.closest('[data-cert]');
+  if (cb) { const c = D.certs[+cb.dataset.cert]; const d = document.getElementById('certbox'); const im = document.getElementById('certimg'); im.src = c.img; im.alt = t(c.title); try { d.showModal(); } catch (err) { d.setAttribute('open', ''); } return; }
   const el = e.target.closest('[data-tour],[data-go],[data-nav],[data-scroll],[data-lang]');
   if (!el) return;
   const nav = document.getElementById('nav');

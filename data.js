@@ -23,6 +23,40 @@ window.DT = {
     'Southern Coast': ['Southern Coast', '남부 해안', '南海岸']
   },
 
+
+  certs: [
+    {
+      img: 'img/cert-caa.jpg', holder: 'Deima Travels & Tours',
+      issuer: ['Civil Aviation Authority of Sri Lanka', '스리랑카 민간항공청', 'スリランカ民間航空局'],
+      title: ['Air Transport Licence, Group B (passenger transport)', '항공 운송 면허 B그룹 (여객 운송)', '航空運送事業免許 グループB（旅客運送）'],
+      rows: [
+        [['Licence no.', '면허 번호', '免許番号'], ['B-209', 'B-209', 'B-209']],
+        [['Valid until', '유효기간', '有効期限'], ['15 March 2027', '2027년 3월 15일', '2027年3月15日']],
+        [['First issued', '최초 발급', '初回発行'], ['7 July 2016', '2016년 7월 7일', '2016年7月7日']]
+      ]
+    },
+    {
+      img: 'img/cert-incorporation.jpg', holder: 'Deima Travels and Tours (Pvt) Ltd',
+      issuer: ['Registrar General of Companies, Sri Lanka', '스리랑카 회사등록청', 'スリランカ会社登記局'],
+      title: ['Certificate of Incorporation', '법인 설립 증명서', '会社設立証明書'],
+      rows: [
+        [['Company no.', '회사 번호', '会社番号'], ['PV 00215901', 'PV 00215901', 'PV 00215901']],
+        [['Incorporated', '설립일', '設立日'], ['27 September 2019', '2019년 9월 27일', '2019年9月27日']],
+        [['Under', '근거 법령', '根拠法'], ['Companies Act No. 7 of 2007', '2007년 회사법 제7호', '2007年会社法第7号']]
+      ]
+    },
+    {
+      img: 'img/cert-sltda.jpg', holder: 'Deima Great Escapes (Pvt) Ltd',
+      issuer: ['Sri Lanka Tourism Development Authority', '스리랑카 관광개발청', 'スリランカ観光開発局'],
+      title: ['Travel agency registration (provisional)', '여행사 등록 (임시)', '旅行代理店登録（仮登録）'],
+      rows: [
+        [['Registration no.', '등록 번호', '登録番号'], ['SLTDA/SQA/PRO/TA/0100', 'SLTDA/SQA/PRO/TA/0100', 'SLTDA/SQA/PRO/TA/0100']],
+        [['Registered', '등록일', '登録日'], ['10 March 2022', '2022년 3월 10일', '2022年3月10日']]
+      ],
+      note: ['Deima Great Escapes is a Deima Group company.', 'Deima Great Escapes는 Deima Group 계열사입니다.', 'Deima Great EscapesはDeima Groupの一員です。']
+    }
+  ],
+
   common: {
     inc: [
       ['6 nights in the listed hotels or similar, on the stated meal basis', '명시된 호텔 또는 동급 호텔 6박 (명시된 식사 조건)', '記載ホテルまたは同等クラスで6泊（記載の食事条件）'],
