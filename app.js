@@ -88,6 +88,31 @@ const S = {
     [['Volume rebates', '볼륨 리베이트', 'ボリュームリベート'], ['2–4% for partners sending 100+ guests a year', '연 100명 이상 송객 시 2~4%', '年間100名以上の送客で2〜4%']]
   ],
   tmRead: ['Read the full terms', '전체 약관 보기', '規約の全文を見る'], tmTour: ['Booking & cancellation terms', '예약 및 취소 약관', '予約・キャンセル規約'],
+  mcNav: ['MICE', 'MICE', 'MICE'], mcEy: ['MICE & corporate events', 'MICE · 기업 행사', 'MICE・企業イベント'],
+  mcA: ['Meetings, incentives,', '회의, 인센티브,', '会議、インセンティブ、'], mcB: ['conferences & exhibitions', '컨퍼런스와 전시회', '国際会議・展示会'],
+  mcLead: ['Deima is an inbound destination management company in Colombo. We plan and run corporate groups of 15 to 1,000+ guests across Sri Lanka, from the first proposal to the last airport transfer.', 'Deima는 콜롬보의 인바운드 DMC(현지 행사 운영사)입니다. 첫 제안서부터 마지막 공항 송영까지, 15명에서 1,000명 이상의 기업 단체를 스리랑카 전역에서 기획하고 운영합니다.', 'Deimaはコロンボのインバウンドの現地手配会社（DMC）です。最初の提案から最後の空港送迎まで、15名から1,000名以上の企業団体をスリランカ全土で企画・運営します。'],
+  rfpBtn: ['Request a proposal', '제안서 요청', '提案を依頼する'], mcMore: ['Explore MICE & events', 'MICE · 기업 행사 보기', 'MICE・企業イベントを見る'],
+  pillH: ['Four kinds of event', '네 가지 행사 유형', '4つのイベントの種類'], groupL: ['Group & stay', '인원 · 숙박', '人数・宿泊'], needL: ['What we arrange', '준비 사항', '手配内容'],
+  stEy: ['From request to gala night', '요청부터 갈라 나이트까지', 'ご依頼からガラナイトまで'], stH: ['How a MICE project works', 'MICE 프로젝트 진행 방식', 'MICEプロジェクトの流れ'],
+  whyH: ['Why Sri Lanka', '왜 스리랑카인가', 'なぜスリランカなのか'],
+  venEy: ['Venue directory', '행사장 안내', '会場ガイド'], venH: ['Venues & destination hubs', '행사장 · 거점 지역', '会場・拠点エリア'], venLbl: ['Flagship venues & partner hotels', '대표 행사장 · 파트너 호텔', '主な会場・提携ホテル'],
+  bestL: ['Best for', '추천 행사', 'おすすめ'], hiL: ['Signature highlight', '대표 경험', '見どころ'], filterL: ['Filter by region', '지역별 보기', '地域で絞り込む'],
+  expH: ['Signature experiences', '대표 체험 프로그램', '特別な体験'], dmcH: ['Why Deima for MICE', 'MICE를 Deima와 함께하는 이유', 'MICEをDeimaに任せる理由'],
+  rfpEy: ['Request for proposal', '제안 요청서(RFP)', '提案依頼書（RFP）'], rfpH: ['Tell us about your event', '행사에 대해 알려주세요', 'イベントについてお聞かせください'],
+  rfpLead: ['Send the details below and the MICE desk replies with a custom proposal within 24–48 hours.', '아래 내용을 보내주시면 MICE 데스크가 24~48시간 이내에 맞춤 제안서를 보내드립니다.', '以下の内容をお送りいただくと、MICEデスクが24〜48時間以内にオーダーメイドの提案書をお送りします。'],
+  fName: ['Contact person & title', '담당자 · 직함', 'ご担当者・役職'], fNamePh: ['e.g. Jane Kim, Senior Event Manager', '예: 김지은, 이벤트 매니저', '例：山田花子、イベントマネージャー'],
+  fCo: ['Company / travel agency', '회사 / 여행사명', '会社 / 旅行会社名'], fMail: ['Corporate email', '회사 이메일', '会社のメールアドレス'], fPhone: ['WhatsApp / phone (with country code)', 'WhatsApp / 전화 (국가번호 포함)', 'WhatsApp / 電話（国番号付き）'],
+  fMarket: ['Country / source market', '국가 / 송출 시장', '国 / 送客市場'], fCat: ['Event type', '행사 유형', 'イベントの種類'], fSize: ['Group size', '인원', '人数'],
+  fArr: ['Arrival date', '도착일', '到着日'], fDep: ['Departure date', '출발일', '出発日'], fFlex: ['Dates are flexible', '날짜 조정 가능', '日程は調整可能'],
+  fDest: ['Preferred destinations', '희망 지역', '希望エリア'], fHotel: ['Hotel category', '호텔 등급', 'ホテルのランク'], fRooms: ['Estimated rooms (twin / single)', '예상 객실 수 (트윈 / 싱글)', '予定客室数（ツイン / シングル）'],
+  fMeet: ['Meeting / gala needs', '회의 · 갈라 요구 사항', '会議・ガラの要件'], fSvc: ['Special services', '특별 서비스', '特別サービス'], fBud: ['Budget per guest', '1인당 예산', '1人あたりの予算'],
+  fNotes: ['Event brief / notes', '행사 개요 / 메모', 'イベント概要 / メモ'], fNotesPh: ['Goals, programme ideas, VIPs, dietary needs… If you have a brief file, attach it to the email.', '행사 목적, 프로그램 아이디어, VIP, 식이 요구 등. 브리프 파일이 있으면 이메일에 첨부해 주세요.', '目的、プログラム案、VIP、食事の制限など。資料があればメールに添付してください。'],
+  fPick: ['Select', '선택', '選択'], fSend: ['Prepare my request', '요청서 만들기', '依頼内容を作成'], fReq: ['required', '필수', '必須'],
+  rfpDoneH: ['Almost done: send it to Deima', '마지막 단계: Deima로 보내주세요', 'あと一歩：Deimaへお送りください'],
+  rfpDoneP: ['Open it in your email app (attach your event brief if you have one), or copy it and send it to inboundtravel@deimagroup.com.', '이메일 앱에서 열거나(행사 브리프가 있으면 첨부), 복사해서 inboundtravel@deimagroup.com 으로 보내주세요.', 'メールアプリで開く（資料があれば添付）、またはコピーして inboundtravel@deimagroup.com へお送りください。'],
+  mOpen: ['Open in email', '이메일로 열기', 'メールで開く'], mCopy: ['Copy text', '텍스트 복사', 'テキストをコピー'], mCopied: ['Copied', '복사됨', 'コピーしました'],
+  mNeed: ['Please fill this in.', '입력해 주세요.', 'ご入力ください。'], mBad: ['Please enter a valid email.', '올바른 이메일을 입력해 주세요.', '正しいメールアドレスをご入力ください。'], mPickOne: ['Please choose at least one.', '하나 이상 선택해 주세요.', '1つ以上お選びください。'],
+  subjM: ['MICE request for proposal', 'MICE 제안 요청', 'MICE提案依頼'],
   fTag: ['Your Journey, Our Expertise', 'Your Journey, Our Expertise', 'Your Journey, Our Expertise'],
   /* tour page */
   fDur: ['Duration', '기간', '期間'], fDurV: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
@@ -215,6 +240,7 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <section class="w" id="services" style="padding-top:clamp(72px,9vw,110px);padding-bottom:clamp(72px,9vw,110px)">
 <div class="center"><p class="ey">${T(S.svcEy)}</p><h2 class="h2 bb">${T(S.svcA)} <span class="sc">${T(S.svcB)}</span></h2></div>
 <div class="svc">${svc}</div>
+<div class="center" style="margin-top:28px"><a class="btn" href="#${pre()}mice" data-go="mice">${T(S.mcMore)} ${icon.arrow}</a></div>
 </section>
 
 <section class="w" id="terms-sum" style="padding-bottom:clamp(64px,8vw,96px)">
@@ -366,6 +392,118 @@ ${calcHtml(x)}
 function dayTitle(a) { return T(a).replace(/→/g, '<span aria-hidden="true" style="color:#7AA3D9"> → </span>'); }
 
 
+function vMice() {
+  const M = D.mice, R = M.rfp;
+  const req = `<abbr title="${T(S.fReq)}" style="text-decoration:none;color:#C2410C">*</abbr>`;
+  const sel = (name, opts, label, required) => `<label class="f"><span>${label}${required ? ' ' + req : ''}</span><select name="${name}" ${required ? 'required' : ''}><option value="">${T(S.fPick)}</option>${opts.map((o) => `<option value="${esc(Array.isArray(o) ? o[0] : o)}">${Array.isArray(o) ? T(o) : esc(o)}</option>`).join('')}</select><span class="err" hidden></span></label>`;
+  const chk = (name, opts, label, required) => `<fieldset class="full" data-group="${name}" ${required ? 'data-req="1"' : ''}><legend>${label}${required ? ' ' + req : ''}</legend><div class="chips">${opts.map((o) => `<label><input type="checkbox" name="${name}" value="${esc(o[0])}">${T(o)}</label>`).join('')}</div><span class="err" hidden></span></fieldset>`;
+  return `
+<section class="thero"><div class="box mchero"><img src="img/hero-beach.webp" alt="" fetchpriority="high">
+<div class="w"><p class="crumb"><button data-go="home">${T(S.home)}</button> / MICE</p><p class="ey" style="color:#9CCBFB;margin-top:10px">${T(S.mcEy)}</p><h1 class="bb">${T(S.mcA)} <span class="sc" style="color:#7CC4FA">${T(S.mcB)}</span></h1>
+<p class="mclead">${T(S.mcLead)}</p><button class="btn" style="background:#7CC4FA;color:#071E4A" data-scroll="rfp">${T(S.rfpBtn)} ${icon.arrow}</button></div>
+</div></section>
+<div class="w"><dl class="facts mcstats">${M.stats.map(([a, b]) => `<div><dd>${T(a)}</dd><dt>${T(b)}</dt></div>`).join('')}</dl></div>
+
+<section class="w" style="padding-top:clamp(56px,7vw,88px)">
+<h2 class="h2 bb">${T(S.pillH)}</h2>
+<div class="pill4">${M.pillars.map((p) => `<article class="card"><span class="pk bb">${p.k}</span><h3>${T(p.name)}</h3><p>${T(p.what)}</p><dl><dt>${T(S.groupL)}</dt><dd>${T(p.size)}</dd><dt>${T(S.needL)}</dt><dd>${T(p.needs)}</dd></dl></article>`).join('')}</div>
+</section>
+
+<section class="dark" style="margin-top:clamp(56px,7vw,88px)"><div class="w band">
+<p class="ey">${T(S.stEy)}</p><h2 class="h2 bb">${T(S.stH)}</h2>
+<ol class="stages">${M.stages.map(([h, p], i) => `<li><span class="bb">${i + 1}</span><h3>${T(h)}</h3><p>${T(p)}</p></li>`).join('')}</ol>
+</div></section>
+
+<section class="w" style="padding-top:clamp(56px,7vw,88px)">
+<h2 class="h2 bb">${T(S.whyH)}</h2>
+<div class="why4">${M.why.map(([h, p]) => `<div class="card"><h3>${T(h)}</h3><p>${T(p)}</p></div>`).join('')}</div>
+</section>
+
+<section class="w" id="venues" style="padding-top:clamp(56px,7vw,88px)">
+<p class="ey">${T(S.venEy)}</p><h2 class="h2 bb">${T(S.venH)}</h2>
+<div class="vfilter" role="group" aria-label="${T(S.filterL)}">${M.regions.map(([k, n], i) => `<button data-reg="${k}" class="${i === 0 ? 'on' : ''}" aria-pressed="${i === 0}">${T(n)}</button>`).join('')}</div>
+<div class="hubs">${M.hubs.map((h) => `<article class="card hub" data-r="${h.r}"><div class="hph${h.img ? '' : ' noimg'}">${h.img ? `<img src="${h.img}" alt="" loading="lazy">` : ''}<h3>${T(h.name)}</h3></div><div class="hbd"><p class="lb">${T(S.venLbl)}</p><p class="vn">${esc(h.venues)}</p><p class="lb">${T(S.bestL)}</p><p>${T(h.best)}</p><p class="lb">${T(S.hiL)}</p><p>${T(h.hi)}</p></div></article>`).join('')}</div>
+</section>
+
+<section class="w" style="padding-top:clamp(56px,7vw,88px)">
+<h2 class="h2 bb">${T(S.expH)}</h2>
+<div class="why4 exp">${M.exp.map(([h, p]) => `<div class="card"><h3>${T(h)}</h3><p>${T(p)}</p></div>`).join('')}</div>
+</section>
+
+<section class="w" style="padding-top:clamp(56px,7vw,88px)">
+<div class="dmc"><h2 class="h2 bb">${T(S.dmcH)}</h2><ul>${M.dmc.map(([h, p]) => `<li><span class="ib">${icon.check}</span><div><b>${T(h)}</b><p>${T(p)}</p></div></li>`).join('')}</ul></div>
+</section>
+
+<section class="w" id="rfp" style="padding-top:clamp(56px,7vw,88px);padding-bottom:clamp(64px,8vw,100px)">
+<div class="rfpwrap">
+<div><p class="ey">${T(S.rfpEy)}</p><h2 class="h2 bb">${T(S.rfpH)}</h2><p class="intro" style="margin-top:12px">${T(S.rfpLead)}</p>
+<p class="note">inboundtravel@deimagroup.com · +94 112 366 966 · +94 713 321 321</p></div>
+<form class="form rfp" id="rfpForm" novalidate>
+<label class="f"><span>${T(S.fName)} ${req}</span><input name="name" required placeholder="${T(S.fNamePh)}" autocomplete="name"><span class="err" hidden></span></label>
+<label class="f"><span>${T(S.fCo)} ${req}</span><input name="company" required autocomplete="organization"><span class="err" hidden></span></label>
+<label class="f"><span>${T(S.fMail)} ${req}</span><input name="email" type="email" required autocomplete="email"><span class="err" hidden></span></label>
+<label class="f"><span>${T(S.fPhone)} ${req}</span><input name="phone" type="tel" required placeholder="+82 10 …" autocomplete="tel"><span class="err" hidden></span></label>
+${sel('market', R.markets, T(S.fMarket), true)}
+${sel('size', R.sizes, T(S.fSize), true)}
+${chk('category', R.cats, T(S.fCat), true)}
+<label class="f"><span>${T(S.fArr)} ${req}</span><input name="arrival" type="date" required><span class="err" hidden></span></label>
+<label class="f"><span>${T(S.fDep)} ${req}</span><input name="departure" type="date" required><span class="err" hidden></span></label>
+<label class="flex full"><input type="checkbox" name="flexible" value="yes"> ${T(S.fFlex)}</label>
+${chk('dest', R.dests, T(S.fDest), false)}
+${sel('hotel', R.hotel, T(S.fHotel), true)}
+<label class="f"><span>${T(S.fRooms)} ${req}</span><input name="rooms" required placeholder="40 / 10"><span class="err" hidden></span></label>
+${chk('meeting', R.meet, T(S.fMeet), false)}
+${chk('services', R.svc, T(S.fSvc), false)}
+${sel('budget', R.budget, T(S.fBud), false)}
+<label class="f full">${T(S.fNotes)}<textarea name="notes" rows="4" placeholder="${T(S.fNotesPh)}"></textarea></label>
+<button class="btn full" type="submit" style="min-height:56px;font-size:16.5px">${T(S.fSend)}</button>
+<div class="done" id="rfpDone" hidden></div>
+</form>
+</div>
+</section>
+<a class="btn rfpfab noprint" href="#rfp" data-scroll="rfp">${T(S.rfpBtn)}</a>`;
+}
+
+function rfpInit() {
+  document.querySelectorAll('.vfilter button').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.vfilter button').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    document.querySelectorAll('.hub').forEach((h) => { h.hidden = b.dataset.reg !== 'all' && h.dataset.r !== b.dataset.reg; });
+  }));
+  const fab = document.querySelector('.rfpfab'), sec = document.getElementById('rfp');
+  if (fab && sec && 'IntersectionObserver' in window) new IntersectionObserver((en) => { fab.hidden = en[0].isIntersecting; }, { rootMargin: '0px 0px -30% 0px' }).observe(sec);
+  const f = document.getElementById('rfpForm'); if (!f) return;
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let first = null;
+    const flag = (el, msg) => { const err = el.querySelector(':scope > .err') || el.parentElement.querySelector('.err'); if (err) { err.textContent = msg; err.hidden = !msg; } if (msg && !first) first = el; };
+    f.querySelectorAll('[required]').forEach((inp) => {
+      let msg = '';
+      if (!inp.value.trim()) msg = t(S.mNeed);
+      else if (inp.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(inp.value.trim())) msg = t(S.mBad);
+      inp.setAttribute('aria-invalid', msg ? 'true' : 'false'); flag(inp, msg);
+    });
+    f.querySelectorAll('fieldset[data-req]').forEach((fs) => flag(fs, fs.querySelector('input:checked') ? '' : t(S.mPickOne)));
+    if (first) { (first.focus ? first : first.querySelector('input')).focus(); return; }
+    const fd = new FormData(f), all = (k) => fd.getAll(k).join(', ') || '—';
+    const body = ['MICE request for proposal · Deima Travels & Tours', '',
+      'Contact: ' + fd.get('name'), 'Company / agency: ' + fd.get('company'), 'Email: ' + fd.get('email'), 'WhatsApp / phone: ' + fd.get('phone'),
+      'Source market: ' + fd.get('market'), 'Event type: ' + all('category'), 'Group size: ' + fd.get('size'),
+      'Dates: ' + fd.get('arrival') + ' to ' + fd.get('departure') + (fd.get('flexible') ? ' (flexible)' : ''),
+      'Destinations: ' + all('dest'), 'Hotel category: ' + fd.get('hotel'), 'Rooms (twin / single): ' + fd.get('rooms'),
+      'Meeting / gala needs: ' + all('meeting'), 'Special services: ' + all('services'), 'Budget per guest: ' + (fd.get('budget') || '—'),
+      '', 'Event brief / notes:', fd.get('notes') || '—'].join('\n');
+    const mail = 'mailto:inboundtravel@deimagroup.com?subject=' + encodeURIComponent(t(S.subjM) + ' · ' + fd.get('company')) + '&body=' + encodeURIComponent(body);
+    const box = document.getElementById('rfpDone'); box.hidden = false;
+    box.innerHTML = `<h3>${T(S.rfpDoneH)}</h3><p>${T(S.rfpDoneP)}</p><pre id="rfpSum"></pre><div class="acts"><a class="btn" href="${mail}">${T(S.mOpen)}</a><button type="button" class="btn ghost" id="rfpCp">${T(S.mCopy)}</button></div>`;
+    document.getElementById('rfpSum').textContent = body;
+    document.getElementById('rfpCp').onclick = async (ev) => {
+      try { await navigator.clipboard.writeText(body); ev.target.textContent = t(S.mCopied); }
+      catch (err) { const r = document.createRange(); r.selectNodeContents(document.getElementById('rfpSum')); const sl = getSelection(); sl.removeAllRanges(); sl.addRange(r); }
+    };
+    box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+}
+
 function vTerms() {
   const M = D.terms;
   const pay = M.pay.map(([a, b, c, d]) => `<tr><th scope="row">${T(a)}</th><td data-l="${T(S.tmDep)}">${T(b)}</td><td data-l="${T(S.tmSecond)}">${T(c)}</td><td data-l="${T(S.tmBal)}">${T(d)}</td></tr>`).join('');
@@ -428,6 +566,7 @@ function render(scrollTop) {
   document.documentElement.lang = lang;
   let html, title = 'Deima Travels Partners';
   if (view.startsWith('tour-') && tour(view.slice(5))) { const x = tour(view.slice(5)); html = vTour(x); title = t(x.name) + ' · Deima Travels'; }
+  else if (view === 'mice') { html = vMice(); title = t(S.mcEy) + ' · Deima Travels'; }
   else if (view === 'terms') { html = vTerms(); title = t(S.tmTitle) + ' · Deima Travels'; }
   else { view = 'home'; html = vHome(); }
   app.innerHTML = html;
@@ -437,6 +576,7 @@ function render(scrollTop) {
   if (scrollTop) window.scrollTo(0, 0);
   clearTimeout(galTimer);
   if (view === 'home') { carousel(); galleryInit(); }
+  if (view === 'mice') rfpInit();
   if (view === 'terms') { const pb = document.getElementById('printBtn'); if (pb) pb.onclick = () => { try { window.print(); } catch (err) { /* printing blocked */ } }; }
   if (view.startsWith('tour-')) { calcInit(); const pb = document.getElementById('printBtn'); if (pb) pb.onclick = () => { try { window.print(); } catch (err) { /* printing blocked in this frame */ } }; }
 }
@@ -449,13 +589,14 @@ function chrome() {
   const nav = document.getElementById('nav');
   const items = [['licences', S.licences], ['tours', S.tours], ['gallery', S.galNav], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services], ['contact', S.ctNav]];
   items.splice(items.length - 1, 0, ['terms', S.tmNav]);
-  nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) || (k === 'terms' && view === 'terms') ? 'on' : ''}">${T(s)}</button>`).join('');
+  items.splice(items.findIndex((x) => x[0] === 'services') + 1, 0, ['mice', S.mcNav]);
+  nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) || (k === 'terms' && view === 'terms') || (k === 'mice' && view === 'mice') ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }
 
 function scrollToId(id) {
   const go = () => { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-  if (view !== 'home') { setHash('home'); requestAnimationFrame(go); } else go();
+  if (view !== 'home' && !document.getElementById(id)) { setHash('home'); requestAnimationFrame(go); } else go();
 }
 
 function carousel() {
@@ -482,7 +623,7 @@ document.addEventListener('click', (e) => {
   if (el.dataset.tour) setHash('tour-' + el.dataset.tour);
   else if (el.dataset.go) { setHash(el.dataset.go); if (el.dataset.then) requestAnimationFrame(() => scrollToId(el.dataset.then)); }
   else if (el.dataset.scroll) scrollToId(el.dataset.scroll);
-  else if (el.dataset.nav) { const k = el.dataset.nav; if (k === 'home' || k === 'terms') { setHash(k); } else scrollToId(k); }
+  else if (el.dataset.nav) { const k = el.dataset.nav; if (k === 'home' || k === 'terms' || k === 'mice') { setHash(k); } else scrollToId(k); }
 });
 function setHashKeep() {
   const v = view === 'home' ? '' : view;
