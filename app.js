@@ -75,6 +75,19 @@ const S = {
   galEy: ['Guest spotlight', '고객 스포트라이트', 'ゲストの思い出'], galA: ['Trips we have', '저희가 함께한', '私たちが届けた'], galB: ['made happen', '여행의 순간', '旅の思い出'],
   galP: ['Real Deima guests from Korea, Japan and around the world. A new photo every few seconds.', '한국, 일본, 그리고 전 세계에서 온 실제 Deima 고객들입니다. 몇 초마다 새로운 사진이 나타납니다.', '韓国・日本をはじめ世界中から来た、実際のDeimaのお客さまです。数秒ごとに写真が切り替わります。'],
   galPause: ['Pause slideshow', '슬라이드 멈춤', 'スライドを一時停止'], galPlay: ['Play slideshow', '슬라이드 재생', 'スライドを再生'], galNav: ['Gallery', '갤러리', 'ギャラリー'],
+  tmNav: ['Terms', '예약 약관', '取引条件'], tmEy: ['B2B trading terms & conditions', 'B2B 거래 약관', 'B2B取引規約'],
+  tmTitle: ['Partner booking terms', '파트너 예약 약관', 'パートナー予約規約'],
+  tmPay: ['Reservation & payment schedule', '예약 및 결제 일정', '予約・お支払いスケジュール'], tmCan: ['Cancellation & amendment policy', '취소 및 변경 규정', 'キャンセル・変更規定'], tmPart: ['Partnership & long-term cooperation', '파트너십 및 장기 협력 조건', 'パートナーシップ・長期協力に関する条件'],
+  tmType: ['Booking type', '예약 유형', '予約の種類'], tmDep: ['Deposit', '선금', '前金'], tmSecond: ['Second payment', '2차 결제', '第2回'], tmBal: ['Balance', '잔금', '残金'],
+  tmNotice: ['Notice before arrival', '도착 전 취소 시점', '到着前のキャンセル時期'], tmStd: ['Standard season', '일반 시즌', '通常シーズン'], tmPeak: ['Peak season (15 Dec – 15 Jan)', '성수기 (12/15~1/15)', 'ピークシーズン（12/15〜1/15）'],
+  tmHomeEy: ['Booking terms', '예약 약관', '予約規約'], tmHomeA: ['Clear terms', '명확한', 'わかりやすい'], tmHomeB: ['for partners', '파트너 조건', '取引条件'],
+  tmCards: [
+    [['FIT · 2–9 guests', 'FIT · 2~9명', 'FIT · 2〜9名'], ['30% deposit, balance 21 days before arrival', '선금 30%, 잔금은 도착 21일 전', '前金30%、残金は到着21日前']],
+    [['Groups · 10–20+', '단체 · 10~20명 이상', '団体 · 10〜20名以上'], ['25% + 25%, balance 50% 14 days before arrival', '25% + 25%, 잔금 50%는 도착 14일 전', '25% + 25%、残金50%は到着14日前']],
+    [['Free cancellation', '무료 취소', '無料キャンセル'], ['31+ days before arrival in standard season', '일반 시즌 도착 31일 전까지', '通常シーズンは到着31日前まで']],
+    [['Volume rebates', '볼륨 리베이트', 'ボリュームリベート'], ['2–4% for partners sending 100+ guests a year', '연 100명 이상 송객 시 2~4%', '年間100名以上の送客で2〜4%']]
+  ],
+  tmRead: ['Read the full terms', '전체 약관 보기', '規約の全文を見る'], tmTour: ['Booking & cancellation terms', '예약 및 취소 약관', '予約・キャンセル規約'],
   fTag: ['Your Journey, Our Expertise', 'Your Journey, Our Expertise', 'Your Journey, Our Expertise'],
   /* tour page */
   fDur: ['Duration', '기간', '期間'], fDurV: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
@@ -204,6 +217,12 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <div class="svc">${svc}</div>
 </section>
 
+<section class="w" id="terms-sum" style="padding-bottom:clamp(64px,8vw,96px)">
+<div class="tsum card">
+<div><p class="ey">${T(S.tmHomeEy)}</p><h2 class="h2 bb">${T(S.tmHomeA)} <span class="sc">${T(S.tmHomeB)}</span></h2>
+<a class="btn" href="#${pre()}terms" data-go="terms" style="margin-top:20px">${T(S.tmRead)} ${icon.arrow}</a></div>
+<ul>${S.tmCards.map(([h, p]) => `<li><b>${T(h)}</b><span>${T(p)}</span></li>`).join('')}</ul>
+</div></section>
 <section class="kit" id="contact"><img src="img/hero-beach.webp" alt="" loading="lazy"><div class="w ctin">
 <div class="cth"><p class="ey" style="color:#9CCBFB">${T(S.ctEy)}</p><h2 class="h2 bb" style="color:#fff">${T(S.ctA)} <span class="sc" style="color:#9CCBFB">${T(S.ctB)}</span></h2><p class="ctl">${T(S.ctLead)}</p></div>
 <div class="ctc">
@@ -329,6 +348,7 @@ function vTour(x) {
 </div>
 <aside class="side">
 <div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${x.price.toLocaleString('en-US')}</p><p>${T(S.rateNote)} · ${T(x.meals)}</p><p>${T(S.rateTerms)}</p>
+<a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a>
 </div>
 ${calcHtml(x)}
 <div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p></div>
@@ -346,11 +366,38 @@ ${calcHtml(x)}
 function dayTitle(a) { return T(a).replace(/→/g, '<span aria-hidden="true" style="color:#7AA3D9"> → </span>'); }
 
 
+function vTerms() {
+  const M = D.terms;
+  const pay = M.pay.map(([a, b, c, d]) => `<tr><th scope="row">${T(a)}</th><td data-l="${T(S.tmDep)}">${T(b)}</td><td data-l="${T(S.tmSecond)}">${T(c)}</td><td data-l="${T(S.tmBal)}">${T(d)}</td></tr>`).join('');
+  const can = M.cancel.map(([a, b, c]) => `<tr><th scope="row">${T(a)}</th><td data-l="${T(S.tmStd)}">${T(b)}</td><td data-l="${T(S.tmPeak)}">${T(c)}</td></tr>`).join('');
+  const part = M.partner.map(([h, p], i) => `<li class="card"><span class="pn bb">${i + 1}</span><div><h3>${T(h)}</h3><p>${T(p)}</p></div></li>`).join('');
+  return `
+<section class="thero"><div class="box tmhero"><img src="img/hero-tea.webp" alt="" fetchpriority="high">
+<div class="w"><p class="crumb"><button data-go="home">${T(S.home)}</button> / ${T(S.tmNav)}</p><p class="ey" style="color:#9CCBFB;margin-top:10px">${T(S.tmEy)}</p><h1 class="bb">${T(S.tmTitle)}</h1></div>
+</div></section>
+<div class="w terms">
+<p class="intro">${T(M.intro)}</p>
+<button class="btn ghost noprint" id="printBtn" style="margin-top:18px;width:auto">${icon.printer} ${T(S.print)}</button>
+
+<h2 class="h3 bb"><span class="sn">5.1</span> ${T(S.tmPay)}</h2>
+<div class="card tnote"><h3>${T(M.booking[0])}</h3><p>${T(M.booking[1])}</p></div>
+<div class="card ttab"><table class="tt"><thead><tr><th>${T(S.tmType)}</th><th>${T(S.tmDep)}</th><th>${T(S.tmSecond)}</th><th>${T(S.tmBal)}</th></tr></thead><tbody>${pay}</tbody></table></div>
+<ul class="tlist">${M.payNotes.map((n) => `<li>${T(n)}</li>`).join('')}</ul>
+
+<h2 class="h3 bb"><span class="sn">5.2</span> ${T(S.tmCan)}</h2>
+<div class="card ttab"><table class="tt can"><thead><tr><th>${T(S.tmNotice)}</th><th>${T(S.tmStd)}</th><th>${T(S.tmPeak)}</th></tr></thead><tbody>${can}</tbody></table></div>
+<p class="note">${T(M.cancelNote)}</p>
+
+<h2 class="h3 bb"><span class="sn">5.3</span> ${T(S.tmPart)}</h2>
+<ol class="plist">${part}</ol>
+</div>`;
+}
+
 function footer() {
   return `<div class="w grid">
 <div><img src="img/logo-white.png" alt="Deima Travels" width="499" height="160" style="height:54px;width:auto"><p>${T(S.fAbout)}</p></div>
 <div><b>${T(S.tours)}</b><p>${D.tours.map((x) => `<a href="#${pre()}tour-${x.id}" data-tour="${x.id}" style="color:rgba(255,255,255,.8);text-decoration:none">${T(x.theme)}</a>`).join('<br>')}</p></div>
-<div><b>${T(S.fLic)}</b><p>${T(S.fLic1)}<br>${T(S.fLic2)}<br>${T(S.fLic3)}</p></div>
+<div><b>${T(S.fLic)}</b><p>${T(S.fLic1)}<br>${T(S.fLic2)}<br>${T(S.fLic3)}<br><a href="#${pre()}terms" data-go="terms" style="color:#7CC4FA">${T(S.tmTitle)}</a></p></div>
 <div><b>${T(S.ctEy)}</b><p><a href="mailto:inboundtravel@deimagroup.com">inboundtravel@deimagroup.com</a><br><a href="tel:+94112366966" style="color:rgba(255,255,255,.8)">+94 112 366 966</a><br><a href="tel:+94713321321" style="color:rgba(255,255,255,.8)">+94 713 321 321</a><br>No. 483 1/1 Galle Road, Colombo 03</p></div>
 <div class="fqr"><img src="img/qr/${lang === 'en' ? 'home' : lang}.png" alt="QR code" width="104" height="104"><p>${T(S.qrHome)}</p></div>
 </div><div class="w bot">© ${new Date().getFullYear()} Deima Travels &amp; Tours · ${T(S.fTag)}</div>`;
@@ -381,6 +428,7 @@ function render(scrollTop) {
   document.documentElement.lang = lang;
   let html, title = 'Deima Travels Partners';
   if (view.startsWith('tour-') && tour(view.slice(5))) { const x = tour(view.slice(5)); html = vTour(x); title = t(x.name) + ' · Deima Travels'; }
+  else if (view === 'terms') { html = vTerms(); title = t(S.tmTitle) + ' · Deima Travels'; }
   else { view = 'home'; html = vHome(); }
   app.innerHTML = html;
   document.title = title;
@@ -389,6 +437,7 @@ function render(scrollTop) {
   if (scrollTop) window.scrollTo(0, 0);
   clearTimeout(galTimer);
   if (view === 'home') { carousel(); galleryInit(); }
+  if (view === 'terms') { const pb = document.getElementById('printBtn'); if (pb) pb.onclick = () => { try { window.print(); } catch (err) { /* printing blocked */ } }; }
   if (view.startsWith('tour-')) { calcInit(); const pb = document.getElementById('printBtn'); if (pb) pb.onclick = () => { try { window.print(); } catch (err) { /* printing blocked in this frame */ } }; }
 }
 function guess() {
@@ -399,7 +448,8 @@ function guess() {
 function chrome() {
   const nav = document.getElementById('nav');
   const items = [['licences', S.licences], ['tours', S.tours], ['gallery', S.galNav], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services], ['contact', S.ctNav]];
-  nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) ? 'on' : ''}">${T(s)}</button>`).join('');
+  items.splice(items.length - 1, 0, ['terms', S.tmNav]);
+  nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) || (k === 'terms' && view === 'terms') ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }
 
@@ -432,7 +482,7 @@ document.addEventListener('click', (e) => {
   if (el.dataset.tour) setHash('tour-' + el.dataset.tour);
   else if (el.dataset.go) { setHash(el.dataset.go); if (el.dataset.then) requestAnimationFrame(() => scrollToId(el.dataset.then)); }
   else if (el.dataset.scroll) scrollToId(el.dataset.scroll);
-  else if (el.dataset.nav) { const k = el.dataset.nav; if (k === 'home') { setHash('home'); } else scrollToId(k); }
+  else if (el.dataset.nav) { const k = el.dataset.nav; if (k === 'home' || k === 'terms') { setHash(k); } else scrollToId(k); }
 });
 function setHashKeep() {
   const v = view === 'home' ? '' : view;
