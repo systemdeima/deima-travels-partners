@@ -407,3 +407,13 @@ html[lang=ko] .mcstats dd,html[lang=ja] .mcstats dd{font:800 22px/1.2 inherit}
 .mchero .btn{margin-top:20px}
 .hph.noimg{background:radial-gradient(circle at 85% 20%,rgba(124,196,250,.45),transparent 55%),linear-gradient(135deg,#1E5BD8,#071E4A)}
 .rfpfab[hidden]{display:none}
+/* package rate breakdown */
+.price .rb{margin:16px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.18);font-size:13.5px}
+.price .rb dt{margin:10px 0 4px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sky)}
+.price .rb dt:first-child{margin-top:0}
+.price .rb dd{margin:0;display:flex;justify-content:space-between;gap:10px;padding:3px 0;color:rgba(255,255,255,.85)}
+.price .rb dd b{color:#fff;white-space:nowrap}
+.price .peak{margin-top:12px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.08);font-size:13px}
+@media(max-width:600px){.htab.two th:nth-child(4),.htab.two td:nth-child(4){display:table-cell}.htab.two td:nth-child(3){font-weight:700}}
+.htab.two td:nth-child(4){font-weight:700;color:var(--navy)}
+@media print{.price .rb dd,.price .rb dd b{color:var(--navy)}.price .peak{background:#F3F8FD}}

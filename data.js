@@ -62,6 +62,8 @@ window.DT = {
        ['This cooperation framework is governed by the laws of the Democratic Socialist Republic of Sri Lanka. Both parties agree to resolve any operational or billing discrepancies amicably through good-faith executive consultation within 14 days.', '본 협력 체계는 스리랑카 민주사회주의공화국 법률을 따릅니다. 양측은 운영 또는 정산 관련 이견을 14일 이내에 경영진 간 성실한 협의를 통해 원만히 해결하기로 합의합니다.', '本協力の枠組みはスリランカ民主社会主義共和国の法律に準拠します。双方は、運営や請求に関する相違を、14日以内に経営陣による誠実な協議を通じて円満に解決することに合意します。']]
     ]
   },
+  transport: [[2, 860, ['Sedan', '세단', 'セダン']], [4, 960, ['Flat-roof van', '밴 (플랫 루프)', 'バン（標準ルーフ）']], [6, 1100, ['High-roof van', '밴 (하이 루프)', 'バン（ハイルーフ）']], [8, 1200, ['High-roof van', '밴 (하이 루프)', 'バン（ハイルーフ）']], [10, 1340, ['Mini coach', '미니 버스', 'マイクロバス']]],
+  busPP: 120,
   guideFee: 150,
   map: {
     outline: 'M79.7,19.2 L86.9,28.6 L87.5,29.4 L88.7,30.5 L93.7,35.8 L112.7,50.4 L114.1,51.3 L114.6,51.6 L116.6,52.6 L118.5,53.8 L119.9,54.8 L122.4,56.8 L123.3,57.5 L128.2,62.5 L133.7,68.0 L137.3,71.9 L137.7,72.3 L140.2,75.7 L142.4,79.5 L142.9,80.5 L152.0,100.0 L151.8,106.8 L151.3,107.0 L150.9,107.3 L149.9,109.6 L149.9,110.2 L150.1,110.8 L150.8,111.6 L151.2,111.9 L151.8,112.1 L152.4,112.2 L152.9,112.0 L155.0,111.0 L155.5,110.7 L156.0,109.8 L162.5,113.7 L177.8,132.6 L184.0,141.5 L184.9,142.9 L185.1,143.4 L187.4,153.6 L187.4,154.2 L187.2,154.9 L186.8,155.2 L186.3,155.4 L185.6,155.5 L184.9,155.4 L184.5,155.1 L184.7,153.0 L184.5,152.4 L184.2,152.0 L183.7,151.7 L183.0,151.6 L182.4,151.7 L176.2,156.1 L175.4,156.9 L173.8,159.0 L173.9,159.5 L174.6,160.3 L175.1,160.6 L183.7,163.6 L187.5,164.4 L188.7,164.6 L189.3,164.5 L190.3,163.9 L190.7,163.5 L191.6,162.1 L191.8,161.6 L191.8,160.8 L191.6,160.3 L191.3,159.8 L191.4,159.3 L194.7,157.3 L195.3,157.2 L196.0,157.3 L198.6,160.1 L199.3,160.9 L199.5,161.5 L202.2,172.2 L202.5,173.4 L206.0,192.3 L203.8,194.2 L203.4,193.9 L202.9,194.1 L202.6,198.1 L205.9,204.1 L206.2,204.5 L216.6,214.5 L227.0,233.8 L235.5,240.7 L236.7,241.8 L237.4,242.7 L238.0,244.3 L237.9,245.8 L235.1,247.3 L235.0,249.5 L237.3,252.9 L238.6,254.2 L240.0,254.3 L242.4,257.2 L244.4,261.8 L243.6,264.2 L242.7,268.7 L242.8,269.4 L243.8,273.6 L246.9,275.6 L248.6,275.9 L249.3,272.6 L249.9,272.4 L250.5,272.5 L250.8,272.9 L253.6,279.9 L255.4,285.7 L255.6,286.9 L256.2,290.2 L256.5,292.8 L256.2,306.0 L257.6,323.0 L257.5,324.4 L256.4,329.1 L252.9,343.0 L251.0,350.3 L248.3,357.6 L246.7,359.8 L245.9,360.5 L245.8,363.7 L245.8,364.5 L245.5,365.8 L245.1,366.8 L243.5,369.8 L237.6,379.3 L236.5,381.2 L234.0,384.1 L232.2,386.1 L226.8,390.2 L204.4,406.7 L195.2,412.7 L194.1,413.1 L165.6,422.6 L161.6,423.2 L158.6,423.9 L147.4,427.7 L140.7,430.0 L136.7,432.7 L135.3,434.0 L131.5,437.0 L126.6,439.0 L114.6,443.5 L114.1,443.5 L99.3,440.5 L81.3,435.5 L80.8,435.4 L76.3,433.7 L71.6,431.6 L69.8,430.7 L62.0,421.7 L58.6,416.0 L54.6,408.1 L51.9,398.7 L48.0,386.9 L46.2,376.7 L46.1,376.1 L44.2,371.2 L41.2,363.7 L38.4,356.7 L36.4,351.9 L34.2,347.3 L33.8,346.3 L33.2,342.5 L31.5,332.1 L31.5,331.5 L31.7,330.9 L32.8,328.9 L34.3,326.7 L34.3,325.3 L33.3,311.0 L30.9,302.8 L31.5,295.0 L31.2,291.9 L29.4,280.2 L29.1,278.9 L26.0,258.0 L26.7,257.4 L27.0,254.7 L27.2,251.7 L25.7,241.9 L22.3,227.3 L21.3,223.1 L20.8,222.0 L20.1,220.5 L19.4,218.9 L18.5,216.1 L18.1,214.9 L17.8,213.7 L17.2,210.6 L16.8,205.8 L16.2,193.4 L16.3,192.8 L17.4,190.2 L19.0,187.9 L21.9,185.3 L19.3,200.4 L19.2,201.0 L19.7,212.2 L19.8,212.9 L19.9,213.5 L20.2,214.0 L21.0,214.7 L21.7,215.5 L22.2,215.8 L23.4,216.2 L26.1,216.6 L27.6,216.6 L28.8,216.3 L29.4,216.1 L29.9,215.8 L30.6,215.0 L30.8,214.5 L30.8,213.1 L30.4,212.0 L29.1,210.2 L28.9,187.5 L34.6,156.3 L34.8,155.6 L35.1,155.2 L35.5,154.9 L38.0,153.6 L40.1,152.7 L43.1,145.1 L44.0,134.9 L44.0,133.4 L41.8,122.2 L40.3,112.0 L40.4,111.3 L40.9,111.0 L46.5,107.6 L48.6,106.6 L53.6,103.2 L54.5,102.6 L55.0,101.6 L56.6,97.7 L61.3,84.7 L61.8,82.7 L63.1,77.2 L63.0,76.5 L62.5,72.0 L62.2,71.5 L61.4,70.8 L60.3,70.3 L59.9,59.2 L64.4,57.7 L70.9,52.8 L70.3,51.2 L69.7,50.2 L68.9,49.5 L66.6,47.2 L64.3,45.7 L62.8,44.9 L59.0,42.5 L56.2,40.7 L55.3,40.0 L55.0,39.5 L55.2,39.1 L56.7,39.1 L59.3,39.6 L75.7,46.1 L79.9,49.5 L101.5,50.7 L103.8,51.5 L107.0,52.9 L108.7,53.6 L109.9,54.7 L110.9,55.3 L112.1,55.6 L116.4,56.1 L116.8,55.8 L116.6,55.2 L114.3,53.7 L108.6,50.4 L100.6,46.0 L96.9,45.3 L96.5,45.4 L94.3,45.9 L92.2,46.2 L91.8,46.1 L91.5,45.9 L86.0,43.4 L84.1,41.5 L82.4,40.2 L72.6,34.5 L71.1,33.7 L70.0,33.2 L69.4,33.1 L68.7,33.2 L68.2,33.4 L67.9,33.8 L67.8,34.5 L68.0,35.0 L69.0,36.3 L70.0,36.9 L71.1,38.0 L71.4,38.5 L71.4,39.2 L71.3,39.8 L71.0,40.2 L70.5,40.5 L69.8,40.5 L62.8,38.5 L52.2,33.6 L44.1,29.0 L43.5,28.7 L43.2,28.2 L42.8,27.2 L41.3,22.6 L41.3,19.7 L46.2,15.4 L47.1,14.8 L47.7,14.6 L51.3,14.4 L52.8,14.5 L62.0,16.2 L63.2,18.9 L64.5,19.9 L67.4,20.0 L71.1,22.0 L74.4,21.8 L75.2,22.6 L77.0,26.1 L79.7,28.1 L83.4,32.8 L83.8,33.1 L88.2,36.3 L89.6,37.3 L92.3,39.1 L92.9,39.4 L98.4,41.6 L98.3,41.1 L97.9,40.7 L79.5,25.3 L74.1,19.3 L71.8,19.8 L70.3,19.7 L66.9,18.5 L66.3,18.3 L65.0,17.4 L66.8,16.0 L66.8,15.6 L66.9,15.2 L67.1,15.0 L67.4,14.8 L67.8,14.7 L75.8,13.4 L76.4,13.4 L77.1,13.6 L77.4,13.9 L77.7,14.4 L77.8,15.1 L78.1,16.3 L78.5,17.4 L79.7,19.2Z',
@@ -72,7 +74,7 @@ window.DT = {
       'Knuckles': [80.800, 7.450, 'start', 8, 4], 'Kitulgala': [80.418, 6.991, 'end', -8, 4], 'Nuwara Eliya': [80.783, 6.970, 'start', 8, 5],
       'Horton Plains': [80.800, 6.800, 'end', -8, 4], 'Ella': [81.046, 6.867, 'start', 8, 2], 'Haputale': [80.958, 6.768, 'start', 8, 13],
       'Bentota': [79.996, 6.421, 'end', -8, 4], 'Galle': [80.217, 6.053, 'end', -8, 4], 'Mirissa': [80.457, 5.948, 'middle', 0, 18],
-      'Southern Coast': [80.430, 5.970, 'middle', 0, 20], 'Tangalle': [80.797, 6.024, 'start', 8, 12], 'Yala Coast': [81.300, 6.280, 'start', 8, 4]
+      'Southern Coast': [80.430, 5.970, 'middle', 0, 20], 'Tangalle': [80.797, 6.024, 'start', 8, 12], 'Yala Coast': [81.300, 6.280, 'start', 8, 4], 'Wilpattu': [80.02, 8.45, 'start', 8, 4], 'Udawalawe': [80.88, 6.47, 'end', -8, 4], 'Yala': [81.3, 6.28, 'start', 8, 4], 'Sinharaja': [80.45, 6.4, 'end', -8, 4]
     }
   },
 
@@ -92,6 +94,7 @@ window.DT = {
     'Bentota': ['Bentota', '벤토타', 'ベントタ'],
     'Tangalle': ['Tangalle', '탕갈레', 'タンガッラ'],
     'Yala Coast': ['Yala Coast', '얄라 해안', 'ヤーラ海岸'],
+    'Wilpattu': ['Wilpattu', '윌파투', 'ウィルパットゥ'], 'Udawalawe': ['Udawalawe', '우다왈라웨', 'ウダワラウェ'], 'Yala': ['Yala', '얄라', 'ヤーラ'], 'Sinharaja': ['Sinharaja', '신하라자', 'シンハラジャ'],
     'Kitulgala': ['Kitulgala', '키툴갈라', 'キトゥルガラ'],
     'Knuckles': ['Knuckles', '너클스', 'ナックルズ'],
     'Southern Coast': ['Southern Coast', '남부 해안', '南海岸']
@@ -158,7 +161,7 @@ window.DT = {
   {
     id: 'culture', pdf: 'pdf/Deima-Cultural-Heritage-7D6N.pdf',
     img: 'img/tour-culture.webp', hero: 'img/hero-culture.webp',
-    price: 1360, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    rates: [540, 620], xpp: 250, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Culture', '문화', '文化'],
     name: ['Cultural Heritage Expedition', '문화유산 탐방', '文化遺産をめぐる旅'],
     blurb: ['Ancient capitals, the Lion Rock, cave temples and the Temple of the Tooth, finishing in colonial Galle.', '고대 왕도, 사자 바위, 석굴 사원과 불치사를 지나 콜로니얼 도시 갈레까지.', '古都、シーギリヤ・ロック、石窟寺院、仏歯寺をめぐり、コロニアルな港町ゴールへ。'],
@@ -167,7 +170,7 @@ window.DT = {
     key: ['5 UNESCO sites', '유네스코 유산 5곳', 'ユネスコ遺産5か所'],
     route: ['Colombo', 'Anuradhapura', 'Sigiriya', 'Kandy', 'Nuwara Eliya', 'Mirissa', 'Colombo'],
     moments: ['Sigiriya climb, Dambulla caves, Kandyan dance, Galle Fort', '시기리야 등반, 담불라 석굴, 캔디 전통 무용, 갈레 요새', 'シーギリヤ登頂、ダンブッラ石窟、キャンディアンダンス、ゴール旧市街'],
-    hotels: [['Anuradhapura', 'Rajarata Hotel'], ['Sigiriya', 'Camellia Resort & Spa'], ['Kandy', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Green City'], ['Mirissa', 'Mandara Resort'], ['Colombo', 'Cinnamon Lakeside']],
+    hotels: [['Anuradhapura', 'Golden Gate Ceylon Hotel', 'Rajarata Hotel'], ['Sigiriya', 'Camellia Resort & Spa', 'Jetwing Vil Uyana'], ['Kandy', 'Amaya Hills', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Red', 'Araliya Green City'], ['Mirissa', 'Mandara Resort', 'Mandara Resort'], ['Colombo', 'Fairway Colombo', 'Cinnamon Lakeside']],
     inc: [['Entrance fees: Anuradhapura, Sigiriya, Dambulla, Temple of the Tooth and Galle Fort', '입장료: 아누라다푸라, 시기리야, 담불라, 불치사, 갈레 요새', '入場料：アヌラーダプラ、シーギリヤ、ダンブッラ、仏歯寺、ゴール旧市街']],
     exc: [],
     days: [
@@ -183,7 +186,7 @@ window.DT = {
   {
     id: 'tea', lbl: { 'Nuwara Eliya': ['start', 8, -6] }, pdf: 'pdf/Deima-Ceylon-Tea-Country-7D6N.pdf',
     img: 'img/tour-tea.webp', hero: 'img/hero-tea.webp',
-    price: 1570, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    rates: [635, 695], xpp: 285, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Tea country', '티 컨트리', '紅茶の里'],
     name: ['Ceylon Tea Country Expedition', '실론 티 컨트리', 'セイロンティーの里'],
     blurb: ['Tea factories, colonial high tea, the scenic train to Ella and Lipton’s Seat.', '홍차 공장, 콜로니얼 하이티, 엘라행 산악 열차와 립톤 시트.', '紅茶工場、コロニアルなハイティー、エッラへの絶景列車とリプトンズ・シート。'],
@@ -192,7 +195,7 @@ window.DT = {
     key: ['Scenic train ride', '산악 열차 탑승', '絶景列車に乗車'],
     route: ['Colombo', 'Kandy', 'Nuwara Eliya', 'Ella', 'Haputale', 'Colombo'],
     moments: ['Tea tasting, World’s End, Nanu Oya–Ella train, Nine Arches Bridge', '홍차 테이스팅, 월즈 엔드, 나누오야–엘라 열차, 나인 아치 브리지', '紅茶テイスティング、ワールズエンド、ナヌオヤ〜エッラ列車、ナインアーチ橋'],
-    hotels: [['Kandy', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Green City'], ['Nuwara Eliya', 'Araliya Green City'], ['Ella', 'MOI Ella by DBI'], ['Ella', 'MOI Ella by DBI'], ['Colombo', 'Cinnamon Lakeside']],
+    hotels: [['Kandy', 'Amaya Hills', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Red', 'Araliya Green City'], ['Nuwara Eliya', 'Araliya Red', 'Araliya Green City'], ['Ella', 'MOI Ella by DBI', 'Hide Ella'], ['Ella', 'MOI Ella by DBI', 'Hide Ella'], ['Colombo', 'Fairway Colombo', 'Cinnamon Lakeside']],
     inc: [['Reserved seats on the scenic train, Nanu Oya to Ella', '나누오야–엘라 산악 열차 지정석', 'ナヌオヤ〜エッラ間の絶景列車 指定席'], ['Entrance fees and guided tours: Ceylon Tea Museum or tea factory, Horton Plains and Lipton’s Seat', '입장료 및 가이드 투어: 실론 티 박물관 또는 차 공장, 호튼 플레인스, 립톤 시트', '入場料・ガイド付き見学：セイロン紅茶博物館または紅茶工場、ホートン・プレインズ、リプトンズ・シート']],
     exc: [['Colonial high tea, if not pre-booked', '사전 예약하지 않은 콜로니얼 하이티', '事前予約のないコロニアル・ハイティー']],
     days: [
@@ -206,9 +209,34 @@ window.DT = {
     ]
   },
   {
+    id: 'rail', lbl: { 'Nuwara Eliya': ['start', 8, -6], 'Ella': ['start', 8, 9] },
+    img: 'img/tour-rail.webp', hero: 'img/hero-rail.webp',
+    rates: [645, 690], xpp: 280, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Scenic railway', '산악 열차', '絶景鉄道'],
+    name: ['Scenic Railway & Highland Expedition', '산악 열차 & 하이랜드 여행', '絶景鉄道と高原の旅'],
+    blurb: ['Two legs of the famous hill-country train, Horton Plains, the Nine Arches Bridge and Galle Fort.', '유명한 산악 열차 두 구간, 호튼 플레인스, 나인 아치 브리지, 갈레 요새.', '名物の高原列車2区間、ホートン・プレインズ、ナインアーチ橋、ゴール旧市街。'],
+    intro: ['Some of the world’s most beautiful railway journeys, through misty mountains, waterfalls and endless tea: from Kandy up to Nuwara Eliya, across colonial viaducts to Ella, then down to the southern plains, Galle and Colombo, with mountain tunnels, tea estates and wide highland views from the train window.', '안개 낀 산, 폭포, 끝없는 차밭을 지나는 세계에서 가장 아름다운 철도 여행입니다. 캔디에서 누와라엘리야로 올라 식민지 시대의 고가교를 건너 엘라로, 다시 남부 평원과 갈레, 콜롬보로 내려갑니다. 산속 터널과 다원, 차창 밖 고원 풍경을 즐깁니다.', '霧の山々、滝、果てしない茶畑を走る、世界屈指の美しい鉄道の旅。キャンディからヌワラエリヤへ上り、植民地時代の高架橋を渡ってエッラへ、そして南部の平原、ゴール、コロンボへ。山のトンネル、茶園、車窓からの高原の眺めを楽しみます。'],
+    pace: ['Moderate', '보통', '標準'], best: ['Rail and photo lovers', '철도·사진 애호가', '鉄道・写真好きの方'],
+    key: ['2 scenic train rides', '산악 열차 2회 탑승', '絶景列車に2回乗車'],
+    route: ['Colombo', 'Kandy', 'Nuwara Eliya', 'Ella', 'Yala', 'Galle', 'Colombo'],
+    moments: ['Kandy–Nanu Oya and Nanu Oya–Ella trains, World’s End, Nine Arches Bridge, Galle Fort', '캔디–나누오야·나누오야–엘라 열차, 월즈 엔드, 나인 아치 브리지, 갈레 요새', 'キャンディ〜ナヌオヤ・ナヌオヤ〜エッラ列車、ワールズエンド、ナインアーチ橋、ゴール旧市街'],
+    hotels: [['Kandy', 'Amaya Hills', 'Grand Kandyan'], ['Nuwara Eliya', 'Araliya Red', 'Araliya Green City'], ['Nuwara Eliya', 'Araliya Red', 'Araliya Green City'], ['Ella', 'MOI Ella by DBI', 'Hide Ella'], ['Yala', 'Mandara Rosen', 'Mandara Rosen'], ['Colombo', 'Ramada Colombo', 'Cinnamon Lakeside']],
+    inc: [['Reserved scenic-train seats, Kandy to Nanu Oya and Nanu Oya to Ella (subject to availability)', '산악 열차 지정석: 캔디–나누오야, 나누오야–엘라 (좌석 상황에 따름)', '絶景列車の指定席：キャンディ〜ナヌオヤ、ナヌオヤ〜エッラ（空席状況による）'], ['Entrance fees: Horton Plains National Park and Galle Fort', '입장료: 호튼 플레인스 국립공원, 갈레 요새', '入場料：ホートン・プレインズ国立公園、ゴール旧市街']],
+    exc: [],
+    days: [
+      [['Colombo → Kandy', '콜롬보 → 캔디', 'コロンボ → キャンディ'], ['A private drive to Kandy, the cultural capital in its mountain bowl. Visit the Temple of the Tooth Relic, then an evening show of Kandyan drumming, dance and fire-walking.', '산으로 둘러싸인 문화 수도 캔디로 이동합니다. 불치사를 방문하고 저녁에는 캔디 전통 북, 춤, 불 위 걷기 공연을 관람합니다.', '山に囲まれた文化の都キャンディへ。仏歯寺を訪れ、夜はキャンディの太鼓、踊り、火渡りのショーを鑑賞します。']],
+      [['Kandy → Nuwara Eliya by train', '캔디 → 누와라엘리야 (열차)', 'キャンディ → ヌワラエリヤ（列車）'], ['Board the Highland Scenic Train at Kandy or Peradeniya to Nanu Oya, through tunnels, pine forest, waterfalls and tea-covered valleys. Then a guided tea-factory tour and tasting in “Little England”.', '캔디 또는 페라데니야역에서 산악 열차를 타고 터널, 소나무 숲, 폭포, 차밭 계곡을 지나 나누오야로 갑니다. ‘리틀 잉글랜드’에서 차 공장 견학과 시음을 합니다.', 'キャンディまたはペラデニヤ駅から高原列車でナヌオヤへ。トンネル、松林、滝、茶畑の谷を抜けます。「リトル・イングランド」で紅茶工場の見学と試飲。']],
+      [['Horton Plains', '호튼 플레인스', 'ホートン・プレインズ'], ['An early trek across the cloud-forest plateau to World’s End, a 4,000-foot drop, and Baker’s Falls. Afternoon at leisure or a colonial high tea.', '이른 아침 구름 숲 고원을 걸어 1,200m 절벽 월즈 엔드와 베이커스 폭포를 찾습니다. 오후는 자유 시간 또는 콜로니얼 하이티.', '早朝、雲霧林の高原を歩き、約1,200mの断崖ワールズエンドとベーカーズ滝へ。午後は自由時間またはコロニアルなハイティー。']],
+      [['Nuwara Eliya → Ella by train', '누와라엘리야 → 엘라 (열차)', 'ヌワラエリヤ → エッラ（列車）'], ['The next leg of the hill-country railway from Nanu Oya to Ella, then a tuk-tuk ride or walk to the Nine Arches Bridge, built of stone and brick without steel.', '나누오야에서 엘라까지 산악 철도 다음 구간을 탑니다. 이어서 툭툭이나 도보로 철근 없이 돌과 벽돌로 지은 나인 아치 브리지를 찾습니다.', 'ナヌオヤからエッラまで、高原鉄道の次の区間へ。トゥクトゥクか徒歩で、鉄を使わず石とレンガで造られたナインアーチ橋へ。']],
+      [['Ella → Yala', '엘라 → 얄라', 'エッラ → ヤーラ'], ['A sunrise hike up Little Adam’s Peak over the Ella Gap, then down past Ravana Falls to the southern plains. Afternoon at the resort or an optional safari.', '해돋이에 리틀 아담스 피크에 올라 엘라 갭을 내려다본 뒤, 라바나 폭포를 지나 남부 평원으로 내려갑니다. 오후는 리조트 휴식 또는 선택 사파리.', '朝日とともにリトル・アダムスピークに登りエッラ・ギャップを一望。ラーワナ滝を経て南部の平原へ。午後はリゾートで休憩、またはオプションのサファリ。']],
+      [['Yala → Galle → Colombo', '얄라 → 갈레 → 콜롬보', 'ヤーラ → ゴール → コロンボ'], ['West along the southern coast to UNESCO-listed Galle Fort: 17th-century ramparts, artisan shops and the lighthouse. Then the expressway to Colombo.', '남부 해안을 따라 유네스코 유산 갈레 요새로 가서 17세기 성벽, 공방 상점, 등대를 둘러보고 고속도로로 콜롬보에 갑니다.', '南海岸を西へ、世界遺産ゴール旧市街へ。17世紀の城壁、工芸品店、灯台を散策し、高速道路でコロンボへ。']],
+      [['Colombo → departure', '콜롬보 → 출국', 'コロンボ → 出国'], ['A relaxed morning, then transfer to Bandaranaike International Airport.', '여유로운 아침 후 반다라나이케 국제공항으로 이동합니다.', 'ゆったりした朝の後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  },
+  {
     id: 'beach', pdf: 'pdf/Deima-Tropical-Beach-Coastal-7D6N.pdf',
     img: 'img/tour-beach.webp', hero: 'img/hero-beach.webp',
-    price: 1555, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    rates: [685, 775], xpp: 290, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Beach', '비치', 'ビーチ'],
     name: ['Tropical Beach & Coastal Expedition', '트로피컬 비치 & 해안', 'トロピカルビーチ＆海岸'],
     blurb: ['Golden beaches, Galle Fort, whale watching and sea-turtle conservation.', '황금빛 해변, 갈레 요새, 고래 관찰과 바다거북 보호소.', '黄金色のビーチ、ゴール旧市街、ホエールウォッチングとウミガメ保護。'],
@@ -217,9 +245,9 @@ window.DT = {
     key: ['Whale-watching coast', '고래 관찰 해안', 'クジラの海岸'],
     route: ['Colombo', 'Bentota', 'Galle', 'Mirissa', 'Tangalle', 'Yala Coast', 'Colombo'],
     moments: ['Whale & dolphin safari, turtle hatchery, Galle rampart sunsets', '고래·돌고래 사파리, 바다거북 부화장, 갈레 성벽 석양', 'クジラ・イルカのサファリ、ウミガメ孵化場、ゴール城壁の夕日'],
-    hotels: [['Bentota', 'Moi Induruwa by DBI'], ['Galle', 'Radisson Blu'], ['Mirissa', 'Mandara Resort'], ['Tangalle', 'Lagoon Paradise'], ['Yala Coast', 'Mandara Rosen'], ['Colombo', 'Pegasus Reef']],
-    inc: [['Entrance fees and boat arrangements for Galle Fort and coastal visits', '갈레 요새 및 해안 방문 입장료와 보트 수배', 'ゴール旧市街・海岸観光の入場料とボート手配']],
-    exc: [['Optional add-ons: whale-watching boat ticket, water-sports rentals, turtle hatchery donations', '선택 사항: 고래 관찰 보트 티켓, 수상 스포츠 장비 대여, 거북 부화장 기부금', 'オプション：ホエールウォッチング乗船券、マリンスポーツ用具、ウミガメ孵化場への寄付']],
+    hotels: [['Bentota', 'Moi Induruwa by DBI', 'Cinnamon Bentota Beach'], ['Galle', 'Galle Fort Hotel', 'Radisson Blu'], ['Mirissa', 'Mandara Resort', 'Mandara Resort'], ['Tangalle', 'Lagoon Paradise', 'Lagoon Paradise'], ['Yala Coast', 'Mandara Rosen', 'Mandara Rosen'], ['Colombo', 'Pegasus Reef', 'Mount Lavinia Hotel']],
+    inc: [['Sightseeing package: Galle Fort, Madu River boat safari, Yala safari, whale watching from Mirissa and a Colombo city tour', '관광 패키지: 갈레 요새, 마두 강 보트 사파리, 얄라 사파리, 미리사 고래 관찰, 콜롬보 시내 관광', '観光パッケージ：ゴール旧市街、マドゥ川ボートサファリ、ヤーラ・サファリ、ミリッサのホエールウォッチング、コロンボ市内観光'], ['Entrance fees and boat arrangements for Galle Fort and coastal visits', '갈레 요새 및 해안 방문 입장료와 보트 수배', 'ゴール旧市街・海岸観光の入場料とボート手配']],
+    exc: [['Optional add-ons: water-sports rentals and turtle hatchery donations', '선택 사항: 수상 스포츠 장비 대여, 거북 부화장 기부금', 'オプション：マリンスポーツ用具のレンタル、ウミガメ孵化場への寄付']],
     days: [
       [['Colombo → Bentota', '콜롬보 → 벤토타', 'コロンボ → ベントタ'], ['Down the southern coastal highway to Bentota’s wide golden beaches and calm lagoon. Afternoon under the palms and a sunset on the Indian Ocean.', '남부 해안 고속도로를 따라 넓은 황금빛 해변과 잔잔한 석호의 벤토타로. 야자수 아래 오후와 인도양 석양을 즐깁니다.', '南部海岸道路でベントタへ。広い黄金の砂浜と穏やかなラグーン。ヤシの木陰で過ごし、インド洋の夕日を。']],
       [['Bentota → Galle', '벤토타 → 갈레', 'ベントタ → ゴール'], ['A turtle hatchery on the way, then UNESCO-listed Galle Fort: Dutch colonial streets, cafés and sunset from the ramparts.', '가는 길에 바다거북 부화장을 들른 뒤, 유네스코 유산 갈레 요새의 네덜란드풍 거리와 카페, 성벽 위 석양을 즐깁니다.', '途中でウミガメ孵化場へ。世界遺産ゴール旧市街のオランダ植民地時代の街並みとカフェ、城壁からの夕日。']],
@@ -231,9 +259,34 @@ window.DT = {
     ]
   },
   {
+    id: 'wildlife', lbl: { 'Udawalawe': ['middle', 0, -11], 'Sinharaja': ['end', -8, 10] },
+    img: 'img/tour-wildlife.webp', hero: 'img/hero-wildlife.webp',
+    rates: [690, 710], xpp: 430, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Wildlife', '야생동물', '野生動物'],
+    name: ['Wildlife Expedition', '야생동물 사파리 여행', '野生動物サファリの旅'],
+    blurb: ['Six national parks and reserves: leopards in Wilpattu and Yala, elephant herds in Udawalawe and the Sinharaja rainforest.', '국립공원·보호구역 6곳: 윌파투와 얄라의 표범, 우다왈라웨의 코끼리 떼, 신하라자 열대우림.', '6つの国立公園・保護区：ウィルパットゥとヤーラのヒョウ、ウダワラウェのゾウの群れ、シンハラジャ熱帯雨林。'],
+    intro: ['Sri Lanka’s best national parks, misty highlands and ancient rainforest in one week: from the dry-zone wilderness of Wilpattu to the cloud forests of Horton Plains, the elephants of Udawalawe, the wetlands of Bundala, leopard country in Yala and the UNESCO-listed Sinharaja Rainforest.', '스리랑카 최고의 국립공원과 안개 낀 고원, 오래된 열대우림을 일주일에 담았습니다. 건조 지대 윌파투에서 호튼 플레인스의 구름 숲, 우다왈라웨의 코끼리, 분달라 습지, 얄라의 표범 서식지, 유네스코 유산 신하라자 열대우림까지 이어집니다.', 'スリランカ屈指の国立公園、霧の高原、太古の熱帯雨林を1週間で。乾燥地帯のウィルパットゥから、ホートン・プレインズの雲霧林、ウダワラウェのゾウ、ブンダラの湿地、ヤーラのヒョウの生息地、世界遺産シンハラジャ熱帯雨林へ。'],
+    pace: ['Moderate', '보통', '標準'], best: ['Nature and photo lovers', '자연·사진 애호가', '自然・写真好きの方'],
+    key: ['6 parks & reserves', '공원·보호구역 6곳', '公園・保護区6か所'],
+    route: ['Colombo', 'Wilpattu', 'Nuwara Eliya', 'Udawalawe', 'Yala', 'Sinharaja', 'Colombo'],
+    moments: ['Wilpattu safari, World’s End, Bundala birdlife, full-day Yala safari, Sinharaja walk', '윌파투 사파리, 월즈 엔드, 분달라 탐조, 얄라 종일 사파리, 신하라자 숲길', 'ウィルパットゥ・サファリ、ワールズエンド、ブンダラの野鳥、ヤーラ終日サファリ、シンハラジャの森歩き'],
+    hotels: [['Anuradhapura', 'Rajarata Hotel', 'Golden Gate Hotel'], ['Nuwara Eliya', 'Araliya Red', 'Araliya Green Hills'], ['Udawalawe', 'Grand Udawalawe', 'Grand Udawalawe'], ['Yala', 'Mandara Rosen', 'Charya Resort & Spa'], ['Yala', 'Mandara Rosen', 'Charya Resort & Spa'], ['Sinharaja', 'Boulder Garden', 'Boulder Garden']],
+    inc: [['Entrance fees: Wilpattu, Horton Plains, Udawalawe, Bundala and Yala national parks, and Sinharaja Rainforest', '입장료: 윌파투, 호튼 플레인스, 우다왈라웨, 분달라, 얄라 국립공원 및 신하라자 열대우림', '入場料：ウィルパットゥ、ホートン・プレインズ、ウダワラウェ、ブンダラ、ヤーラの各国立公園、シンハラジャ熱帯雨林']],
+    exc: [],
+    days: [
+      [['Colombo → Wilpattu', '콜롬보 → 윌파투', 'コロンボ → ウィルパットゥ'], ['Drive to Wilpattu, Sri Lanka’s largest national park, known for its natural lakes (“villus”) and quiet trails. Evening safari for leopards, sloth bears, deer, crocodiles and elephants. Overnight in Anuradhapura.', '자연 호수 ‘빌루’로 유명한 스리랑카 최대의 국립공원 윌파투로 이동합니다. 저녁 사파리에서 표범, 느림보곰, 사슴, 악어, 코끼리를 찾습니다. 아누라다푸라 숙박.', '天然の湖「ヴィル」で知られるスリランカ最大の国立公園ウィルパットゥへ。夕方のサファリでヒョウ、ナマケグマ、シカ、ワニ、ゾウを探します。アヌラーダプラ泊。']],
+      [['Wilpattu → Horton Plains → Nuwara Eliya', '윌파투 → 호튼 플레인스 → 누와라엘리야', 'ウィルパットゥ → ホートン・プレインズ → ヌワラエリヤ'], ['From dry forest up into tea country and a guided hike in Horton Plains to World’s End and Baker’s Falls, then on to Nuwara Eliya.', '건조림에서 차 산지로 올라가 호튼 플레인스에서 월즈 엔드와 베이커스 폭포까지 가이드 트레킹을 한 뒤 누와라엘리야로 갑니다.', '乾燥林から茶畑の高原へ。ホートン・プレインズでワールズエンドとベーカーズ滝へのガイド付きハイキングの後、ヌワラエリヤへ。']],
+      [['Nuwara Eliya → Udawalawe', '누와라엘리야 → 우다왈라웨', 'ヌワラエリヤ → ウダワラウェ'], ['Down through tea estates and mountain villages to the plains of Udawalawe, famous for its large herds of wild Asian elephants.', '차밭과 산골 마을을 지나 야생 아시아코끼리 떼로 유명한 우다왈라웨 평원으로 내려갑니다.', '茶園と山村を抜け、野生のアジアゾウの群れで有名なウダワラウェの平原へ下ります。']],
+      [['Udawalawe → Bundala → Yala', '우다왈라웨 → 분달라 → 얄라', 'ウダワラウェ → ブンダラ → ヤーラ'], ['An afternoon safari in Bundala, a Ramsar wetland of lagoons and dunes with flamingos, pelicans, storks, elephants and crocodiles, then on to Yala.', '석호와 사구가 있는 람사르 습지 분달라에서 오후 사파리를 즐기며 플라밍고, 펠리컨, 황새, 코끼리, 악어를 만난 뒤 얄라로 갑니다.', 'ラグーンと砂丘のラムサール湿地ブンダラで午後のサファリ。フラミンゴ、ペリカン、コウノトリ、ゾウ、ワニを観察し、ヤーラへ。']],
+      [['Yala full-day safari', '얄라 종일 사파리', 'ヤーラ終日サファリ'], ['A full-day private safari in Yala, home to one of the world’s highest densities of leopards, with sloth bears, elephants, jackals and 200+ bird species, and a packed bush lunch in the park.', '세계에서 표범 밀도가 가장 높은 곳 중 하나인 얄라에서 종일 전용 사파리를 즐깁니다. 느림보곰, 코끼리, 자칼, 200종 이상의 새를 만나고 공원 안에서 도시락 점심을 먹습니다.', '世界有数のヒョウ密度を誇るヤーラで終日のプライベートサファリ。ナマケグマ、ゾウ、ジャッカル、200種以上の鳥を探し、園内で弁当の昼食。']],
+      [['Yala → Sinharaja', '얄라 → 신하라자', 'ヤーラ → シンハラジャ'], ['Through villages and rice fields to the UNESCO-listed Sinharaja Rainforest for a guided walk on the forest edge and the sounds of the forest at night.', '마을과 논을 지나 유네스코 유산 신하라자 열대우림으로 가서 숲 가장자리를 가이드와 걷고 밤의 숲 소리를 듣습니다.', '村や田んぼを抜け、世界遺産シンハラジャ熱帯雨林へ。森の縁をガイドと歩き、夜の森の音に耳を澄ませます。']],
+      [['Sinharaja → Colombo', '신하라자 → 콜롬보', 'シンハラジャ → コロンボ'], ['A relaxed morning in the rainforest, then the drive back to Colombo.', '열대우림에서 여유로운 아침을 보낸 뒤 콜롬보로 돌아갑니다.', '熱帯雨林でゆっくり朝を過ごし、コロンボへ戻ります。']]
+    ]
+  },
+  {
     id: 'culinary', pdf: 'pdf/Deima-Culinary-Food-7D6N.pdf',
     img: 'img/tour-culinary.webp', hero: 'img/hero-culinary.webp',
-    price: 1520, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    rates: [570, 660], xpp: 200, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Culinary', '미식', '食'],
     name: ['Culinary & Food Expedition', '미식 & 푸드', '食と料理の旅'],
     blurb: ['Street food, village cooking, spice gardens and a seaside cooking class.', '길거리 음식, 마을 요리 체험, 향신료 정원, 해변 쿠킹 클래스.', '屋台料理、村の料理体験、スパイスガーデン、海辺の料理教室。'],
@@ -242,7 +295,7 @@ window.DT = {
     key: ['3 cooking classes', '요리 체험 3회', '料理体験3回'],
     route: ['Colombo', 'Sigiriya', 'Matale', 'Kandy', 'Nuwara Eliya', 'Galle', 'Colombo'],
     moments: ['Village cooking, spice garden, high tea, seaside cooking class', '마을 요리 체험, 향신료 정원, 하이티, 해변 쿠킹 클래스', '村の料理体験、スパイスガーデン、ハイティー、海辺の料理教室'],
-    hotels: [['Colombo', 'Cinnamon Lakeside'], ['Sigiriya', 'Camellia Resort & Spa'], ['Kandy', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Green City'], ['Galle', 'Moi Induruwa'], ['Colombo', 'Cinnamon Lakeside']],
+    hotels: [['Colombo', 'Fairway Colombo', 'Cinnamon Lakeside'], ['Sigiriya', 'Camellia Resort & Spa', 'Camellia Resort & Spa'], ['Kandy', 'Amaya Hills', 'Amaya Hills'], ['Nuwara Eliya', 'Araliya Red', 'Araliya Green City'], ['Galle', 'Moi Induruwa', 'Mandara Resort & Spa'], ['Colombo', 'Fairway Colombo', 'Cinnamon Lakeside']],
     inc: [['Entrance fees and guided tours: spice garden, village cooking demonstration, tea-factory tasting and cooking masterclasses', '입장료 및 가이드 투어: 향신료 정원, 마을 요리 시연, 차 공장 테이스팅, 쿠킹 마스터클래스', '入場料・ガイド付き体験：スパイスガーデン、村の料理実演、紅茶工場テイスティング、料理マスタークラス']],
     exc: [],
     days: [
@@ -284,7 +337,7 @@ window.DT = {
   {
     id: 'adventure', lbl: { 'Nuwara Eliya': ['middle', 0, 22], 'Kitulgala': ['middle', 0, -11], 'Ella': ['start', 8, -4] }, pdf: 'pdf/Deima-Adventure-Adrenaline-7D6N.pdf',
     img: 'img/tour-adventure.webp', hero: 'img/hero-adventure.webp',
-    price: 1390, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    rates: [580, 705], xpp: 155, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Adventure', '어드벤처', 'アドベンチャー'],
     name: ['Adventure & Adrenaline Expedition', '어드벤처 & 액티비티', 'アドベンチャー＆アクティビティ'],
     blurb: ['White-water rafting, ziplines, the World’s End trek and water sports.', '래프팅, 집라인, 월즈 엔드 트레킹과 수상 스포츠.', 'ラフティング、ジップライン、ワールズエンド・トレッキング、マリンスポーツ。'],
@@ -293,7 +346,7 @@ window.DT = {
     key: ['4 treks & rafting', '트레킹 4회 & 래프팅', 'トレッキング4回＆ラフティング'],
     route: ['Colombo', 'Kitulgala', 'Ella', 'Nuwara Eliya', 'Knuckles', 'Bentota', 'Colombo'],
     moments: ['Rafting, Ella Rock, Knuckles trek, jet ski, mangrove safari', '래프팅, 엘라 록, 너클스 트레킹, 제트스키, 맹그로브 사파리', 'ラフティング、エッラ・ロック、ナックルズ・トレッキング、ジェットスキー、マングローブ・サファリ'],
-    hotels: [['Kitulgala', 'Plantation Hotel or similar'], ['Ella', 'MOI Ella by DBI'], ['Nuwara Eliya', 'Araliya Green City'], ['Knuckles', 'The Riv Eco Villa or similar'], ['Bentota', 'Moi Induruwa'], ['Colombo', 'Cinnamon Lakeside / Amari Colombo']],
+    hotels: [['Kitulgala', 'Plantation Hotel or similar', 'Moksha at Kitulgala or similar'], ['Ella', 'MOI Ella by DBI', 'Newburgh Ella or similar'], ['Nuwara Eliya', 'Araliya Red', 'Araliya Green Hills'], ['Knuckles', 'The Riv Eco Villa or similar', 'The Riv Eco Villa or similar'], ['Bentota', 'Moi Induruwa', 'Cinnamon Bentota Beach'], ['Colombo', 'Fairway Colombo', 'Cinnamon Lakeside']],
     inc: [['Entrance fees for Horton Plains and the Knuckles trekking tracks', '호튼 플레인스 및 너클스 트레킹 코스 입장료', 'ホートン・プレインズとナックルズのトレッキングコース入場料']],
     exc: [['Optional activities: rafting permits, zipline tickets, water-sports rentals', '선택 액티비티: 래프팅 허가, 집라인 티켓, 수상 스포츠 장비 대여', 'オプション：ラフティング許可、ジップライン、マリンスポーツ用具']],
     days: [

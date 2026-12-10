@@ -11,7 +11,7 @@ const S = {
   heroA: ['Your ground partner in', '스리랑카 현지,', 'スリランカの'],
   heroB: ['Sri Lanka', '믿을 수 있는 지상 파트너', '現地パートナーとして。'],
   heroLead: ['You sell the trip. We run every kilometre on the island: hotels, private chauffeur transport, sightseeing and experiences, from one partner desk in Colombo.', '상품 판매는 귀사가, 섬 안의 모든 일정은 저희가. 호텔, 전용 차량과 기사, 관광과 체험까지 콜롬보의 파트너 데스크 한 곳에서 책임집니다.', '販売は御社、島内のすべての手配は私たちに。ホテル、専用車とドライバー、観光・体験まで、コロンボのパートナーデスクが一括で対応します。'],
-  seeTours: ['See the 6 tours', '투어 6종 보기', '6つのツアーを見る'],
+  seeTours: ['See the 8 tours', '투어 8종 보기', '8つのツアーを見る'],
   prev: ['Previous', '이전', '前へ'], next: ['Next', '다음', '次へ'],
   trust: [
     [['IATA Accredited', 'IATA 공인', 'IATA公認'], ['Air ticketing in-house', '항공권 자체 발권', '航空券を自社発券']],
@@ -22,11 +22,11 @@ const S = {
     [['Korean-speaking guides', '한국어 전문 가이드', '韓国語ガイド'], ['Professional · USD 150 / day', '전문 가이드 · 1일 USD 150', 'プロのガイド · 1日 USD 150']]
   ],
   toursEy: ['Signature tours · 7 days / 6 nights', '시그니처 투어 · 7일 / 6박', 'シグネチャーツアー · 7日間 / 6泊'],
-  toursA: ['Six ready-to-sell', '바로 판매할 수 있는', 'すぐに販売できる'], toursB: ['itineraries', '일정 6종', '6つの行程'],
+  toursA: ['Eight ready-to-sell', '바로 판매할 수 있는', 'すぐに販売できる'], toursB: ['itineraries', '일정 8종', '8つの行程'],
   toursLead: ['Every tour starts and ends in Colombo and runs in a private air-conditioned vehicle with an English-speaking chauffeur. All can be shortened, extended or upgraded.', '모든 일정은 콜롬보에서 시작하고 끝나며, 영어 가능 기사와 전용 에어컨 차량으로 진행됩니다. 단축·연장·업그레이드가 가능합니다.', 'すべてコロンボ発着、英語を話すドライバーと専用エアコン車で巡ります。短縮・延泊・アップグレードも承ります。'],
   dur: ['7D / 6N', '7일 / 6박', '7日間 / 6泊'], from: ['From', '1인', 'お一人様'], pp: ['per person', '부터', 'から'],
   bestFor: ['Best for', '추천', 'おすすめ'],
-  cmpEy: ['At a glance', '한눈에 보기', 'ひと目でわかる'], cmpH: ['Compare all six tours', '6개 투어 비교', '6つのツアーを比較'], cmpBtn: ['Compare tours', '투어 비교하기', 'ツアーを比較'],
+  cmpEy: ['At a glance', '한눈에 보기', 'ひと目でわかる'], cmpH: ['Compare all eight tours', '8개 투어 비교', '8つのツアーを比較'], cmpBtn: ['Compare tours', '투어 비교하기', 'ツアーを比較'],
   cTour: ['Tour', '투어', 'ツアー'], cStops: ['Overnight stops', '숙박지', '宿泊地'], cMom: ['Highlights', '하이라이트', 'ハイライト'],
   cPace: ['Pace', '일정 강도', 'ペース'], cMeals: ['Meals', '식사', '食事'], cPrice: ['Per person', '1인 요금', 'お一人様'],
   cmpNote: ['Per person sharing a double or twin room, in USD, as published in each itinerary. Rates change with hotel, tax, fuel and currency changes; partner and group rates may differ.', '2인 1실 기준 1인 요금(USD)이며 각 일정표에 공시된 금액입니다. 호텔·세금·유류·환율 변동에 따라 바뀔 수 있으며, 파트너 및 그룹 요금은 다를 수 있습니다.', '2名1室利用時のお一人様料金（USD）で、各行程表の記載額です。ホテル・税金・燃料・為替の変動により変わる場合があります。パートナー・団体料金は異なる場合があります。'],
@@ -41,7 +41,7 @@ const S = {
   fLic: ['Licences', '인가', '認可'], fLic1: ['IATA Accredited', 'IATA 공인', 'IATA公認'], fLic2: ['CAA Air Transport Licence B-209', '민간항공청 항공 운송 면허 B-209', '民間航空局 航空運送事業免許 B-209'], fLic3: ['Company No. PV 00215901', '회사 번호 PV 00215901', '会社番号 PV 00215901'],
   kgEy: ['For Korean groups', '한국 단체 고객을 위해', '韓国からのお客さまに'],
   kgH: ['Professional Korean guides', '한국어 전문 가이드', '韓国語専門ガイド'],
-  kgP: ['Add a professional Korean-speaking guide to any of the six tours, or to a custom itinerary, so your guests hear Sri Lanka’s history, food and culture in their own language.', '6개 투어 또는 맞춤 일정에 한국어 전문 가이드를 추가할 수 있습니다. 고객이 스리랑카의 역사와 음식, 문화를 모국어로 들을 수 있습니다.', '6つのツアーやオーダーメイドの行程に、プロの韓国語ガイドを追加できます。スリランカの歴史や食、文化を韓国語でご案内します。'],
+  kgP: ['Add a professional Korean-speaking guide to any of our tours, or to a custom itinerary, so your guests hear Sri Lanka’s history, food and culture in their own language.', '모든 투어 또는 맞춤 일정에 한국어 전문 가이드를 추가할 수 있습니다. 고객이 스리랑카의 역사와 음식, 문화를 모국어로 들을 수 있습니다.', 'すべてのツアーやオーダーメイドの行程に、プロの韓国語ガイドを追加できます。スリランカの歴史や食、文化を韓国語でご案内します。'],
   kgFee: ['per day', '1일 기준', '1日あたり'], kgPer: ['/ day', '/ 1일', '/ 1日'],
   kgShort: ['Professional Korean guide', '한국어 전문 가이드', '韓国語専門ガイド'],
   kgAdd: ['Optional add-on', '선택 추가', 'オプション'],
@@ -56,8 +56,16 @@ const S = {
   ],
   trvNote: ['Flight schedules change by season; check current timetables with the airline.', '운항 일정은 시즌별로 바뀌니 항공사에서 최신 시간표를 확인하세요.', '運航スケジュールは季節により変わります。最新の時刻表は航空会社でご確認ください。'],
   calH: ['Price estimate', '요금 계산', '料金シミュレーション'], calPax: ['Travellers', '인원', '人数'], calGuide: ['Korean guide days', '한국어 가이드 일수', '韓国語ガイド日数'],
+  h4: ['4-star', '4성급', '4つ星'], h5: ['5-star', '5성급', '5つ星'],
+  rateFrom: ['per person · 2 travellers · 4-star hotels', '1인 요금 · 2인 여행 · 4성급 호텔', 'お一人様 · 2名旅行 · 4つ星ホテル'],
+  rbHotel: ['Hotels (per person, sharing a twin room)', '호텔 (2인 1실, 1인당)', 'ホテル（2名1室、お一人様）'],
+  rbSight: ['Sightseeing & entrance package', '관광·입장료 패키지', '観光・入場料パッケージ'], rbPP: ['per person', '1인당', 'お一人様'],
+  rbTrans: ['Private vehicle & chauffeur, whole trip (per vehicle)', '전용 차량 + 기사, 전 일정 (차량당)', '専用車＋ドライバー、全行程（1台あたり）'],
+  paxU: ['travellers', '명', '名'], busRow: ['11+ travellers, coach', '11명 이상, 버스', '11名以上、バス'], busFrom: ['from USD 120 per person', '1인 USD 120부터', 'お一人様USD 120から'],
+  peak: ['Not valid 20 Dec – 10 Jan. Rates may change with government, hotel or fuel costs and currency movements.', '12월 20일~1월 10일에는 적용되지 않습니다. 정부·호텔 정책, 유류비, 환율에 따라 변동될 수 있습니다.', '12月20日〜1月10日は対象外です。政府・ホテルの方針、燃料費、為替により変動する場合があります。'],
+  calHotel: ['Hotels', '호텔 등급', 'ホテルのランク'], calHot: ['Hotels', '호텔', 'ホテル'], calSight: ['Sightseeing', '관광·입장료', '観光・入場料'], calVeh: ['Private vehicle', '전용 차량', '専用車'],
   calTour: ['Tour', '투어', 'ツアー'], calGd: ['Korean guide', '한국어 가이드', '韓国語ガイド'], calTotal: ['Estimated total', '예상 합계', '合計（目安）'], calPP: ['Per person', '1인당', 'お一人様あたり'],
-  calNote: ['Estimate from the published rate, sharing double or twin rooms. Single rooms, children and large groups are priced separately.', '공시 요금(2인 1실) 기준 예상 금액입니다. 1인실, 아동, 대규모 단체는 별도 요금입니다.', '公示料金（2名1室）に基づく目安です。1名1室、お子さま、大人数の団体は別料金です。'],
+  calNote: ['Estimate from Deima’s published rates, sharing twin rooms. Single rooms, children and 20 Dec – 10 Jan are priced separately. Over 10 travellers, the coach is estimated at USD 120 per person.', 'Deima 공시 요금(2인 1실) 기준 예상 금액입니다. 1인실, 아동, 12월 20일~1월 10일은 별도 요금입니다. 11명 이상은 버스 요금을 1인 USD 120으로 계산했습니다.', 'Deimaの公示料金（2名1室）に基づく目安です。1名1室、お子さま、12月20日〜1月10日は別料金です。11名以上はバス料金をお一人様USD 120で計算しています。'],
   none: ['None', '없음', 'なし'], daysU: ['days', '일', '日'], fewer: ['Fewer', '줄이기', '減らす'], more: ['More', '늘리기', '増やす'],
   routeNote: ['Straight lines between overnight stops, not road routes.', '숙박지를 직선으로 연결한 그림이며 실제 도로 경로가 아닙니다.', '宿泊地を直線で結んだ図で、実際の道路ルートではありません。'],
   mapAlt: ['Map of Sri Lanka showing this tour’s overnight stops', '이 투어의 숙박지를 표시한 스리랑카 지도', 'このツアーの宿泊地を示したスリランカの地図'],
@@ -139,6 +147,8 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const T = (a) => esc(t(a));
 const P = (name) => esc(t(D.places[name] || [name]));
 const usd = (n) => 'USD ' + n.toLocaleString('en-US');
+const vehCost = (n) => { const r = D.transport.find((v) => v[0] >= n); return r ? r[1] : D.busPP * n; };
+const pp = (x, tier, n) => x.rates ? x.rates[tier || 0] + x.xpp + Math.round(vehCost(n || 2) / (n || 2)) : x.price;
 const tour = (id) => D.tours.find((x) => x.id === id);
 const icon = {
   check: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12l5 5L19 7"/></svg>',
@@ -166,13 +176,13 @@ function vHome() {
   const cards = D.tours.map((x) => `<button class="tc" data-tour="${x.id}">
     <div class="ph"><img src="${x.img}" alt="" loading="lazy"><span class="tag l">${T(x.theme)}</span><span class="tag r">${T(S.dur)}</span></div>
     <div class="bd"><h3>${T(x.name)}</h3><p class="rt">${icon.pin}${x.route.slice(1, -1).map(P).join(' · ')}</p><p class="bl">${T(x.blurb)}</p>
-    <div class="ft2"><span class="pr">${T(S.from)} <b>${usd(x.price)}</b></span><span class="pr" style="text-align:right">${T(S.bestFor)}<b style="font-size:14px;white-space:normal">${T(x.best)}</b></span><span class="go">${icon.arrow}</span></div></div></button>`).join('');
+    <div class="ft2"><span class="pr">${T(S.from)} <b>${usd(pp(x))}</b></span><span class="pr" style="text-align:right">${T(S.bestFor)}<b style="font-size:14px;white-space:normal">${T(x.best)}</b></span><span class="go">${icon.arrow}</span></div></div></button>`).join('');
   const rows = D.tours.map((x) => `<tr><td><button data-tour="${x.id}">${T(x.name)}</button></td>
     <td data-l="${T(S.cStops)}">${uniq(x.hotels.map((h) => h[0])).map(P).join(', ')}</td>
     <td data-l="${T(S.cMom)}">${T(x.moments)}</td>
     <td data-l="${T(S.cPace)}"><span class="pill">${T(x.pace)}</span></td>
     <td data-l="${T(S.cMeals)}">${T(x.meals)}</td>
-    <td data-l="${T(S.cPrice)}" class="num">${usd(x.price)}</td></tr>`).join('');
+    <td data-l="${T(S.cPrice)}" class="num">${usd(pp(x))}</td></tr>`).join('');
   const svcIc = [icon.car, icon.ppl, icon.talk, icon.plane];
   const svc = S.svc.map(([h, p], i) => `<div class="card"><span class="ib">${svcIc[i]}</span><h3 class="bb">${T(h)}</h3><p>${T(p)}</p></div>`).join('');
   return `
@@ -284,27 +294,33 @@ function mapSvg(x) {
 
 function calcHtml(x) {
   const opts = [0, 1, 2, 3, 4, 5, 6, 7].map((n) => `<option value="${n}" ${n === 0 ? 'selected' : ''}>${n ? n + ' ' + T(S.daysU) : T(S.none)}</option>`).join('');
-  return `<div class="card calc" data-price="${x.price}">
+  const r = x.rates;
+  return `<div class="card calc" data-id="${x.id}">
 <h3>${T(S.calH)}</h3>
+${r ? `<div class="crow"><label for="tier">${T(S.calHotel)}</label><select id="tier"><option value="0">${T(S.h4)}</option><option value="1">${T(S.h5)}</option></select></div>` : ''}
 <div class="crow"><label for="pax">${T(S.calPax)}</label><div class="step"><button type="button" data-step="-1" aria-label="${T(S.fewer)}">−</button><input id="pax" type="number" inputmode="numeric" min="2" max="60" value="2"><button type="button" data-step="1" aria-label="${T(S.more)}">+</button></div></div>
 <div class="crow"><label for="gdays">${T(S.calGuide)}</label><select id="gdays">${opts}</select></div>
-<dl class="cres"><div><dt>${T(S.calTour)}</dt><dd id="cTour"></dd></div><div><dt>${T(S.calGd)}</dt><dd id="cGuide"></dd></div><div class="tot"><dt>${T(S.calTotal)}</dt><dd id="cTotal"></dd></div><div><dt>${T(S.calPP)}</dt><dd id="cPP"></dd></div></dl>
+<dl class="cres">${r ? `<div><dt>${T(S.calHot)}</dt><dd id="cHot"></dd></div><div><dt>${T(S.calSight)}</dt><dd id="cSight"></dd></div><div><dt>${T(S.calVeh)}</dt><dd id="cVeh"></dd></div>` : `<div><dt>${T(S.calTour)}</dt><dd id="cTour"></dd></div>`}<div><dt>${T(S.calGd)}</dt><dd id="cGuide"></dd></div><div class="tot"><dt>${T(S.calTotal)}</dt><dd id="cTotal"></dd></div><div><dt>${T(S.calPP)}</dt><dd id="cPP"></dd></div></dl>
 <p class="cnote">${T(S.calNote)}</p></div>`;
 }
 function calcInit() {
   const c = document.querySelector('.calc'); if (!c) return;
-  const price = +c.dataset.price, pax = c.querySelector('#pax'), gd = c.querySelector('#gdays');
+  const x = tour(c.dataset.id), pax = c.querySelector('#pax'), gd = c.querySelector('#gdays'), tier = c.querySelector('#tier');
   const upd = () => {
     let n = Math.round(+pax.value || 2); n = Math.max(2, Math.min(60, n));
-    const tour = price * n, guide = D.guideFee * (+gd.value), tot = tour + guide;
-    c.querySelector('#cTour').textContent = usd(tour);
+    let trip;
+    if (x.rates) {
+      const hot = x.rates[+tier.value] * n, sight = x.xpp * n, veh = vehCost(n); trip = hot + sight + veh;
+      c.querySelector('#cHot').textContent = usd(hot); c.querySelector('#cSight').textContent = usd(sight); c.querySelector('#cVeh').textContent = usd(veh);
+    } else { trip = x.price * n; c.querySelector('#cTour').textContent = usd(trip); }
+    const guide = D.guideFee * (+gd.value), tot = trip + guide;
     c.querySelector('#cGuide').textContent = +gd.value ? usd(guide) : '—';
     c.querySelector('#cTotal').textContent = usd(tot);
     c.querySelector('#cPP').textContent = usd(Math.round(tot / n));
   };
   c.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => { pax.value = Math.max(2, Math.min(60, (+pax.value || 2) + +b.dataset.step)); upd(); }));
   pax.addEventListener('input', upd); pax.addEventListener('change', () => { pax.value = Math.max(2, Math.min(60, Math.round(+pax.value || 2))); upd(); });
-  gd.addEventListener('change', upd); upd();
+  gd.addEventListener('change', upd); if (tier) tier.addEventListener('change', upd); upd();
 }
 let galTimer = null;
 function galleryInit() {
@@ -347,7 +363,8 @@ function vTour(x) {
     const stay = h ? `${T(S.night)} · ${P(h[0])}` : T(S.depart);
     return `<li class="card"><div class="dn"><small>${T(S.day)}</small><b>${i + 1}</b></div><div><h4>${dayTitle(d[0])}</h4><p>${T(d[1])}</p><span class="stay">${icon.bed}${stay}</span></div></li>`;
   }).join('');
-  const hot = x.hotels.map((h, i) => `<tr><td>${i + 1}</td><td>${P(h[0])}</td><td>${esc(h[1])}</td><td>Deluxe</td></tr>`).join('');
+  const two = x.hotels[0].length > 2;
+  const hot = x.hotels.map((h, i) => `<tr><td>${i + 1}</td><td>${P(h[0])}</td><td>${esc(h[1])}</td>${two ? `<td>${esc(h[2])}</td>` : '<td>Deluxe</td>'}</tr>`).join('');
   const more = D.tours.filter((o) => o.id !== x.id).map((o) => `<button data-tour="${o.id}"><img src="${o.img}" alt="" loading="lazy"><span class="bb">${T(o.theme)}</span></button>`).join('');
   const facts = [[S.fDur, S.fDurV], [S.fStart, S.fStartV], [S.fTrans, S.fTransV], [S.cMeals, x.meals], [S.cPace, x.pace], [S.bestFor, x.best], [S.fHi, x.key]];
   return `
@@ -363,7 +380,7 @@ function vTour(x) {
 <h2 class="h3 bb">${T(S.daysH)}</h2>
 <ol class="days">${days}</ol>
 <h2 class="h3 bb">${T(S.hotH)}</h2>
-<div class="card htab"><table><thead><tr><th>${T(S.hDay)}</th><th>${T(S.hLoc)}</th><th>${T(S.hHotel)}</th><th>${T(S.hRoom)}</th></tr></thead><tbody>${hot}</tbody></table></div>
+<div class="card htab${two ? ' two' : ''}"><table><thead><tr><th>${T(S.hDay)}</th><th>${T(S.hLoc)}</th>${two ? `<th>${T(S.h4)}</th><th>${T(S.h5)}</th>` : `<th>${T(S.hHotel)}</th><th>${T(S.hRoom)}</th>`}</tr></thead><tbody>${hot}</tbody></table></div>
 <p class="note">${T(S.hNote)}</p>
 <div class="ie" style="margin-top:36px">
 <div class="card"><h4>${T(S.incH)}</h4><ul style="color:#1E5BD8">${li(inc, icon.check)}</ul></div>
@@ -373,7 +390,11 @@ function vTour(x) {
 <p class="note">${T(S.terms)}</p>
 </div>
 <aside class="side">
-<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${x.price.toLocaleString('en-US')}</p><p>${T(S.rateNote)} · ${T(x.meals)}</p><p>${T(S.rateTerms)}</p>
+<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${pp(x).toLocaleString('en-US')}</p><p>${x.rates ? T(S.rateFrom) : T(S.rateNote)} · ${T(x.meals)}</p>
+${x.rates ? `<dl class="rb"><dt>${T(S.rbHotel)}</dt><dd><span>${T(S.h4)}</span><b>${usd(x.rates[0])}</b></dd><dd><span>${T(S.h5)}</span><b>${usd(x.rates[1])}</b></dd>
+<dt>${T(S.rbSight)}</dt><dd><span>${T(S.rbPP)}</span><b>${usd(x.xpp)}</b></dd>
+<dt>${T(S.rbTrans)}</dt>${D.transport.map(([n, c, v]) => `<dd><span>${n} ${T(S.paxU)} · ${T(v)}</span><b>${usd(c)}</b></dd>`).join('')}<dd><span>${T(S.busRow)}</span><b>${T(S.busFrom)}</b></dd></dl>
+<p class="peak">${T(S.peak)}</p>` : ''}<p>${T(S.rateTerms)}</p>
 <a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a>
 </div>
 ${calcHtml(x)}
