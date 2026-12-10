@@ -69,13 +69,6 @@ const S = {
   grpH: ['Price per person by group size', '인원별 1인 요금', '人数別のお一人様料金'], grpPax: ['Travellers', '인원', '人数'],
   grpNote: ['USD per person sharing twin rooms: hotels, private vehicle and sightseeing package. Over 10 travellers, ask for a coach quote. Not valid 20 Dec – 10 Jan.', '2인 1실 기준 1인 요금(USD)으로 호텔, 전용 차량, 관광 패키지를 포함합니다. 11명 이상은 버스 견적을 문의해 주세요. 12월 20일~1월 10일 제외.', '2名1室利用時のお一人様料金（USD）で、ホテル、専用車、観光パッケージを含みます。11名以上はバスのお見積もりをご依頼ください。12月20日〜1月10日は対象外。'],
   tipsH: ['Good to know', '여행 전 안내', 'ご出発前に'],
-  lkEy: ['Partner rates', '파트너 요금', 'パートナー料金'], lkH: ['Enter your partner code', '파트너 코드를 입력하세요', 'パートナーコードを入力'],
-  lkP: ['Net rates, group prices and the quote calculator are for contracted partner agencies.', '넷 요금, 인원별 요금, 견적 계산기는 계약 파트너 여행사 전용입니다.', 'ネット料金、人数別料金、見積もり計算は契約パートナー旅行会社専用です。'],
-  lkPh: ['Partner code', '파트너 코드', 'パートナーコード'], lkBtn: ['View rates', '요금 보기', '料金を見る'], lkBusy: ['Checking…', '확인 중…', '確認中…'],
-  lkBad: ['That code did not work. Please check it and try again.', '코드가 맞지 않습니다. 다시 확인해 주세요.', 'コードが正しくありません。もう一度ご確認ください。'],
-  lkNo: ['This browser cannot open the rates. Please use an up-to-date browser.', '이 브라우저에서는 요금을 열 수 없습니다. 최신 브라우저를 사용해 주세요.', 'このブラウザでは料金を表示できません。最新のブラウザをご利用ください。'],
-  lkAsk: ['No code yet? Ask the partner desk:', '코드가 없으신가요? 파트너 데스크에 문의하세요:', 'コードをお持ちでない方はパートナーデスクへ：'],
-  lkTag: ['Partner rates', '파트너 요금', 'パートナー料金'], lkOn: ['Partner rates are open on this device.', '이 기기에서 파트너 요금이 열려 있습니다.', 'この端末でパートナー料金を表示中です。'], lkOff: ['Lock rates', '요금 잠그기', '料金をロック'],
   qH: ['Request this quote', '이 견적 요청하기', 'この見積もりを依頼'], qAg: ['Agency name', '여행사명', '旅行会社名'], qMail: ['Your email', '이메일', 'メールアドレス'], qDate: ['Arrival date', '도착일', '到着日'],
   qNotes: ['Notes (room types, children, flights…)', '메모 (객실 구성, 아동, 항공편 등)', 'メモ（部屋構成、お子さま、フライトなど）'], qSend: ['Prepare request', '요청서 만들기', '依頼内容を作成'],
   qDoneP: ['Open it in your email app, or copy it and send it to inboundtravel@deimagroup.com. The partner desk confirms availability and the final price.', '이메일 앱에서 열거나 복사해서 inboundtravel@deimagroup.com 으로 보내주세요. 파트너 데스크가 예약 가능 여부와 최종 요금을 확인해 드립니다.', 'メールアプリで開くか、コピーして inboundtravel@deimagroup.com へお送りください。パートナーデスクが空き状況と最終料金をご連絡します。'],
@@ -166,25 +159,6 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const T = (a) => esc(t(a));
 const P = (name) => esc(t(D.places[name] || [name]));
 const usd = (n) => 'USD ' + n.toLocaleString('en-US');
-let priced = false;
-const b64u = (v) => Uint8Array.from(atob(v), (ch) => ch.charCodeAt(0));
-async function openLock(code) {
-  const L = D.lock;
-  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(code.trim().toLowerCase()), 'PBKDF2', false, ['deriveKey']);
-  const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64u(L.salt), iterations: L.iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-  const P = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64u(L.iv) }, key, b64u(L.ct))));
-  D.transport = P.transport; D.busPP = P.busPP;
-  D.tours.forEach((x) => Object.assign(x, P.tours[x.id] || {}));
-  priced = true;
-}
-function savedCode() { try { return localStorage.getItem('dt-pc'); } catch (e) { return null; } }
-function keepCode(v) { try { if (v) localStorage.setItem('dt-pc', v); else localStorage.removeItem('dt-pc'); } catch (e) { /* storage unavailable */ } }
-function lockForm(wide) {
-  return `<form class="lkf${wide ? ' wide' : ''}" novalidate><label class="lkl" for="pcode-${wide ? 'w' : 's'}">${T(S.lkPh)}</label><div class="lkr"><input id="pcode-${wide ? 'w' : 's'}" name="code" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${T(S.lkPh)}" required><button class="btn" type="submit">${icon.lock}${T(S.lkBtn)}</button></div><p class="lkerr" role="alert" hidden></p></form>`;
-}
-function lockCard() {
-  return `<div class="price lockc"><p class="ey">${T(S.lkEy)}</p><h3>${T(S.lkH)}</h3><p>${T(S.lkP)}</p>${lockForm(false)}<p class="lkask">${T(S.lkAsk)} <a href="mailto:inboundtravel@deimagroup.com?subject=Partner%20code%20request">inboundtravel@deimagroup.com</a></p><a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a></div>`;
-}
 const vehCost = (n) => { const r = D.transport.find((v) => v[0] >= n); return r ? r[1] : D.busPP * n; };
 const pp = (x, tier, n) => x.rates ? x.rates[tier || 0] + x.xpp + Math.round(vehCost(n || 2) / (n || 2)) : x.price;
 const tour = (id) => D.tours.find((x) => x.id === id);
@@ -199,7 +173,6 @@ const icon = {
   ppl: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.8-3.5 3.2-5 6-5s5.2 1.5 6 5M15 15c3 0 5 1.5 6 5"/></g></svg>',
   talk: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></g></svg>',
   doc2: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></g></svg>',
-  lock: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></g></svg>',
   printer: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7z"/></g></svg>',
   mail: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 7 8.5-7"/></g></svg>',
   phone: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>',
@@ -215,13 +188,13 @@ function vHome() {
   const cards = D.tours.map((x) => `<button class="tc" data-tour="${x.id}">
     <div class="ph"><img src="${x.img}" alt="" loading="lazy"><span class="tag l">${T(x.theme)}</span><span class="tag r">${T(S.dur)}</span></div>
     <div class="bd"><h3>${T(x.name)}</h3><p class="rt">${icon.pin}${x.route.slice(1, -1).map(P).join(' · ')}</p><p class="bl">${T(x.blurb)}</p>
-    <div class="ft2"><span class="pr">${priced ? `${T(S.from)} <b>${usd(pp(x))}</b>` : `<b class="lkt">${icon.lock}${T(S.lkTag)}</b>`}</span><span class="pr" style="text-align:right">${T(S.bestFor)}<b style="font-size:14px;white-space:normal">${T(x.best)}</b></span><span class="go">${icon.arrow}</span></div></div></button>`).join('');
+    <div class="ft2"><span class="pr">${T(S.from)} <b>${usd(pp(x))}</b></span><span class="pr" style="text-align:right">${T(S.bestFor)}<b style="font-size:14px;white-space:normal">${T(x.best)}</b></span><span class="go">${icon.arrow}</span></div></div></button>`).join('');
   const rows = D.tours.map((x) => `<tr><td><button data-tour="${x.id}">${T(x.name)}</button></td>
     <td data-l="${T(S.cStops)}">${uniq(x.hotels.map((h) => h[0])).map(P).join(', ')}</td>
     <td data-l="${T(S.cMom)}">${T(x.moments)}</td>
     <td data-l="${T(S.cPace)}"><span class="pill">${T(x.pace)}</span></td>
     <td data-l="${T(S.cMeals)}">${T(x.meals)}</td>
-    <td data-l="${T(S.cPrice)}" class="num">${priced ? usd(pp(x)) : `<span class="lkt">${icon.lock}${T(S.lkTag)}</span>`}</td></tr>`).join('');
+    <td data-l="${T(S.cPrice)}" class="num">${usd(pp(x))}</td></tr>`).join('');
   const svcIc = [icon.car, icon.ppl, icon.talk, icon.plane];
   const svc = S.svc.map(([h, p], i) => `<div class="card"><span class="ib">${svcIc[i]}</span><h3 class="bb">${T(h)}</h3><p>${T(p)}</p></div>`).join('');
   return `
@@ -277,7 +250,7 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <section class="w" id="compare" style="padding-top:clamp(64px,8vw,96px)">
 <p class="ey">${T(S.cmpEy)}</p><h2 class="h2 bb">${T(S.cmpH)}</h2>
 <div class="cmp"><table><thead><tr><th>${T(S.cTour)}</th><th>${T(S.cStops)}</th><th>${T(S.cMom)}</th><th>${T(S.cPace)}</th><th>${T(S.cMeals)}</th><th style="text-align:right">${T(S.cPrice)}</th></tr></thead><tbody>${rows}</tbody></table></div>
-${priced ? `<p class="note">${T(S.cmpNote)} <button class="relock" type="button">${T(S.lkOff)}</button></p>` : `<div class="card lkbar"><div><p class="ey">${T(S.lkEy)}</p><h3>${T(S.lkH)}</h3><p>${T(S.lkP)} ${T(S.lkAsk)} <a href="mailto:inboundtravel@deimagroup.com?subject=Partner%20code%20request">inboundtravel@deimagroup.com</a></p></div>${lockForm(true)}</div>`}
+<p class="note">${T(S.cmpNote)}</p>
 </section>
 
 <section class="w" id="travel" style="padding-top:clamp(64px,8vw,96px)">
@@ -457,7 +430,7 @@ function vTour(x) {
 <div class="card x"><h4>${T(S.excH)}</h4><ul>${li(exc, icon.x)}</ul></div>
 <div class="card f"><h4>${T(S.freeH)}</h4><ul>${li(free, icon.gift)}</ul></div>
 </div>
-${priced && x.rates ? `<h2 class="h3 bb grph">${T(S.grpH)}</h2>
+${x.rates ? `<h2 class="h3 bb grph">${T(S.grpH)}</h2>
 <div class="card htab grp"><table><thead><tr><th>${T(S.grpPax)}</th><th>${T(S.h4)}</th><th>${T(S.h5)}</th></tr></thead><tbody>${D.transport.map(([n, , v]) => `<tr><td>${n} <span class="vv">${T(v)}</span></td><td>${usd(pp(x, 0, n))}</td><td>${usd(pp(x, 1, n))}</td></tr>`).join('')}</tbody></table></div>
 <p class="note grpnote">${T(S.grpNote)}</p>` : ''}
 <h2 class="h3 bb">${T(S.tipsH)}</h2>
@@ -465,15 +438,14 @@ ${priced && x.rates ? `<h2 class="h3 bb grph">${T(S.grpH)}</h2>
 <p class="note">${T(S.terms)}</p>
 </div>
 <aside class="side">
-${priced ? `<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${pp(x).toLocaleString('en-US')}</p><p>${x.rates ? T(S.rateFrom) : T(S.rateNote)} · ${T(x.meals)}</p>
+<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${pp(x).toLocaleString('en-US')}</p><p>${x.rates ? T(S.rateFrom) : T(S.rateNote)} · ${T(x.meals)}</p>
 ${x.rates ? `<dl class="rb"><dt>${T(S.rbHotel)}</dt><dd><span>${T(S.h4)}</span><b>${usd(x.rates[0])}</b></dd><dd><span>${T(S.h5)}</span><b>${usd(x.rates[1])}</b></dd>
 <dt>${T(S.rbSight)}</dt><dd><span>${T(S.rbPP)}</span><b>${usd(x.xpp)}</b></dd>
 <dt>${T(S.rbTrans)}</dt>${D.transport.map(([n, c, v]) => `<dd><span>${n} ${T(S.paxU)} · ${T(v)}</span><b>${usd(c)}</b></dd>`).join('')}<dd><span>${T(S.busRow)}</span><b>${T(S.busFrom).replace('{b}', D.busPP)}</b></dd></dl>
 <p class="peak">${T(S.peak)}</p>` : ''}<p>${T(S.rateTerms)}</p>
 <a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a>
 </div>
-<p class="lkon noprint">${T(S.lkOn)} <button class="relock" type="button">${T(S.lkOff)}</button></p>` : lockCard()}
-${priced ? calcHtml(x) : ''}
+${calcHtml(x)}
 <div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p><p class="kgj2">${T(S.kgTourJp)}</p></div>
 <div class="card minec" style="padding:22px;font-size:15px;color:#2C3D63"><b style="color:var(--navy)">${T(S.mine)}</b><p style="margin:6px 0 0">${T(S.mineP)}</p>
 <p class="tct"><a href="mailto:inboundtravel@deimagroup.com">inboundtravel@deimagroup.com</a><br><a href="tel:+94112366966">+94 112 366 966</a> · <a href="tel:+94713321321">+94 713 321 321</a></p></div>
@@ -745,21 +717,8 @@ document.getElementById('menu').addEventListener('click', (e) => {
   e.currentTarget.setAttribute('aria-expanded', open ? 'true' : 'false');
 });
 window.addEventListener('afterprint', () => document.body.classList.remove('wl'));
-document.addEventListener('submit', async (e) => {
-  const f = e.target.closest('.lkf'); if (!f) return;
-  e.preventDefault();
-  const inp = f.querySelector('input'), err = f.querySelector('.lkerr'), btn = f.querySelector('button'), code = inp.value;
-  if (!code.trim()) { err.textContent = t(S.mNeed); err.hidden = false; inp.focus(); return; }
-  if (!window.crypto || !crypto.subtle) { err.textContent = t(S.lkNo); err.hidden = false; return; }
-  btn.disabled = true; const lbl = btn.innerHTML; btn.textContent = t(S.lkBusy);
-  try { await openLock(code); keepCode(code.trim()); render(false); }
-  catch (ex) { err.textContent = t(S.lkBad); err.hidden = false; btn.disabled = false; btn.innerHTML = lbl; inp.select(); }
-});
-document.addEventListener('click', (e) => { if (e.target.closest('.relock')) { keepCode(null); location.reload(); } });
 window.addEventListener('hashchange', () => render(true));
 window.addEventListener('popstate', () => render(true));
 window.addEventListener('scroll', () => document.getElementById('top').classList.toggle('s', scrollY > 10), { passive: true });
 render(false);
-const pc0 = savedCode();
-if (pc0 && window.crypto && crypto.subtle) openLock(pc0).then(() => render(false)).catch(() => keepCode(null));
 }

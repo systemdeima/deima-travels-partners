@@ -441,27 +441,6 @@ html[lang=ko] .mcstats dd,html[lang=ja] .mcstats dd{font:800 22px/1.2 inherit}
   .ft a{display:inline-block;padding-block:10px;margin-block:-7px}
   .lang button{position:relative}.lang button::after{content:"";position:absolute;inset:-5px 0}
 }
-/* partner lock */
-.lockc h3{margin:8px 0 0;font-size:20px;color:#fff}
-.lkl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.lkf{margin-top:14px}
-.lkr{display:flex;gap:8px;flex-wrap:wrap}
-.lkr input{flex:1 1 160px;min-width:0;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid #C9D9EE;background:#fff;color:var(--ink);min-height:48px}
-.lkr .btn{min-height:48px;gap:6px}
-.lkr .btn .ic{width:18px;height:18px}
-.lockc .lkr .btn{background:#7CC4FA;color:#071E4A}
-.lkerr{margin:8px 0 0;font-size:13.5px;font-weight:600;color:#FDB4A8}
-.lkbar .lkerr{color:#B42318}
-.lkask{font-size:13px!important}
-.lockc .lkask a{color:#fff;font-weight:700}
-.lkt{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:inherit}
-.lkt .ic{width:16px;height:16px}
-.lkbar{margin-top:18px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:center}
-.lkbar h3{margin:4px 0 0;font-size:20px;color:var(--navy)}.lkbar p{margin:6px 0 0;font-size:14.5px;color:#2C3D63}
-.lkbar .lkf{margin:0}
-@media(max-width:760px){.lkbar{grid-template-columns:1fr}}
-.relock{font:inherit;font-size:13px;font-weight:700;color:var(--blue);background:none;border:0;padding:6px 2px;cursor:pointer;text-decoration:underline}
-.lkon{margin:8px 4px 0;font-size:13px;color:var(--soft)}
 /* quote request */
 .qreq{margin-top:14px;border-top:1px solid #E4EDF8;padding-top:12px}
 .qreq summary{cursor:pointer;font-weight:700;color:var(--blue);min-height:44px;display:flex;align-items:center}
@@ -483,6 +462,6 @@ html[lang=ko] .mcstats dd,html[lang=ja] .mcstats dd{font:800 22px/1.2 inherit}
   .phead img{height:40px;width:auto}
   .pwl:empty{display:none}
   .pwl{margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--navy);font-size:18pt;font-weight:700;line-height:1.2;color:var(--navy)}
-  .lockc,.lkon,.qreq,.prt{display:none!important}
+  .qreq,.prt{display:none!important}
   body.wl .phead,body.wl .price,body.wl .calc,body.wl .grph,body.wl .htab.grp,body.wl .grpnote,body.wl .kgcard,body.wl .minec{display:none!important}
 }
