@@ -76,7 +76,7 @@ window.DT.mice = {
     dests: [['Colombo', '콜롬보', 'コロンボ'], ['Bentota / south coast', '벤토타 / 남부 해안', 'ベントタ / 南海岸'], ['Kandy', '캔디', 'キャンディ'], ['Nuwara Eliya', '누와라엘리야', 'ヌワラエリヤ'], ['Sigiriya', '시기리야', 'シーギリヤ']],
     hotel: [['4-star', '4성급', '4つ星'], ['5-star luxury', '5성급 럭셔리', '5つ星ラグジュアリー']],
     meet: [['Plenary hall', '본회의장', '本会議場'], ['Breakout rooms', '분과 회의실', '分科会会場'], ['Theatre / banquet set-up', '극장식 / 연회식 배치', 'シアター / バンケット形式'], ['Gala dinner', '갈라 디너', 'ガラディナー'], ['AV / LED', 'AV / LED', 'AV / LED']],
-    svc: [['Korean / multilingual guide', '한국어 / 다국어 가이드', '韓国語 / 多言語ガイド'], ['Airport VIP', '공항 VIP', '空港VIP'], ['Team building', '팀 빌딩', 'チームビルディング'], ['Spouse tours', '동반자 투어', '同伴者ツアー'], ['Golf', '골프', 'ゴルフ']],
+    svc: [['Korean / Japanese / multilingual guide', '한국어 / 일본어 / 다국어 가이드', '韓国語 / 日本語 / 多言語ガイド'], ['Airport VIP', '공항 VIP', '空港VIP'], ['Team building', '팀 빌딩', 'チームビルディング'], ['Spouse tours', '동반자 투어', '同伴者ツアー'], ['Golf', '골프', 'ゴルフ']],
     budget: ['USD 500–800', 'USD 800–1,200', 'USD 1,200–2,000', 'USD 2,000+']
   }
 };

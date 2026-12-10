@@ -19,7 +19,7 @@ const S = {
     [['Partner rates', '파트너 요금', 'パートナー料金'], ['Group and series terms', '그룹·시리즈 조건 협의', '団体・シリーズ条件をご相談']],
     [['Airport welcome', '공항 환영 서비스', '空港でのお出迎え'], ['Garlands and meet-and-assist', '화환 환영과 수속 지원', '花輪のお出迎えとサポート']],
     [['24/7 support', '24시간 지원', '24時間サポート'], ['While your guests travel', '여행 중 언제든지', 'ご旅行中いつでも']],
-    [['Korean-speaking guides', '한국어 전문 가이드', '韓国語ガイド'], ['Professional · USD 150 / day', '전문 가이드 · 1일 USD 150', 'プロのガイド · 1日 USD 150']]
+    [['Korean & Japanese guides', '한국어 · 일본어 가이드', '韓国語・日本語ガイド'], ['Korean USD 150 / day · Japanese on request', '한국어 1일 USD 150 · 일본어 별도 문의', '韓国語 1日USD 150 · 日本語はお問い合わせ']]
   ],
   toursEy: ['Signature tours · 7 days / 6 nights', '시그니처 투어 · 7일 / 6박', 'シグネチャーツアー · 7日間 / 6泊'],
   toursA: ['Eight ready-to-sell', '바로 판매할 수 있는', 'すぐに販売できる'], toursB: ['itineraries', '일정 8종', '8つの行程'],
@@ -34,18 +34,20 @@ const S = {
   svc: [
     [['Ground handling', '지상 수배', '地上手配'], ['Airport meet-and-greet, hotels from heritage bungalows to beach resorts, and private chauffeurs for any group size.', '공항 영접, 헤리티지 방갈로부터 해변 리조트까지 호텔, 인원에 맞춘 전용 기사 차량.', '空港でのお出迎え、歴史あるバンガローからビーチリゾートまでのホテル、人数に合わせた専用車。']],
     [['Groups, MICE & events', '그룹 · MICE · 이벤트', '団体・MICE・イベント'], ['Incentive trips, conferences and destination weddings, planned end to end on the island.', '인센티브 여행, 컨퍼런스, 데스티네이션 웨딩을 처음부터 끝까지 기획합니다.', '報奨旅行、会議、海外ウェディングを島内で一貫して手配します。']],
-    [['Professional Korean guides', '한국어 전문 가이드', '韓国語専門ガイド'], ['Professional Korean-speaking guides can join any tour or custom itinerary, for USD 150 per day.', '전문 한국어 가이드가 모든 투어와 맞춤 일정에 동행합니다. 가이드 비용은 1일 USD 150입니다.', 'プロの韓国語ガイドが、どのツアーやオーダーメイドの行程にも同行します。ガイド料金は1日150米ドルです。']],
+    [['Korean & Japanese guides', '한국어 · 일본어 가이드', '韓国語・日本語ガイド'], ['Professional Korean- and Japanese-speaking guides can join any tour or custom itinerary. Korean guides are USD 150 per day; Japanese guide rates on request.', '전문 한국어·일본어 가이드가 모든 투어와 맞춤 일정에 동행합니다. 한국어 가이드는 1일 USD 150, 일본어 가이드 요금은 별도 문의입니다.', 'プロの韓国語・日本語ガイドが、どのツアーやオーダーメイドの行程にも同行します。韓国語ガイドは1日150米ドル、日本語ガイドの料金はお問い合わせください。']],
     [['Flights, visas & add-ons', '항공 · 비자 · 추가 일정', '航空券・ビザ・追加プラン'], ['IATA ticketing, Sri Lanka visa guidance and a Maldives extension for any tour.', 'IATA 항공권 발권, 스리랑카 비자 안내, 모든 투어에 몰디브 연장 가능.', 'IATA航空券発券、スリランカのビザ案内、どのツアーにもモルディブ延泊を追加可能。']]
   ],
   fAbout: ['Inbound tours and ground handling across Sri Lanka. A Deima Group company.', '스리랑카 전역의 인바운드 투어와 지상 수배. Deima Group 계열사.', 'スリランカ全土のインバウンドツアーと地上手配。Deima Groupの一員です。'],
   fLic: ['Licences', '인가', '認可'], fLic1: ['IATA Accredited', 'IATA 공인', 'IATA公認'], fLic2: ['CAA Air Transport Licence B-209', '민간항공청 항공 운송 면허 B-209', '民間航空局 航空運送事業免許 B-209'], fLic3: ['Company No. PV 00215901', '회사 번호 PV 00215901', '会社番号 PV 00215901'],
-  kgEy: ['For Korean groups', '한국 단체 고객을 위해', '韓国からのお客さまに'],
-  kgH: ['Professional Korean guides', '한국어 전문 가이드', '韓国語専門ガイド'],
-  kgP: ['Add a professional Korean-speaking guide to any of our tours, or to a custom itinerary, so your guests hear Sri Lanka’s history, food and culture in their own language.', '모든 투어 또는 맞춤 일정에 한국어 전문 가이드를 추가할 수 있습니다. 고객이 스리랑카의 역사와 음식, 문화를 모국어로 들을 수 있습니다.', 'すべてのツアーやオーダーメイドの行程に、プロの韓国語ガイドを追加できます。スリランカの歴史や食、文化を韓国語でご案内します。'],
+  kgEy: ['For Korean and Japanese groups', '한국·일본 단체 고객을 위해', '韓国・日本からのお客さまに'],
+  kgH: ['Korean & Japanese guides', '한국어 · 일본어 전문 가이드', '韓国語・日本語の専門ガイド'],
+  kgP: ['Add a professional Korean- or Japanese-speaking guide to any of our tours, or to a custom itinerary, so your guests hear Sri Lanka’s history, food and culture in their own language.', '모든 투어 또는 맞춤 일정에 한국어 또는 일본어 전문 가이드를 추가할 수 있습니다. 고객이 스리랑카의 역사와 음식, 문화를 모국어로 들을 수 있습니다.', 'すべてのツアーやオーダーメイドの行程に、プロの韓国語または日本語ガイドを追加できます。スリランカの歴史や食、文化をお客さまの母国語でご案内します。'],
+  kgJp: ['Japanese-speaking guide', '일본어 가이드', '日本語ガイド'], kgOnReq: ['Rate on request', '요금 별도 문의', '料金はお問い合わせ'], kgKo: ['Korean-speaking guide', '한국어 가이드', '韓国語ガイド'],
   kgFee: ['per day', '1일 기준', '1日あたり'], kgPer: ['/ day', '/ 1일', '/ 1日'],
   kgShort: ['Professional Korean guide', '한국어 전문 가이드', '韓国語専門ガイド'],
   kgAdd: ['Optional add-on', '선택 추가', 'オプション'],
   kgTour: ['Add a professional Korean-speaking guide to this tour.', '이 투어에 한국어 전문 가이드를 추가할 수 있습니다.', 'このツアーにプロの韓国語ガイドを追加できます。'],
+  kgTourJp: ['Japanese-speaking guides are also available: rate on request.', '일본어 가이드도 가능합니다. 요금은 별도 문의해 주세요.', '日本語ガイドも手配できます。料金はお問い合わせください。'],
   licEy: ['Our credentials', '인가 현황', '認可・登録'], licH: ['Licensed and registered', '정식 인가 및 등록', '正式な認可と登録'],
   licView: ['View certificate', '증명서 보기', '証明書を見る'], close: ['Close', '닫기', '閉じる'], holder: ['Holder', '명의', '名義'],
   trvEy: ['For Korean and Japanese travellers', '한국·일본 여행객을 위한 안내', '韓国・日本からの旅行者へ'], trvH: ['Getting to Sri Lanka', '스리랑카 가는 방법', 'スリランカへのアクセス'],
@@ -76,7 +78,7 @@ const S = {
   qrDl: ['Download QR code', 'QR 코드 다운로드', 'QRコードをダウンロード'],
   ctEy: ['Inbound partner desk', '인바운드 파트너 데스크', 'インバウンド パートナーデスク'],
   ctA: ['Talk to', '스리랑카 투어 문의는', 'スリランカのご相談は'], ctB: ['our team', '저희 팀에게', '私たちのチームへ'],
-  ctLead: ['For rates, group quotes, Korean guides and custom itineraries, contact the partner desk in Colombo.', '요금, 단체 견적, 한국어 가이드, 맞춤 일정은 콜롬보의 파트너 데스크로 문의해 주세요.', '料金、団体のお見積もり、韓国語ガイド、オーダーメイドの行程は、コロンボのパートナーデスクへお問い合わせください。'],
+  ctLead: ['For rates, group quotes, Korean and Japanese guides and custom itineraries, contact the partner desk in Colombo.', '요금, 단체 견적, 한국어·일본어 가이드, 맞춤 일정은 콜롬보의 파트너 데스크로 문의해 주세요.', '料金、団体のお見積もり、韓国語・日本語ガイド、オーダーメイドの行程は、コロンボのパートナーデスクへお問い合わせください。'],
   ctMail: ['Email', '이메일', 'メール'], ctPhone: ['Phone', '전화', '電話'], ctAddr: ['Office', '사무소', 'オフィス'],
   ctAddrV: ['No. 483 1/1 Galle Road, Colombo 03, Sri Lanka', 'No. 483 1/1 Galle Road, Colombo 03, Sri Lanka (스리랑카 콜롬보)', 'No. 483 1/1 Galle Road, Colombo 03, Sri Lanka（スリランカ・コロンボ）'],
   ctNav: ['Contact', '문의', 'お問い合わせ'],
@@ -232,7 +234,7 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 
 <section class="w" id="korean-guides" style="padding-top:clamp(56px,7vw,80px)"><div class="kg">
 <div><p class="ey">${T(S.kgEy)}</p><h2 class="h2 bb">${T(S.kgH)}</h2><p class="kgp">${T(S.kgP)}</p></div>
-<div class="kgfee"><span class="ib">${icon.talk}</span><p class="amt"><small>USD</small>150</p><p>${T(S.kgFee)}</p></div>
+<div class="kgfee"><span class="ib">${icon.talk}</span><p class="kgl">${T(S.kgKo)}</p><p class="amt"><small>USD</small>150</p><p>${T(S.kgFee)}</p><p class="kgl kgj">${T(S.kgJp)}</p><p class="kgr">${T(S.kgOnReq)}</p></div>
 </div></section>
 
 <section class="w" id="compare" style="padding-top:clamp(64px,8vw,96px)">
@@ -398,7 +400,7 @@ ${x.rates ? `<dl class="rb"><dt>${T(S.rbHotel)}</dt><dd><span>${T(S.h4)}</span><
 <a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a>
 </div>
 ${calcHtml(x)}
-<div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p></div>
+<div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p><p class="kgj2">${T(S.kgTourJp)}</p></div>
 <div class="card" style="padding:22px;font-size:15px;color:#2C3D63"><b style="color:var(--navy)">${T(S.mine)}</b><p style="margin:6px 0 0">${T(S.mineP)}</p>
 <p class="tct"><a href="mailto:inboundtravel@deimagroup.com">inboundtravel@deimagroup.com</a><br><a href="tel:+94112366966">+94 112 366 966</a> · <a href="tel:+94713321321">+94 713 321 321</a></p></div>
 <div class="card share noprint"><img src="img/qr/${qrName('tour-' + x.id)}.png" alt="QR code" width="120" height="120"><div><h3>${T(S.qrH)}</h3><p>${T(S.qrP)}</p><a href="img/qr/${qrName('tour-' + x.id)}.png" download="Deima-${x.id}-${lang}-QR.png">${T(S.qrDl)}</a></div></div>
