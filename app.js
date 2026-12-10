@@ -29,7 +29,7 @@ const S = {
   cmpEy: ['At a glance', '한눈에 보기', 'ひと目でわかる'], cmpH: ['Compare all eight tours', '8개 투어 비교', '8つのツアーを比較'], cmpBtn: ['Compare tours', '투어 비교하기', 'ツアーを比較'],
   cTour: ['Tour', '투어', 'ツアー'], cStops: ['Overnight stops', '숙박지', '宿泊地'], cMom: ['Highlights', '하이라이트', 'ハイライト'],
   cPace: ['Pace', '일정 강도', 'ペース'], cMeals: ['Meals', '식사', '食事'], cPrice: ['Per person', '1인 요금', 'お一人様'],
-  cmpNote: ['Per person sharing a double or twin room, in USD, as published in each itinerary. Rates change with hotel, tax, fuel and currency changes; partner and group rates may differ.', '2인 1실 기준 1인 요금(USD)이며 각 일정표에 공시된 금액입니다. 호텔·세금·유류·환율 변동에 따라 바뀔 수 있으며, 파트너 및 그룹 요금은 다를 수 있습니다.', '2名1室利用時のお一人様料金（USD）で、各行程表の記載額です。ホテル・税金・燃料・為替の変動により変わる場合があります。パートナー・団体料金は異なる場合があります。'],
+  cmpNote: ['USD per person for 2 travellers sharing a twin room in 4-star hotels, including private vehicle and sightseeing, outside 20 Dec – 10 Jan. Larger groups pay less per person; each tour page shows the full price table. Ayurveda is a full-board package rate.', '4성급 호텔 2인 1실, 2인 여행 기준 1인 요금(USD)이며 전용 차량과 관광 패키지가 포함됩니다. 12월 20일~1월 10일은 제외입니다. 인원이 많을수록 1인 요금이 낮아지며, 각 투어 페이지에서 전체 요금표를 볼 수 있습니다. 아유르베다는 전 식사 포함 패키지 요금입니다.', '4つ星ホテル2名1室、2名旅行時のお一人様料金（USD）で、専用車と観光パッケージを含みます。12月20日〜1月10日は対象外です。人数が多いほどお一人様の料金は下がります。各ツアーページで料金表をご覧いただけます。アーユルヴェーダは3食付きのパッケージ料金です。'],
   svcEy: ['Beyond the packages', '패키지 그 이상', 'パッケージ以外にも'], svcA: ['One desk for', '하나의 데스크에서', 'ひとつの窓口で'], svcB: ['everything else', '모든 것을', 'すべてを'],
   svc: [
     [['Ground handling', '지상 수배', '地上手配'], ['Airport meet-and-greet, hotels from heritage bungalows to beach resorts, and private chauffeurs for any group size.', '공항 영접, 헤리티지 방갈로부터 해변 리조트까지 호텔, 인원에 맞춘 전용 기사 차량.', '空港でのお出迎え、歴史あるバンガローからビーチリゾートまでのホテル、人数に合わせた専用車。']],
@@ -66,6 +66,9 @@ const S = {
   paxU: ['travellers', '명', '名'], busRow: ['11+ travellers, coach', '11명 이상, 버스', '11名以上、バス'], busFrom: ['from USD 120 per person', '1인 USD 120부터', 'お一人様USD 120から'],
   peak: ['Not valid 20 Dec – 10 Jan. Rates may change with government, hotel or fuel costs and currency movements.', '12월 20일~1월 10일에는 적용되지 않습니다. 정부·호텔 정책, 유류비, 환율에 따라 변동될 수 있습니다.', '12月20日〜1月10日は対象外です。政府・ホテルの方針、燃料費、為替により変動する場合があります。'],
   calHotel: ['Hotels', '호텔 등급', 'ホテルのランク'], calHot: ['Hotels', '호텔', 'ホテル'], calSight: ['Sightseeing', '관광·입장료', '観光・入場料'], calVeh: ['Private vehicle', '전용 차량', '専用車'],
+  grpH: ['Price per person by group size', '인원별 1인 요금', '人数別のお一人様料金'], grpPax: ['Travellers', '인원', '人数'],
+  grpNote: ['USD per person sharing twin rooms: hotels, private vehicle and sightseeing package. Over 10 travellers, ask for a coach quote. Not valid 20 Dec – 10 Jan.', '2인 1실 기준 1인 요금(USD)으로 호텔, 전용 차량, 관광 패키지를 포함합니다. 11명 이상은 버스 견적을 문의해 주세요. 12월 20일~1월 10일 제외.', '2名1室利用時のお一人様料金（USD）で、ホテル、専用車、観光パッケージを含みます。11名以上はバスのお見積もりをご依頼ください。12月20日〜1月10日は対象外。'],
+  tipsH: ['Good to know', '여행 전 안내', 'ご出発前に'],
   calTour: ['Tour', '투어', 'ツアー'], calGd: ['Korean guide', '한국어 가이드', '韓国語ガイド'], calTotal: ['Estimated total', '예상 합계', '合計（目安）'], calPP: ['Per person', '1인당', 'お一人様あたり'],
   calNote: ['Estimate from Deima’s published rates, sharing twin rooms. Single rooms, children and 20 Dec – 10 Jan are priced separately. Over 10 travellers, the coach is estimated at USD 120 per person.', 'Deima 공시 요금(2인 1실) 기준 예상 금액입니다. 1인실, 아동, 12월 20일~1월 10일은 별도 요금입니다. 11명 이상은 버스 요금을 1인 USD 120으로 계산했습니다.', 'Deimaの公示料金（2名1室）に基づく目安です。1名1室、お子さま、12月20日〜1月10日は別料金です。11名以上はバス料金をお一人様USD 120で計算しています。'],
   none: ['None', '없음', 'なし'], daysU: ['days', '일', '日'], fewer: ['Fewer', '줄이기', '減らす'], more: ['More', '늘리기', '増やす'],
@@ -389,6 +392,11 @@ function vTour(x) {
 <div class="card x"><h4>${T(S.excH)}</h4><ul>${li(exc, icon.x)}</ul></div>
 <div class="card f"><h4>${T(S.freeH)}</h4><ul>${li(free, icon.gift)}</ul></div>
 </div>
+${x.rates ? `<h2 class="h3 bb">${T(S.grpH)}</h2>
+<div class="card htab grp"><table><thead><tr><th>${T(S.grpPax)}</th><th>${T(S.h4)}</th><th>${T(S.h5)}</th></tr></thead><tbody>${D.transport.map(([n, , v]) => `<tr><td>${n} <span class="vv">${T(v)}</span></td><td>${usd(pp(x, 0, n))}</td><td>${usd(pp(x, 1, n))}</td></tr>`).join('')}</tbody></table></div>
+<p class="note">${T(S.grpNote)}</p>` : ''}
+<h2 class="h3 bb">${T(S.tipsH)}</h2>
+<ul class="card tips">${(x.tips || []).concat(D.common.tips).map((a) => `<li>${icon.check}<span>${T(a)}</span></li>`).join('')}</ul>
 <p class="note">${T(S.terms)}</p>
 </div>
 <aside class="side">

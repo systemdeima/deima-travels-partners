@@ -422,3 +422,15 @@ html[lang=ko] .mcstats dd,html[lang=ja] .mcstats dd{font:800 22px/1.2 inherit}
 .kgfee .kgj{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.25)}
 .kgfee .kgr{font-size:20px;font-weight:700}
 .kgcard .kgj2{margin:8px 0 0;padding-top:8px;border-top:1px solid #E4EDF8;font-size:14px;color:#2C3D63}
+/* group price table + good to know */
+.htab.grp td:nth-child(2),.htab.grp td:nth-child(3),.htab.grp th:nth-child(2),.htab.grp th:nth-child(3){text-align:right}
+.htab.grp td:nth-child(2),.htab.grp td:nth-child(3){font-weight:700;color:var(--navy)}
+.htab.grp td:first-child{font-weight:700;color:var(--navy)}
+.htab.grp .vv{font-weight:400;color:var(--soft)}
+@media(max-width:600px){.htab.grp th:nth-child(4),.htab.grp td:nth-child(4){display:none}.htab.grp th:nth-child(3),.htab.grp td:nth-child(3){display:table-cell}.htab.grp .vv{display:block}}
+.tips{list-style:none;margin:0;padding:20px 22px;display:grid;gap:12px}
+.tips li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.55;color:#2C3D63}
+.tips svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--blue)}
+@media print{.tips,.htab.grp{break-inside:avoid}}
+.htab.grp .vv::before{content:" · "}
+@media(max-width:600px){.htab.grp .vv{font-size:13px}.htab.grp .vv::before{content:""}}
