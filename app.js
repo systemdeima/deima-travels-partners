@@ -608,7 +608,7 @@ function vMedia(sel) {
 <section class="w media" style="padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(64px,8vw,100px)">
 <div class="mtabs" role="tablist">${tabs}</div>
 <div class="mhead"><div><h2 class="h2 bb">${T(x.name)}</h2><p class="note">${m.n} ${T(S.mdPhotos)} · ${T(S.mdNote)}</p></div>
-<div class="macts"><button class="btn ghost" data-tour="${cur}">${T(S.viewTour)} ${icon.arrow}</button><a class="btn" href="media/${cur}/Deima-${cur}-photos.zip" download>${icon.down} ${T(S.mdAll)} · ${m.n} ${T(S.mdPhotos)} · ${m.mb} MB</a></div></div>
+<div class="macts"><button class="btn ghost" data-tour="${cur}">${T(S.viewTour)} ${icon.arrow}</button><a class="btn" href="https://systemdeima.github.io/deima-travels-partners/media/${cur}/Deima-${cur}-photos.zip" download>${icon.down} ${T(S.mdAll)} · ${m.n} ${T(S.mdPhotos)} · ${m.mb} MB</a></div></div>
 <div class="mgrid">${grid}</div>
 </section>
 <dialog id="mbox" class="certbox mbox"><form method="dialog"><button class="x" aria-label="${T(S.close)}">✕</button></form><img id="mimg" alt=""><a class="btn" id="mdl" href="#" download>${icon.down} ${T(S.mdOne)}</a></dialog>`;
