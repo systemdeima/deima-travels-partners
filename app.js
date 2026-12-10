@@ -19,7 +19,7 @@ const S = {
     [['Partner rates', '파트너 요금', 'パートナー料金'], ['Group and series terms', '그룹·시리즈 조건 협의', '団体・シリーズ条件をご相談']],
     [['Airport welcome', '공항 환영 서비스', '空港でのお出迎え'], ['Garlands and meet-and-assist', '화환 환영과 수속 지원', '花輪のお出迎えとサポート']],
     [['24/7 support', '24시간 지원', '24時間サポート'], ['While your guests travel', '여행 중 언제든지', 'ご旅行中いつでも']],
-    [['Korean & Japanese guides', '한국어 · 일본어 가이드', '韓国語・日本語ガイド'], ['Korean USD 150 / day · Japanese on request', '한국어 1일 USD 150 · 일본어 별도 문의', '韓国語 1日USD 150 · 日本語はお問い合わせ']]
+    [['Korean & Japanese guides', '한국어 · 일본어 가이드', '韓国語・日本語ガイド'], ['Korean from USD 150 / day', '한국어 1일 USD 150', '韓国語 1日USD 150']]
   ],
   toursEy: ['Signature tours · 7 days / 6 nights', '시그니처 투어 · 7일 / 6박', 'シグネチャーツアー · 7日間 / 6泊'],
   toursA: ['Eight ready-to-sell', '바로 판매할 수 있는', 'すぐに販売できる'], toursB: ['itineraries', '일정 8종', '8つの行程'],
@@ -76,6 +76,17 @@ const S = {
   prH: ['Print or save as PDF', '인쇄 또는 PDF 저장', '印刷・PDF保存'], wlL: ['White-label for your customers', '고객용 화이트라벨', 'お客さま向け（ホワイトラベル）'],
   wlP: ['Hides Deima’s contacts and all net prices, and shows your agency’s name instead.', 'Deima 연락처와 모든 넷 요금을 숨기고 귀사 이름을 표시합니다.', 'Deimaの連絡先とネット料金をすべて非表示にし、御社名を表示します。'],
   wlN: ['Your agency name', '귀사 이름', '御社名'],
+  mdNav: ['Photos', '사진 자료', '写真素材'], mdEy: ['Image library', '이미지 자료실', '画像ライブラリ'],
+  mdH: ['Photos to promote our tours', '투어 홍보용 사진', 'ツアー販促用の写真'],
+  mdLead: ['Download photos for each package to use in your brochures, websites and social posts about Deima tours. Pick a tour, then download one photo or the whole set.', '각 패키지의 사진을 내려받아 Deima 투어를 소개하는 브로셔, 웹사이트, SNS 게시물에 사용하세요. 투어를 고른 뒤 사진을 하나씩 또는 한 번에 모두 내려받을 수 있습니다.', '各パッケージの写真をダウンロードして、Deimaツアーを紹介するパンフレット、ウェブサイト、SNS投稿にご利用ください。ツアーを選び、1枚ずつ、またはまとめてダウンロードできます。'],
+  mdAll: ['Download all', '전체 다운로드', 'すべてダウンロード'], mdPhotos: ['photos', '장', '枚'], mdOne: ['Download', '다운로드', 'ダウンロード'],
+  mdNote: ['Photos up to 1600 px, JPG. Please use them only to promote Deima Travels tours.', '최대 1600px JPG 사진입니다. Deima Travels 투어 홍보 목적으로만 사용해 주세요.', '最大1600pxのJPG写真です。Deima Travelsのツアーの販促にのみご利用ください。'],
+  mdTourH: ['Photos for promotion', '홍보용 사진', '販促用の写真'], mdSeeAll: ['See all {n} photos and download', '사진 {n}장 모두 보기·다운로드', '写真{n}枚をすべて見る・ダウンロード'],
+  viewTour: ['View the tour', '투어 보기', 'ツアーを見る'],
+  mdView: ['View photo', '사진 보기', '写真を見る'],
+  pkEy: ['For your marketing', '마케팅 자료', '販促素材'], pkH: ['Photos to sell our tours', '투어 판매용 사진', 'ツアー販売用の写真'],
+  pkP: ['{n} photos sorted by package, ready for your brochures, website and social media. Download one by one or a whole package at once.', '패키지별로 정리한 사진 {n}장을 브로셔, 웹사이트, SNS에 바로 쓸 수 있습니다. 한 장씩 또는 패키지별로 한 번에 내려받으세요.', 'パッケージ別に整理した写真{n}枚を、パンフレット、ウェブサイト、SNSにすぐ使えます。1枚ずつ、またはパッケージごとにまとめてダウンロードできます。'],
+  pkBtn: ['Open the photo library', '사진 자료실 열기', '写真ライブラリを開く'],
   calTour: ['Tour', '투어', 'ツアー'], calGd: ['Korean guide', '한국어 가이드', '韓国語ガイド'], calTotal: ['Estimated total', '예상 합계', '合計（目安）'], calPP: ['Per person', '1인당', 'お一人様あたり'],
   calNote: ['Estimate from Deima’s published rates, sharing twin rooms. Single rooms, children and 20 Dec – 10 Jan are priced separately. Over 10 travellers, the coach is estimated at USD {b} per person.', 'Deima 공시 요금(2인 1실) 기준 예상 금액입니다. 1인실, 아동, 12월 20일~1월 10일은 별도 요금입니다. 11명 이상은 버스 요금을 1인 USD {b}로 계산했습니다.', 'Deimaの公示料金（2名1室）に基づく目安です。1名1室、お子さま、12月20日〜1月10日は別料金です。11名以上はバス料金をお一人様USD {b}で計算しています。'],
   none: ['None', '없음', 'なし'], daysU: ['days', '일', '日'], fewer: ['Fewer', '줄이기', '減らす'], more: ['More', '늘리기', '増やす'],
@@ -173,6 +184,7 @@ const icon = {
   ppl: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.8-3.5 3.2-5 6-5s5.2 1.5 6 5M15 15c3 0 5 1.5 6 5"/></g></svg>',
   talk: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></g></svg>',
   doc2: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></g></svg>',
+  down: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></g></svg>',
   printer: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7z"/></g></svg>',
   mail: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 7 8.5-7"/></g></svg>',
   phone: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>',
@@ -210,7 +222,7 @@ function vHome() {
 </div>
 <div class="rail"><div class="dots"></div>
 <div class="track" id="track">${slides}</div>
-<div class="ctrl"><button id="pv" aria-label="${T(S.prev)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M15 6l-6 6 6 6"/></svg></button><button id="nx" aria-label="${T(S.next)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 6l6 6-6 6"/></svg></button><span class="ln"></span><span class="n"><span id="cnt">01</span><small> / 06</small></span></div>
+<div class="ctrl"><button id="pv" aria-label="${T(S.prev)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M15 6l-6 6 6 6"/></svg></button><button id="nx" aria-label="${T(S.next)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 6l6 6-6 6"/></svg></button><span class="ln"></span><span class="n"><span id="cnt">01</span><small> / ${String(D.tours.length).padStart(2, '0')}</small></span></div>
 </div>
 </div></div></section>
 
@@ -251,6 +263,12 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <p class="ey">${T(S.cmpEy)}</p><h2 class="h2 bb">${T(S.cmpH)}</h2>
 <div class="cmp"><table><thead><tr><th>${T(S.cTour)}</th><th>${T(S.cStops)}</th><th>${T(S.cMom)}</th><th>${T(S.cPace)}</th><th>${T(S.cMeals)}</th><th style="text-align:right">${T(S.cPrice)}</th></tr></thead><tbody>${rows}</tbody></table></div>
 <p class="note">${T(S.cmpNote)}</p>
+</section>
+
+<section class="w" style="padding-top:clamp(64px,8vw,96px)">
+<div class="pkband card"><div><p class="ey">${T(S.pkEy)}</p><h2 class="h2 bb">${T(S.pkH)}</h2><p class="pkp">${T(S.pkP).replace('{n}', Object.values(D.media).reduce((a, m) => a + m.n, 0))}</p>
+<button class="btn" data-go="media">${icon.down} ${T(S.pkBtn)}</button></div>
+<div class="pkgrid">${D.tours.filter((x) => D.media[x.id]).slice(0, 8).map((x) => `<button data-go="media-${x.id}" aria-label="${T(S.mdTourH)}: ${T(x.theme)}"><img src="media/${x.id}/t/deima-${x.id}-01.webp" alt="" loading="lazy" decoding="async"><span>${T(x.theme)}</span></button>`).join('')}</div></div>
 </section>
 
 <section class="w" id="travel" style="padding-top:clamp(64px,8vw,96px)">
@@ -425,6 +443,7 @@ function vTour(x) {
 <h2 class="h3 bb">${T(S.hotH)}</h2>
 <div class="card htab${two ? ' two' : ''}"><table><thead><tr><th>${T(S.hDay)}</th><th>${T(S.hLoc)}</th>${two ? `<th>${T(S.h4)}</th><th>${T(S.h5)}</th>` : `<th>${T(S.hHotel)}</th><th>${T(S.hRoom)}</th>`}</tr></thead><tbody>${hot}</tbody></table></div>
 <p class="note">${T(S.hNote)}</p>
+<div class="noprint">${photoStrip(x)}</div>
 <div class="ie" style="margin-top:36px">
 <div class="card"><h4>${T(S.incH)}</h4><ul style="color:#1E5BD8">${li(inc, icon.check)}</ul></div>
 <div class="card x"><h4>${T(S.excH)}</h4><ul>${li(exc, icon.x)}</ul></div>
@@ -576,6 +595,32 @@ function rfpInit() {
   });
 }
 
+function mImg(k, i) { return `media/${k}/deima-${k}-${String(i).padStart(2, '0')}`; }
+function vMedia(sel) {
+  const ids = D.tours.map((x) => x.id).filter((id) => D.media[id]);
+  const cur = ids.includes(sel) ? sel : ids[0], x = tour(cur), m = D.media[cur];
+  const tabs = ids.map((id) => `<button role="tab" aria-selected="${id === cur}" class="${id === cur ? 'on' : ''}" data-go="media-${id}"><img src="${mImg(id, 1).replace(`deima-${id}`, `t/deima-${id}`)}.webp" alt="" loading="lazy">${T(tour(id).theme)}<small>${D.media[id].n}</small></button>`).join('');
+  const grid = Array.from({ length: m.n }, (_, i) => { const p = mImg(cur, i + 1), f = p.split('/').pop(); return `<figure class="mtile"><button type="button" class="mview" data-full="${p}.jpg" aria-label="${T(S.mdView)} ${i + 1}"><img src="${p.replace(`deima-${cur}`, `t/deima-${cur}`)}.webp" alt="${T(x.theme)} · ${i + 1}" loading="lazy" decoding="async"></button><a class="mdl" href="${p}.jpg" download="${f}.jpg" aria-label="${T(S.mdOne)} ${i + 1}">${icon.down}</a></figure>`; }).join('');
+  return `
+<section class="thero"><div class="box mdhero"><img src="img/hero-home.webp" alt="" fetchpriority="high">
+<div class="w"><p class="crumb"><button data-go="home">${T(S.home)}</button> / ${T(S.mdNav)}</p><p class="ey" style="color:#9CCBFB;margin-top:10px">${T(S.mdEy)}</p><h1 class="bb">${T(S.mdH)}</h1><p class="mclead">${T(S.mdLead)}</p></div>
+</div></section>
+<section class="w media" style="padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(64px,8vw,100px)">
+<div class="mtabs" role="tablist">${tabs}</div>
+<div class="mhead"><div><h2 class="h2 bb">${T(x.name)}</h2><p class="note">${m.n} ${T(S.mdPhotos)} · ${T(S.mdNote)}</p></div>
+<div class="macts"><button class="btn ghost" data-tour="${cur}">${T(S.viewTour)} ${icon.arrow}</button><a class="btn" href="media/${cur}/Deima-${cur}-photos.zip" download>${icon.down} ${T(S.mdAll)} · ${m.n} ${T(S.mdPhotos)} · ${m.mb} MB</a></div></div>
+<div class="mgrid">${grid}</div>
+</section>
+<dialog id="mbox" class="certbox mbox"><form method="dialog"><button class="x" aria-label="${T(S.close)}">✕</button></form><img id="mimg" alt=""><a class="btn" id="mdl" href="#" download>${icon.down} ${T(S.mdOne)}</a></dialog>`;
+}
+function photoStrip(x) {
+  const m = D.media[x.id]; if (!m) return '';
+  const k = Math.min(6, m.n);
+  return `<h2 class="h3 bb">${T(S.mdTourH)}</h2>
+<div class="pstrip">${Array.from({ length: k }, (_, i) => `<button data-go="media-${x.id}" aria-label="${T(S.mdView)} ${i + 1}"><img src="${mImg(x.id, i + 1).replace(`deima-${x.id}`, `t/deima-${x.id}`)}.webp" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>
+<a class="tlink2 noprint" href="#${pre()}media-${x.id}" data-go="media-${x.id}">${icon.down} ${T(S.mdSeeAll).replace('{n}', m.n)} →</a>`;
+}
+
 function vTerms() {
   const M = D.terms;
   const pay = M.pay.map(([a, b, c, d]) => `<tr><th scope="row">${T(a)}</th><td data-l="${T(S.tmDep)}">${T(b)}</td><td data-l="${T(S.tmSecond)}">${T(c)}</td><td data-l="${T(S.tmBal)}">${T(d)}</td></tr>`).join('');
@@ -638,6 +683,7 @@ function render(scrollTop) {
   document.documentElement.lang = lang;
   let html, title = 'Deima Travels Partners';
   if (view.startsWith('tour-') && tour(view.slice(5))) { const x = tour(view.slice(5)); html = vTour(x); title = t(x.name) + ' · Deima Travels'; }
+  else if (view === 'media' || view.startsWith('media-')) { html = vMedia(view.slice(6)); title = t(S.mdH) + ' · Deima Travels'; }
   else if (view === 'mice') { html = vMice(); title = t(S.mcEy) + ' · Deima Travels'; }
   else if (view === 'terms') { html = vTerms(); title = t(S.tmTitle) + ' · Deima Travels'; }
   else { view = 'home'; html = vHome(); }
@@ -649,6 +695,11 @@ function render(scrollTop) {
   clearTimeout(galTimer);
   if (view === 'home') { carousel(); galleryInit(); }
   if (view === 'mice') rfpInit();
+  if (view.startsWith('media')) {
+    const bx = document.getElementById('mbox'), im = document.getElementById('mimg'), dl = document.getElementById('mdl');
+    document.querySelectorAll('.mview').forEach((b) => b.addEventListener('click', () => { im.src = b.dataset.full; im.alt = b.querySelector('img').alt; dl.href = b.dataset.full; dl.setAttribute('download', b.dataset.full.split('/').pop()); try { bx.showModal(); } catch (err) { bx.setAttribute('open', ''); } }));
+    bx.addEventListener('click', (e) => { if (e.target === bx) bx.close(); });
+  }
   if (view === 'terms') { const pb = document.getElementById('printBtn'); if (pb) pb.onclick = () => { try { window.print(); } catch (err) { /* printing blocked */ } }; }
   if (view.startsWith('tour-')) {
     calcInit();
@@ -670,8 +721,8 @@ function chrome() {
   const nav = document.getElementById('nav');
   const items = [['licences', S.licences], ['tours', S.tours], ['gallery', S.galNav], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services], ['contact', S.ctNav]];
   items.splice(items.length - 1, 0, ['terms', S.tmNav]);
-  items.splice(items.findIndex((x) => x[0] === 'services') + 1, 0, ['mice', S.mcNav]);
-  nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) || (k === 'terms' && view === 'terms') || (k === 'mice' && view === 'mice') ? 'on' : ''}">${T(s)}</button>`).join('');
+  items.splice(items.findIndex((x) => x[0] === 'services') + 1, 0, ['mice', S.mcNav], ['media', S.mdNav]);
+  nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) || (k === 'terms' && view === 'terms') || (k === 'mice' && view === 'mice') || (k === 'media' && view.startsWith('media')) ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }
 
@@ -686,7 +737,7 @@ function carousel() {
   const step = (d) => { const s = tr.querySelector('.slide'); if (s) tr.scrollBy({ left: d * (s.offsetWidth + 14), behavior: 'smooth' }); };
   document.getElementById('pv').onclick = () => step(-1);
   document.getElementById('nx').onclick = () => step(1);
-  tr.addEventListener('scroll', () => { const s = tr.querySelector('.slide'); if (!s) return; const i = Math.round(tr.scrollLeft / (s.offsetWidth + 14)); cnt.textContent = String(Math.min(i + 1, 6)).padStart(2, '0'); }, { passive: true });
+  tr.addEventListener('scroll', () => { const s = tr.querySelector('.slide'); if (!s) return; const i = Math.round(tr.scrollLeft / (s.offsetWidth + 14)); cnt.textContent = String(Math.min(i + 1, D.tours.length)).padStart(2, '0'); }, { passive: true });
   tr.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { step(1); e.preventDefault(); } if (e.key === 'ArrowLeft') { step(-1); e.preventDefault(); } });
 }
 
@@ -704,7 +755,7 @@ document.addEventListener('click', (e) => {
   if (el.dataset.tour) setHash('tour-' + el.dataset.tour);
   else if (el.dataset.go) { setHash(el.dataset.go); if (el.dataset.then) requestAnimationFrame(() => scrollToId(el.dataset.then)); }
   else if (el.dataset.scroll) scrollToId(el.dataset.scroll);
-  else if (el.dataset.nav) { const k = el.dataset.nav; if (k === 'home' || k === 'terms' || k === 'mice') { setHash(k); } else scrollToId(k); }
+  else if (el.dataset.nav) { const k = el.dataset.nav; if (k === 'home' || k === 'terms' || k === 'mice' || k === 'media') { setHash(k); } else scrollToId(k); }
 });
 function setHashKeep() {
   const v = view === 'home' ? '' : view;
