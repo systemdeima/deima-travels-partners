@@ -62,8 +62,7 @@ window.DT = {
        ['This cooperation framework is governed by the laws of the Democratic Socialist Republic of Sri Lanka. Both parties agree to resolve any operational or billing discrepancies amicably through good-faith executive consultation within 14 days.', '본 협력 체계는 스리랑카 민주사회주의공화국 법률을 따릅니다. 양측은 운영 또는 정산 관련 이견을 14일 이내에 경영진 간 성실한 협의를 통해 원만히 해결하기로 합의합니다.', '本協力の枠組みはスリランカ民主社会主義共和国の法律に準拠します。双方は、運営や請求に関する相違を、14日以内に経営陣による誠実な協議を通じて円満に解決することに合意します。']]
     ]
   },
-  transport: [[2, 860, ['Sedan', '세단', 'セダン']], [4, 960, ['Flat-roof van', '밴 (플랫 루프)', 'バン（標準ルーフ）']], [6, 1100, ['High-roof van', '밴 (하이 루프)', 'バン（ハイルーフ）']], [8, 1200, ['High-roof van', '밴 (하이 루프)', 'バン（ハイルーフ）']], [10, 1340, ['Mini coach', '미니 버스', 'マイクロバス']]],
-  busPP: 120,
+  lock: { salt: 'WcJxeTIMWQtelFCsGKQrug==', iv: '5K5Rr/hwVOCW6I0/', iter: 250000, ct: 'DV2oR9V3xPE5+9tKsB0sHJPAGe1Q+p1fakazDSZescEj9ausKE/I9+sDWDyRaKcIfBIHpkGOf+ILrVeb+ilJnb1jb4XL6s2XrfTtJxLnb7d8EZShNI8zpsmsWjvbUTtOJozQjJnJOhFG1VEeX/BAwSbGblVW1+LCysGOzKhLv0V/92j4ZrlGty4E/XC2F1yn6LHNU2oticUngC3xOyC4NNM8rwwWMYomaXFkMsGnTeHxD+Nu+IHnelTTxVO0C0VlONRn42vc1RcuLGoG8BC+h8fbVqyth1dUU/EnxlY2RaAfwoM8NNZajAFgPwnZLJ1/kmciygc8ijTJPj5+B7vJKi0OMhvInJEx6+VRcciReQanY1QE3LNFez1VeHb8gkMCgnqVq3qDI8O8vm/VAL3r476DVD+CdX3iMW8V5Xp3hiYxfRAwCK27zkl4jmrkAb4e4Kx4kOAS5tQaevEYWDeH96lVLI+5QTbDWjJuzsS59bXrVzbAub9yesuI6TKHcNf2tKa2075jIz71a2iOiuqRmx9WUuxc+EDkigXMLdqLSJorE+L4QyAhsasepOckh0IPI7HdYMoeQjpKCaBpkWPbB2rObK4WnnPqe7y8U1QFQYS0AkVHB0WFEQNxRKuauHYLWT9anxkAgN28ijfYthIhLJyE97d5CDMwl4KMy7itzm3aXM7FHb1vSebacqT2lDyWbOCxc9/Yyy7LccCSHxY4Rlwylch3Y58JMhaFQJWS0805tkiO7Xf7vkXpP779dZC+OE75Dbl1xw/hTVesxfpfx9tqYb+KFwcoCbmVwNov/UyuZSAcJWkDyVZ4IkIzKzF7sRfi88d62OiobYMmgKRv0WSo0UwHMG8Fdyg1fA1htE2027sQOzjcQvGNg75oycGGH4vJK9QxYwXCFVual9a01YOSntxCkQ14ct8ObaT6tzKgpzQtH8gczavtI6RrqSddCqHETKb5JPMf1FmDLNBe3E/bhyMysX5pw07zFhyvpF+IA0OXTXnbFB9VDK808F+vC61l4cvUsCRxXpmwrUlUS25BQQVX6f/nXr2a7+sh72FKByWUmUU+6a8pUqQsUnlhlbNbEkuJYJI93xwQppWBCJamne7goLAiFbn5Xi0GdorKIHBAUsCFET+T46fhZ8deHKFj1d1gnit22m9aoUCQks5j7D46Q4IvPH5ZcKhRvM8g7EpsXhO+fSgI7gBG/G6N8pgbcaHe8Ma5Jf90WhuLusCTSxrdSLUDqU3W/74qO6nKlSlArj4K0iXP9+VIimiH32QQg/CRf07oQDmBZKa+GdFATYouvuzvnB/SNi/Rmqjw71x8MsDhu2HEKN1XJfKURVoaxzYeyIQVv7zhNGYZp6nJ5X3wGQGbM7mExsFRMA1pUirE7FnptBr6jZvyXyRPAxbWjmXWOP45rGe9v3tHnAQzLfh7GD7+HlrL4tIz6S5W7BSLPKSvf0h7JjIMDXY9jPZTy97d+2ZcfnBHFBR7' },
   guideFee: 150,
   map: {
     outline: 'M79.7,19.2 L86.9,28.6 L87.5,29.4 L88.7,30.5 L93.7,35.8 L112.7,50.4 L114.1,51.3 L114.6,51.6 L116.6,52.6 L118.5,53.8 L119.9,54.8 L122.4,56.8 L123.3,57.5 L128.2,62.5 L133.7,68.0 L137.3,71.9 L137.7,72.3 L140.2,75.7 L142.4,79.5 L142.9,80.5 L152.0,100.0 L151.8,106.8 L151.3,107.0 L150.9,107.3 L149.9,109.6 L149.9,110.2 L150.1,110.8 L150.8,111.6 L151.2,111.9 L151.8,112.1 L152.4,112.2 L152.9,112.0 L155.0,111.0 L155.5,110.7 L156.0,109.8 L162.5,113.7 L177.8,132.6 L184.0,141.5 L184.9,142.9 L185.1,143.4 L187.4,153.6 L187.4,154.2 L187.2,154.9 L186.8,155.2 L186.3,155.4 L185.6,155.5 L184.9,155.4 L184.5,155.1 L184.7,153.0 L184.5,152.4 L184.2,152.0 L183.7,151.7 L183.0,151.6 L182.4,151.7 L176.2,156.1 L175.4,156.9 L173.8,159.0 L173.9,159.5 L174.6,160.3 L175.1,160.6 L183.7,163.6 L187.5,164.4 L188.7,164.6 L189.3,164.5 L190.3,163.9 L190.7,163.5 L191.6,162.1 L191.8,161.6 L191.8,160.8 L191.6,160.3 L191.3,159.8 L191.4,159.3 L194.7,157.3 L195.3,157.2 L196.0,157.3 L198.6,160.1 L199.3,160.9 L199.5,161.5 L202.2,172.2 L202.5,173.4 L206.0,192.3 L203.8,194.2 L203.4,193.9 L202.9,194.1 L202.6,198.1 L205.9,204.1 L206.2,204.5 L216.6,214.5 L227.0,233.8 L235.5,240.7 L236.7,241.8 L237.4,242.7 L238.0,244.3 L237.9,245.8 L235.1,247.3 L235.0,249.5 L237.3,252.9 L238.6,254.2 L240.0,254.3 L242.4,257.2 L244.4,261.8 L243.6,264.2 L242.7,268.7 L242.8,269.4 L243.8,273.6 L246.9,275.6 L248.6,275.9 L249.3,272.6 L249.9,272.4 L250.5,272.5 L250.8,272.9 L253.6,279.9 L255.4,285.7 L255.6,286.9 L256.2,290.2 L256.5,292.8 L256.2,306.0 L257.6,323.0 L257.5,324.4 L256.4,329.1 L252.9,343.0 L251.0,350.3 L248.3,357.6 L246.7,359.8 L245.9,360.5 L245.8,363.7 L245.8,364.5 L245.5,365.8 L245.1,366.8 L243.5,369.8 L237.6,379.3 L236.5,381.2 L234.0,384.1 L232.2,386.1 L226.8,390.2 L204.4,406.7 L195.2,412.7 L194.1,413.1 L165.6,422.6 L161.6,423.2 L158.6,423.9 L147.4,427.7 L140.7,430.0 L136.7,432.7 L135.3,434.0 L131.5,437.0 L126.6,439.0 L114.6,443.5 L114.1,443.5 L99.3,440.5 L81.3,435.5 L80.8,435.4 L76.3,433.7 L71.6,431.6 L69.8,430.7 L62.0,421.7 L58.6,416.0 L54.6,408.1 L51.9,398.7 L48.0,386.9 L46.2,376.7 L46.1,376.1 L44.2,371.2 L41.2,363.7 L38.4,356.7 L36.4,351.9 L34.2,347.3 L33.8,346.3 L33.2,342.5 L31.5,332.1 L31.5,331.5 L31.7,330.9 L32.8,328.9 L34.3,326.7 L34.3,325.3 L33.3,311.0 L30.9,302.8 L31.5,295.0 L31.2,291.9 L29.4,280.2 L29.1,278.9 L26.0,258.0 L26.7,257.4 L27.0,254.7 L27.2,251.7 L25.7,241.9 L22.3,227.3 L21.3,223.1 L20.8,222.0 L20.1,220.5 L19.4,218.9 L18.5,216.1 L18.1,214.9 L17.8,213.7 L17.2,210.6 L16.8,205.8 L16.2,193.4 L16.3,192.8 L17.4,190.2 L19.0,187.9 L21.9,185.3 L19.3,200.4 L19.2,201.0 L19.7,212.2 L19.8,212.9 L19.9,213.5 L20.2,214.0 L21.0,214.7 L21.7,215.5 L22.2,215.8 L23.4,216.2 L26.1,216.6 L27.6,216.6 L28.8,216.3 L29.4,216.1 L29.9,215.8 L30.6,215.0 L30.8,214.5 L30.8,213.1 L30.4,212.0 L29.1,210.2 L28.9,187.5 L34.6,156.3 L34.8,155.6 L35.1,155.2 L35.5,154.9 L38.0,153.6 L40.1,152.7 L43.1,145.1 L44.0,134.9 L44.0,133.4 L41.8,122.2 L40.3,112.0 L40.4,111.3 L40.9,111.0 L46.5,107.6 L48.6,106.6 L53.6,103.2 L54.5,102.6 L55.0,101.6 L56.6,97.7 L61.3,84.7 L61.8,82.7 L63.1,77.2 L63.0,76.5 L62.5,72.0 L62.2,71.5 L61.4,70.8 L60.3,70.3 L59.9,59.2 L64.4,57.7 L70.9,52.8 L70.3,51.2 L69.7,50.2 L68.9,49.5 L66.6,47.2 L64.3,45.7 L62.8,44.9 L59.0,42.5 L56.2,40.7 L55.3,40.0 L55.0,39.5 L55.2,39.1 L56.7,39.1 L59.3,39.6 L75.7,46.1 L79.9,49.5 L101.5,50.7 L103.8,51.5 L107.0,52.9 L108.7,53.6 L109.9,54.7 L110.9,55.3 L112.1,55.6 L116.4,56.1 L116.8,55.8 L116.6,55.2 L114.3,53.7 L108.6,50.4 L100.6,46.0 L96.9,45.3 L96.5,45.4 L94.3,45.9 L92.2,46.2 L91.8,46.1 L91.5,45.9 L86.0,43.4 L84.1,41.5 L82.4,40.2 L72.6,34.5 L71.1,33.7 L70.0,33.2 L69.4,33.1 L68.7,33.2 L68.2,33.4 L67.9,33.8 L67.8,34.5 L68.0,35.0 L69.0,36.3 L70.0,36.9 L71.1,38.0 L71.4,38.5 L71.4,39.2 L71.3,39.8 L71.0,40.2 L70.5,40.5 L69.8,40.5 L62.8,38.5 L52.2,33.6 L44.1,29.0 L43.5,28.7 L43.2,28.2 L42.8,27.2 L41.3,22.6 L41.3,19.7 L46.2,15.4 L47.1,14.8 L47.7,14.6 L51.3,14.4 L52.8,14.5 L62.0,16.2 L63.2,18.9 L64.5,19.9 L67.4,20.0 L71.1,22.0 L74.4,21.8 L75.2,22.6 L77.0,26.1 L79.7,28.1 L83.4,32.8 L83.8,33.1 L88.2,36.3 L89.6,37.3 L92.3,39.1 L92.9,39.4 L98.4,41.6 L98.3,41.1 L97.9,40.7 L79.5,25.3 L74.1,19.3 L71.8,19.8 L70.3,19.7 L66.9,18.5 L66.3,18.3 L65.0,17.4 L66.8,16.0 L66.8,15.6 L66.9,15.2 L67.1,15.0 L67.4,14.8 L67.8,14.7 L75.8,13.4 L76.4,13.4 L77.1,13.6 L77.4,13.9 L77.7,14.4 L77.8,15.1 L78.1,16.3 L78.5,17.4 L79.7,19.2Z',
@@ -167,7 +166,7 @@ window.DT = {
   {
     id: 'culture', pdf: 'pdf/Deima-Cultural-Heritage-7D6N.pdf',
     img: 'img/tour-culture.webp', hero: 'img/hero-culture.webp',
-    rates: [540, 620], xpp: 250, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Culture', '문화', '文化'],
     name: ['Cultural Heritage Expedition', '문화유산 탐방', '文化遺産をめぐる旅'],
     blurb: ['Ancient capitals, the Lion Rock, cave temples and the Temple of the Tooth, finishing in colonial Galle.', '고대 왕도, 사자 바위, 석굴 사원과 불치사를 지나 콜로니얼 도시 갈레까지.', '古都、シーギリヤ・ロック、石窟寺院、仏歯寺をめぐり、コロニアルな港町ゴールへ。'],
@@ -193,7 +192,7 @@ window.DT = {
   {
     id: 'tea', lbl: { 'Nuwara Eliya': ['start', 8, -6] }, pdf: 'pdf/Deima-Ceylon-Tea-Country-7D6N.pdf',
     img: 'img/tour-tea.webp', hero: 'img/hero-tea.webp',
-    rates: [635, 695], xpp: 285, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Tea country', '티 컨트리', '紅茶の里'],
     name: ['Ceylon Tea Country Expedition', '실론 티 컨트리', 'セイロンティーの里'],
     blurb: ['Tea factories, colonial high tea, the scenic train to Ella and Lipton’s Seat.', '홍차 공장, 콜로니얼 하이티, 엘라행 산악 열차와 립톤 시트.', '紅茶工場、コロニアルなハイティー、エッラへの絶景列車とリプトンズ・シート。'],
@@ -219,7 +218,7 @@ window.DT = {
   {
     id: 'rail', lbl: { 'Nuwara Eliya': ['start', 8, -6], 'Ella': ['start', 8, 9] },
     img: 'img/tour-rail.webp', hero: 'img/hero-rail.webp',
-    rates: [645, 690], xpp: 280, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Scenic railway', '산악 열차', '絶景鉄道'],
     name: ['Scenic Railway & Highland Expedition', '산악 열차 & 하이랜드 여행', '絶景鉄道と高原の旅'],
     blurb: ['Two legs of the famous hill-country train, Horton Plains, the Nine Arches Bridge and Galle Fort.', '유명한 산악 열차 두 구간, 호튼 플레인스, 나인 아치 브리지, 갈레 요새.', '名物の高原列車2区間、ホートン・プレインズ、ナインアーチ橋、ゴール旧市街。'],
@@ -245,7 +244,7 @@ window.DT = {
   {
     id: 'beach', pdf: 'pdf/Deima-Tropical-Beach-Coastal-7D6N.pdf',
     img: 'img/tour-beach.webp', hero: 'img/hero-beach.webp',
-    rates: [685, 775], xpp: 290, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Beach', '비치', 'ビーチ'],
     name: ['Tropical Beach & Coastal Expedition', '트로피컬 비치 & 해안', 'トロピカルビーチ＆海岸'],
     blurb: ['Golden beaches, Galle Fort, whale watching and sea-turtle conservation.', '황금빛 해변, 갈레 요새, 고래 관찰과 바다거북 보호소.', '黄金色のビーチ、ゴール旧市街、ホエールウォッチングとウミガメ保護。'],
@@ -271,7 +270,7 @@ window.DT = {
   {
     id: 'wildlife', lbl: { 'Udawalawe': ['middle', 0, -11], 'Sinharaja': ['end', -8, 10] },
     img: 'img/tour-wildlife.webp', hero: 'img/hero-wildlife.webp',
-    rates: [690, 710], xpp: 430, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Wildlife', '야생동물', '野生動物'],
     name: ['Wildlife Expedition', '야생동물 사파리 여행', '野生動物サファリの旅'],
     blurb: ['Six national parks and reserves: leopards in Wilpattu and Yala, elephant herds in Udawalawe and the Sinharaja rainforest.', '국립공원·보호구역 6곳: 윌파투와 얄라의 표범, 우다왈라웨의 코끼리 떼, 신하라자 열대우림.', '6つの国立公園・保護区：ウィルパットゥとヤーラのヒョウ、ウダワラウェのゾウの群れ、シンハラジャ熱帯雨林。'],
@@ -297,7 +296,7 @@ window.DT = {
   {
     id: 'culinary', pdf: 'pdf/Deima-Culinary-Food-7D6N.pdf',
     img: 'img/tour-culinary.webp', hero: 'img/hero-culinary.webp',
-    rates: [570, 660], xpp: 200, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Culinary', '미식', '食'],
     name: ['Culinary & Food Expedition', '미식 & 푸드', '食と料理の旅'],
     blurb: ['Street food, village cooking, spice gardens and a seaside cooking class.', '길거리 음식, 마을 요리 체험, 향신료 정원, 해변 쿠킹 클래스.', '屋台料理、村の料理体験、スパイスガーデン、海辺の料理教室。'],
@@ -323,7 +322,7 @@ window.DT = {
   {
     id: 'ayurveda', pdf: 'pdf/Deima-Ayurveda-Wellness-Luxury-7D6N.pdf',
     img: 'img/tour-ayurveda.webp', hero: 'img/hero-ayurveda.webp',
-    price: 2620, meals: ['Full board (Ayurvedic)', '전 식사 포함 (아유르베다식)', '3食付き（アーユルヴェーダ食）'],
+    meals: ['Full board (Ayurvedic)', '전 식사 포함 (아유르베다식)', '3食付き（アーユルヴェーダ食）'],
     theme: ['Ayurveda · Luxury', '아유르베다 · 럭셔리', 'アーユルヴェーダ'],
     name: ['Ayurveda & Wellness Sanctuary', '아유르베다 & 웰니스', 'アーユルヴェーダ＆ウェルネス'],
     blurb: ['Doctor consultations, tailored therapies, daily yoga and meditation, all meals included.', '전문의 상담, 맞춤 테라피, 매일의 요가와 명상, 전 식사 포함.', '医師のカウンセリング、オーダーメイド施術、毎日のヨガと瞑想、3食付き。'],
@@ -349,7 +348,7 @@ window.DT = {
   {
     id: 'adventure', lbl: { 'Nuwara Eliya': ['middle', 0, 22], 'Kitulgala': ['middle', 0, -11], 'Ella': ['start', 8, -4] }, pdf: 'pdf/Deima-Adventure-Adrenaline-7D6N.pdf',
     img: 'img/tour-adventure.webp', hero: 'img/hero-adventure.webp',
-    rates: [580, 705], xpp: 155, meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Adventure', '어드벤처', 'アドベンチャー'],
     name: ['Adventure & Adrenaline Expedition', '어드벤처 & 액티비티', 'アドベンチャー＆アクティビティ'],
     blurb: ['White-water rafting, ziplines, the World’s End trek and water sports.', '래프팅, 집라인, 월즈 엔드 트레킹과 수상 스포츠.', 'ラフティング、ジップライン、ワールズエンド・トレッキング、マリンスポーツ。'],
