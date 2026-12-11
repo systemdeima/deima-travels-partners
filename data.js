@@ -123,16 +123,6 @@ window.DT = {
         [['Incorporated', '설립일', '設立日'], ['27 September 2019', '2019년 9월 27일', '2019年9月27日']],
         [['Under', '근거 법령', '根拠法'], ['Companies Act No. 7 of 2007', '2007년 회사법 제7호', '2007年会社法第7号']]
       ]
-    },
-    {
-      img: 'img/cert-sltda.jpg', holder: 'Deima Great Escapes (Pvt) Ltd',
-      issuer: ['Sri Lanka Tourism Development Authority', '스리랑카 관광개발청', 'スリランカ観光開発局'],
-      title: ['Travel agency registration (provisional)', '여행사 등록 (임시)', '旅行代理店登録（仮登録）'],
-      rows: [
-        [['Registration no.', '등록 번호', '登録番号'], ['SLTDA/SQA/PRO/TA/0100', 'SLTDA/SQA/PRO/TA/0100', 'SLTDA/SQA/PRO/TA/0100']],
-        [['Registered', '등록일', '登録日'], ['10 March 2022', '2022년 3월 10일', '2022年3月10日']]
-      ],
-      note: ['Deima Great Escapes is a Deima Group company.', 'Deima Great Escapes는 Deima Group 계열사입니다.', 'Deima Great EscapesはDeima Groupの一員です。']
     }
   ],
 
