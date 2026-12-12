@@ -368,7 +368,7 @@ window.DT = {
   },
   {
     id: 'golf', own: true, sample: true, onreq: true, lbl: { 'Hambantota': ['end', -8, 4], 'Yala': ['start', 8, 4] },
-    img: 'https://images.unsplash.com/photo-1708668118602-51d15fc1b09a?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1708668118602-51d15fc1b09a?w=1600&h=900&q=75&auto=format&fit=crop', fbImg: 'img/tour-golf.webp', fbHero: 'img/hero-golf.webp',
+    img: 'https://images.unsplash.com/photo-1708668118602-51d15fc1b09a?w=900&h=510&q=75&auto=format&fit=crop&crop=bottom', hero: 'https://images.unsplash.com/photo-1708668118602-51d15fc1b09a?w=1600&h=900&q=75&auto=format&fit=crop&crop=bottom', fbImg: 'img/tour-golf.webp', fbHero: 'img/hero-golf.webp',
     dur: ['7D / 6N', '7일 / 6박', '7日間 / 6泊'], durL: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
     meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Golf', '골프', 'ゴルフ'],
