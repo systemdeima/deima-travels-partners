@@ -11,7 +11,7 @@ const S = {
   heroA: ['Your ground partner in', '스리랑카 현지,', 'スリランカの'],
   heroB: ['Sri Lanka', '믿을 수 있는 지상 파트너', '現地パートナーとして。'],
   heroLead: ['You sell the trip. We run every kilometre on the island: hotels, private chauffeur transport, sightseeing and experiences, from one partner desk in Colombo.', '상품 판매는 귀사가, 섬 안의 모든 일정은 저희가. 호텔, 전용 차량과 기사, 관광과 체험까지 콜롬보의 파트너 데스크 한 곳에서 책임집니다.', '販売は御社、島内のすべての手配は私たちに。ホテル、専用車とドライバー、観光・体験まで、コロンボのパートナーデスクが一括で対応します。'],
-  seeTours: ['See the 8 tours', '투어 8종 보기', '8つのツアーを見る'],
+  seeTours: ['See all tours', '전체 투어 보기', 'すべてのツアーを見る'],
   prev: ['Previous', '이전', '前へ'], next: ['Next', '다음', '次へ'],
   trust: [
     [['IATA Accredited', 'IATA 공인', 'IATA公認'], ['Air ticketing in-house', '항공권 자체 발권', '航空券を自社発券']],
@@ -21,12 +21,12 @@ const S = {
     [['24/7 support', '24시간 지원', '24時間サポート'], ['While your guests travel', '여행 중 언제든지', 'ご旅行中いつでも']],
     [['Korean & Japanese guides', '한국어 · 일본어 가이드', '韓国語・日本語ガイド'], ['Korean from USD 150 / day', '한국어 1일 USD 150', '韓国語 1日USD 150']]
   ],
-  toursEy: ['Signature tours · 7 days / 6 nights', '시그니처 투어 · 7일 / 6박', 'シグネチャーツアー · 7日間 / 6泊'],
-  toursA: ['Eight ready-to-sell', '바로 판매할 수 있는', 'すぐに販売できる'], toursB: ['itineraries', '일정 8종', '8つの行程'],
+  toursEy: ['Signature tours · 7 days / 6 nights · published rates', '시그니처 투어 · 7일 / 6박 · 공시 요금', 'シグネチャーツアー · 7日間 / 6泊 · 公示料金'],
+  toursA: ['Ready-to-sell', '바로 판매할 수 있는', 'すぐに販売できる'], toursB: ['itineraries', '일정', '行程'],
   toursLead: ['Every tour starts and ends in Colombo and runs in a private air-conditioned vehicle with an English-speaking chauffeur. All can be shortened, extended or upgraded.', '모든 일정은 콜롬보에서 시작하고 끝나며, 영어 가능 기사와 전용 에어컨 차량으로 진행됩니다. 단축·연장·업그레이드가 가능합니다.', 'すべてコロンボ発着、英語を話すドライバーと専用エアコン車で巡ります。短縮・延泊・アップグレードも承ります。'],
   dur: ['7D / 6N', '7일 / 6박', '7日間 / 6泊'], from: ['From', '1인', 'お一人様'], pp: ['per person', '부터', 'から'],
   bestFor: ['Best for', '추천', 'おすすめ'],
-  cmpEy: ['At a glance', '한눈에 보기', 'ひと目でわかる'], cmpH: ['Compare all eight tours', '8개 투어 비교', '8つのツアーを比較'], cmpBtn: ['Compare tours', '투어 비교하기', 'ツアーを比較'],
+  cmpEy: ['At a glance', '한눈에 보기', 'ひと目でわかる'], cmpH: ['Compare all tours', '전체 투어 비교', 'すべてのツアーを比較'], cmpBtn: ['Compare tours', '투어 비교하기', 'ツアーを比較'],
   cTour: ['Tour', '투어', 'ツアー'], cStops: ['Overnight stops', '숙박지', '宿泊地'], cMom: ['Highlights', '하이라이트', 'ハイライト'],
   cPace: ['Pace', '일정 강도', 'ペース'], cMeals: ['Meals', '식사', '食事'], cPrice: ['Per person', '1인 요금', 'お一人様'],
   cmpNote: ['USD per person for 2 travellers sharing a twin room in 4-star hotels, including private vehicle and sightseeing, outside 20 Dec – 10 Jan. Larger groups pay less per person; each tour page shows the full price table. Ayurveda is a full-board package rate.', '4성급 호텔 2인 1실, 2인 여행 기준 1인 요금(USD)이며 전용 차량과 관광 패키지가 포함됩니다. 12월 20일~1월 10일은 제외입니다. 인원이 많을수록 1인 요금이 낮아지며, 각 투어 페이지에서 전체 요금표를 볼 수 있습니다. 아유르베다는 전 식사 포함 패키지 요금입니다.', '4つ星ホテル2名1室、2名旅行時のお一人様料金（USD）で、専用車と観光パッケージを含みます。12月20日〜1月10日は対象外です。人数が多いほどお一人様の料金は下がります。各ツアーページで料金表をご覧いただけます。アーユルヴェーダは3食付きのパッケージ料金です。'],
@@ -87,6 +87,14 @@ const S = {
   pkEy: ['For your marketing', '마케팅 자료', '販促素材'], pkH: ['Photos to sell our tours', '투어 판매용 사진', 'ツアー販売用の写真'],
   pkP: ['{n} photos sorted by package, ready for your brochures, website and social media. Download one by one or a whole package at once.', '패키지별로 정리한 사진 {n}장을 브로셔, 웹사이트, SNS에 바로 쓸 수 있습니다. 한 장씩 또는 패키지별로 한 번에 내려받으세요.', 'パッケージ別に整理した写真{n}枚を、パンフレット、ウェブサイト、SNSにすぐ使えます。1枚ずつ、またはパッケージごとにまとめてダウンロードできます。'],
   pkBtn: ['Open the photo library', '사진 자료실 열기', '写真ライブラリを開く'],
+  moreEy: ['More itineraries · 5 to 8 days', '추가 일정 · 5~8일', 'その他の行程 · 5〜8日間'], moreH: ['Price on request', '요금 문의 상품', '料金はお問い合わせ'],
+  moreLead: ['Quoted for your dates, group size and hotels. The golf tour is a sample programme: exact rates will be confirmed soon.', '날짜, 인원, 호텔에 맞춰 견적을 드립니다. 골프 투어는 샘플 일정이며 정확한 요금은 곧 확정됩니다.', '日程、人数、ホテルに合わせてお見積もりします。ゴルフツアーはサンプル行程で、正確な料金は近日確定します。'],
+  onReq: ['Price on request', '요금 문의', '料金はお問い合わせ'], smpTag: ['Sample itinerary', '샘플 일정', 'サンプル行程'],
+  smpNote: ['This is a sample programme. Exact rates will be confirmed soon; ask the partner desk for a quote meanwhile.', '샘플 일정입니다. 정확한 요금은 곧 확정되며, 그 전에는 파트너 데스크에 견적을 요청해 주세요.', 'こちらはサンプル行程です。正確な料金は近日確定します。それまではパートナーデスクにお見積もりをご依頼ください。'],
+  onReqP: ['Rates depend on your dates, group size and hotels. The partner desk sends a quotation for your group.', '요금은 날짜, 인원, 호텔에 따라 달라집니다. 파트너 데스크가 단체에 맞는 견적서를 보내드립니다.', '料金は日程、人数、ホテルによって変わります。パートナーデスクが団体に合わせたお見積もりをお送りします。'],
+  askQ: ['Ask for a quote', '견적 요청하기', '見積もりを依頼'],
+  hNoteOwn: ['Suggested hotels. Final hotels, room types and meal plans are set in your quotation.', '추천 호텔입니다. 최종 호텔, 객실, 식사 조건은 견적서에서 정해집니다.', '推奨ホテルです。最終的なホテル、客室、食事条件はお見積もりで決まります。'],
+  hHotelS: ['Suggested hotel', '추천 호텔', '推奨ホテル'],
   calTour: ['Tour', '투어', 'ツアー'], calGd: ['Korean guide', '한국어 가이드', '韓国語ガイド'], calTotal: ['Estimated total', '예상 합계', '合計（目安）'], calPP: ['Per person', '1인당', 'お一人様あたり'],
   calNote: ['Estimate from Deima’s published rates, sharing twin rooms. Single rooms, children and 20 Dec – 10 Jan are priced separately. Over 10 travellers, the coach is estimated at USD {b} per person.', 'Deima 공시 요금(2인 1실) 기준 예상 금액입니다. 1인실, 아동, 12월 20일~1월 10일은 별도 요금입니다. 11명 이상은 버스 요금을 1인 USD {b}로 계산했습니다.', 'Deimaの公示料金（2名1室）に基づく目安です。1名1室、お子さま、12月20日〜1月10日は別料金です。11名以上はバス料金をお一人様USD {b}で計算しています。'],
   none: ['None', '없음', 'なし'], daysU: ['days', '일', '日'], fewer: ['Fewer', '줄이기', '減らす'], more: ['More', '늘리기', '増やす'],
@@ -170,6 +178,9 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const T = (a) => esc(t(a));
 const P = (name) => esc(t(D.places[name] || [name]));
 const usd = (n) => 'USD ' + n.toLocaleString('en-US');
+const durOf = (x) => x.dur || S.dur;
+const priceTag = (x) => x.onreq ? `<b>${T(S.onReq)}</b>` : `${T(S.from)} <b>${usd(pp(x))}</b>`;
+const stopsOf = (x) => x.hotels.length ? uniq(x.hotels.map((h) => h[0])) : uniq(x.route.filter((r) => r !== 'Colombo'));
 const vehCost = (n) => { const r = D.transport.find((v) => v[0] >= n); return r ? r[1] : D.busPP * n; };
 const pp = (x, tier, n) => x.rates ? x.rates[tier || 0] + x.xpp + Math.round(vehCost(n || 2) / (n || 2)) : x.price;
 const tour = (id) => D.tours.find((x) => x.id === id);
@@ -195,18 +206,19 @@ const icon = {
 
 /* ---------- views ---------- */
 function vHome() {
-  const slides = D.tours.map((x, i) => `<button class="slide" data-tour="${x.id}"><img src="${x.img}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}"><span><b class="t bb">${T(x.theme)}</b><small>${T(S.dur)}</small></span></button>`).join('');
+  const slides = D.tours.map((x, i) => `<button class="slide" data-tour="${x.id}"><img src="${x.img}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}"><span><b class="t bb">${T(x.theme)}</b><small>${T(durOf(x))}</small></span></button>`).join('');
   const trust = S.trust.map(([a, b]) => `<li class="card"><span class="ib">${icon.check}</span><span><b>${T(a)}</b><small>${T(b)}</small></span></li>`).join('');
-  const cards = D.tours.map((x) => `<button class="tc" data-tour="${x.id}">
-    <div class="ph"><img src="${x.img}" alt="" loading="lazy"><span class="tag l">${T(x.theme)}</span><span class="tag r">${T(S.dur)}</span></div>
-    <div class="bd"><h3>${T(x.name)}</h3><p class="rt">${icon.pin}${x.route.slice(1, -1).map(P).join(' · ')}</p><p class="bl">${T(x.blurb)}</p>
-    <div class="ft2"><span class="pr">${T(S.from)} <b>${usd(pp(x))}</b></span><span class="pr" style="text-align:right">${T(S.bestFor)}<b style="font-size:14px;white-space:normal">${T(x.best)}</b></span><span class="go">${icon.arrow}</span></div></div></button>`).join('');
+  const card = (x) => `<button class="tc" data-tour="${x.id}">
+    <div class="ph"><img src="${x.img}" alt="" loading="lazy"><span class="tag l">${T(x.theme)}</span><span class="tag r">${T(durOf(x))}</span></div>
+    <div class="bd">${x.sample ? `<span class="smpb">${T(S.smpTag)}</span>` : ''}<h3>${T(x.name)}</h3><p class="rt">${icon.pin}${x.route.slice(1, -1).map(P).join(' · ')}</p><p class="bl">${T(x.blurb)}</p>
+    <div class="ft2"><span class="pr">${priceTag(x)}</span><span class="pr" style="text-align:right">${T(S.bestFor)}<b style="font-size:14px;white-space:normal">${T(x.best)}</b></span><span class="go">${icon.arrow}</span></div></div></button>`;
+  const cards = D.tours.filter((x) => !x.onreq).map(card).join(''), cards2 = D.tours.filter((x) => x.onreq).map(card).join('');
   const rows = D.tours.map((x) => `<tr><td><button data-tour="${x.id}">${T(x.name)}</button></td>
-    <td data-l="${T(S.cStops)}">${uniq(x.hotels.map((h) => h[0])).map(P).join(', ')}</td>
+    <td data-l="${T(S.cStops)}">${stopsOf(x).map(P).join(', ')}<br><small class="cdur">${T(durOf(x))}</small></td>
     <td data-l="${T(S.cMom)}">${T(x.moments)}</td>
     <td data-l="${T(S.cPace)}"><span class="pill">${T(x.pace)}</span></td>
     <td data-l="${T(S.cMeals)}">${T(x.meals)}</td>
-    <td data-l="${T(S.cPrice)}" class="num">${usd(pp(x))}</td></tr>`).join('');
+    <td data-l="${T(S.cPrice)}" class="num">${x.onreq ? `${T(x.sample ? S.smpTag : S.onReq)}` : usd(pp(x))}</td></tr>`).join('');
   const svcIc = [icon.car, icon.ppl, icon.talk, icon.plane];
   const svc = S.svc.map(([h, p], i) => `<div class="card"><span class="ib">${svcIc[i]}</span><h3 class="bb">${T(h)}</h3><p>${T(p)}</p></div>`).join('');
   return `
@@ -240,6 +252,8 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <section class="dark" id="tours" style="margin-top:28px"><div class="w band">
 <div class="center"><p class="ey">${T(S.toursEy)}</p><h2 class="h2 bb">${T(S.toursA)} <span class="sc">${T(S.toursB)}</span></h2><p class="lead2">${T(S.toursLead)}</p></div>
 <div class="tgrid">${cards}</div>
+<div class="center" style="margin-top:clamp(48px,6vw,72px)"><p class="ey">${T(S.moreEy)}</p><h2 class="h2 bb">${T(S.moreH)}</h2><p class="lead2">${T(S.moreLead)}</p></div>
+<div class="tgrid t5">${cards2}</div>
 </div></section>
 
 <section class="w" id="gallery" style="padding-top:clamp(64px,8vw,96px)"><div class="gal">
@@ -371,7 +385,7 @@ function calcInit() {
     });
     if (first) { first.focus(); return; }
     const fd = new FormData(f), q = c._q;
-    const body = ['Quote request · Deima Travels & Tours', '', 'Tour: ' + x.name[0] + ' (7D/6N)', 'Agency: ' + fd.get('agency'), 'Email: ' + fd.get('email'),
+    const body = ['Quote request · Deima Travels & Tours', '', 'Tour: ' + x.name[0] + ' (' + durOf(x)[0] + ')', 'Agency: ' + fd.get('agency'), 'Email: ' + fd.get('email'),
       'Arrival: ' + (fd.get('arrival') || 'to be confirmed'), 'Travellers: ' + q.n, q.tier >= 0 ? 'Hotels: ' + (q.tier ? '5-star' : '4-star') : '', 'Korean guide days: ' + q.gdays,
       '', 'Estimate shown on the partner site:', ...q.lines, '', 'Notes:', fd.get('notes') || '—'].filter((v, i, a) => v !== '' || a[i - 1] !== '').join('\n');
     const mail = 'mailto:inboundtravel@deimagroup.com?subject=' + encodeURIComponent(t(S.subjQ) + ' · ' + x.name[0] + ' · ' + fd.get('agency')) + '&body=' + encodeURIComponent(body);
@@ -413,19 +427,19 @@ function qrName(v) { return (lang === 'en' ? '' : lang + '-') + v; }
 function uniq(a) { return a.filter((v, i) => a.indexOf(v) === i); }
 
 function vTour(x) {
-  const inc = D.common.inc.concat(x.inc || []);
-  const exc = D.common.exc.concat(x.exc || []);
-  const free = D.common.free.concat(x.free || []);
+  const inc = x.own ? x.inc : D.common.inc.concat(x.inc || []);
+  const exc = x.own ? x.exc : D.common.exc.concat(x.exc || []);
+  const free = x.own ? [] : D.common.free.concat(x.free || []);
   const li = (arr, ic) => arr.map((a) => `<li>${ic}<span>${T(a)}</span></li>`).join('');
   const days = x.days.map((d, i) => {
     const h = x.hotels[i];
-    const stay = h ? `${T(S.night)} · ${P(h[0])}` : T(S.depart);
-    return `<li class="card"><div class="dn"><small>${T(S.day)}</small><b>${i + 1}</b></div><div><h4>${dayTitle(d[0])}</h4><p>${T(d[1])}</p><span class="stay">${icon.bed}${stay}</span></div></li>`;
+    const stay = h ? `${T(S.night)} · ${P(h[0])}` : (i === x.days.length - 1 ? T(S.depart) : '');
+    return `<li class="card"><div class="dn"><small>${T(S.day)}</small><b>${d[2] || i + 1}</b></div><div><h4>${dayTitle(d[0])}</h4><p>${T(d[1])}</p>${stay ? `<span class="stay">${icon.bed}${stay}</span>` : ''}</div></li>`;
   }).join('');
-  const two = x.hotels[0].length > 2;
-  const hot = x.hotels.map((h, i) => `<tr><td>${i + 1}</td><td>${P(h[0])}</td><td>${esc(h[1])}</td>${two ? `<td>${esc(h[2])}</td>` : '<td>Deluxe</td>'}</tr>`).join('');
+  const two = x.hotels.length && x.hotels[0].length > 2;
+  const hot = x.hotels.map((h, i) => `<tr><td>${i + 1}</td><td>${P(h[0])}</td><td>${esc(h[1])}</td>${two ? `<td>${esc(h[2])}</td>` : x.own ? '' : '<td>Deluxe</td>'}</tr>`).join('');
   const more = D.tours.filter((o) => o.id !== x.id).map((o) => `<button data-tour="${o.id}"><img src="${o.img}" alt="" loading="lazy"><span class="bb">${T(o.theme)}</span></button>`).join('');
-  const facts = [[S.fDur, S.fDurV], [S.fStart, S.fStartV], [S.fTrans, S.fTransV], [S.cMeals, x.meals], [S.cPace, x.pace], [S.bestFor, x.best], [S.fHi, x.key]];
+  const facts = [[S.fDur, x.durL || S.fDurV], [S.fStart, S.fStartV], [S.fTrans, S.fTransV], [S.cMeals, x.meals], [S.cPace, x.pace], [S.bestFor, x.best], [S.fHi, x.key]];
   return `
 <div class="phead printonly"><img src="img/logo-color.png" alt="Deima Travels" width="499" height="160"><span>Deima Travels &amp; Tours (Pvt) Ltd · 483 Galle Road, Colombo 03<br>inboundtravel@deimagroup.com · +94 112 366 966 · +94 713 321 321</span></div>
 <div class="pwl printonly" id="pwl"></div>
@@ -433,6 +447,7 @@ function vTour(x) {
 <div class="w"><p class="crumb"><button data-go="home" data-then="tours">${T(S.tours)}</button> / ${T(x.theme)}</p><h1 class="bb">${T(x.name)}</h1></div>
 </div></section>
 <div class="w"><dl class="facts">${facts.map(([k, v]) => `<div><dt>${T(k)}</dt><dd>${T(v)}</dd></div>`).join('')}</dl></div>
+${x.sample ? `<div class="w"><p class="smpbar" role="note">${icon.check}<span><b>${T(S.smpTag)}</b> · ${T(S.smpNote)}</span></p></div>` : ''}
 <div class="w tlay">
 <div>
 <p class="intro">${T(x.intro)}</p>
@@ -440,31 +455,32 @@ function vTour(x) {
 <div class="rmap card"><div class="mapbox">${mapSvg(x)}</div><div><ol class="route">${x.route.map((r) => `<li><span>${P(r)}</span></li>`).join('')}</ol><p class="note">${T(S.routeNote)}</p></div></div>
 <h2 class="h3 bb">${T(S.daysH)}</h2>
 <ol class="days">${days}</ol>
-<h2 class="h3 bb">${T(S.hotH)}</h2>
-<div class="card htab${two ? ' two' : ''}"><table><thead><tr><th>${T(S.hDay)}</th><th>${T(S.hLoc)}</th>${two ? `<th>${T(S.h4)}</th><th>${T(S.h5)}</th>` : `<th>${T(S.hHotel)}</th><th>${T(S.hRoom)}</th>`}</tr></thead><tbody>${hot}</tbody></table></div>
-<p class="note">${T(S.hNote)}</p>
+${x.hotels.length ? `<h2 class="h3 bb">${T(S.hotH)}</h2>
+<div class="card htab${two ? ' two' : ''}"><table><thead><tr><th>${T(S.hDay)}</th><th>${T(S.hLoc)}</th>${two ? `<th>${T(S.h4)}</th><th>${T(S.h5)}</th>` : x.own ? `<th>${T(S.hHotelS)}</th>` : `<th>${T(S.hHotel)}</th><th>${T(S.hRoom)}</th>`}</tr></thead><tbody>${hot}</tbody></table></div>
+<p class="note">${T(x.own ? S.hNoteOwn : S.hNote)}</p>` : ''}
 <div class="noprint">${photoStrip(x)}</div>
 <div class="ie" style="margin-top:36px">
 <div class="card"><h4>${T(S.incH)}</h4><ul style="color:#1E5BD8">${li(inc, icon.check)}</ul></div>
 <div class="card x"><h4>${T(S.excH)}</h4><ul>${li(exc, icon.x)}</ul></div>
-<div class="card f"><h4>${T(S.freeH)}</h4><ul>${li(free, icon.gift)}</ul></div>
+${free.length ? `<div class="card f"><h4>${T(S.freeH)}</h4><ul>${li(free, icon.gift)}</ul></div>` : ''}
 </div>
 ${x.rates ? `<h2 class="h3 bb grph">${T(S.grpH)}</h2>
 <div class="card htab grp"><table><thead><tr><th>${T(S.grpPax)}</th><th>${T(S.h4)}</th><th>${T(S.h5)}</th></tr></thead><tbody>${D.transport.map(([n, , v]) => `<tr><td>${n} <span class="vv">${T(v)}</span></td><td>${usd(pp(x, 0, n))}</td><td>${usd(pp(x, 1, n))}</td></tr>`).join('')}</tbody></table></div>
 <p class="note grpnote">${T(S.grpNote)}</p>` : ''}
 <h2 class="h3 bb">${T(S.tipsH)}</h2>
-<ul class="card tips">${(x.tips || []).concat(D.common.tips).map((a) => `<li>${icon.check}<span>${T(a)}</span></li>`).join('')}</ul>
+<ul class="card tips">${(x.tips || []).concat(x.own ? [] : D.common.tips).map((a) => `<li>${icon.check}<span>${T(a)}</span></li>`).join('')}</ul>
 <p class="note">${T(S.terms)}</p>
 </div>
 <aside class="side">
-<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${pp(x).toLocaleString('en-US')}</p><p>${x.rates ? T(S.rateFrom) : T(S.rateNote)} · ${T(x.meals)}</p>
+${x.onreq ? `<div class="price"><p class="ey">${T(S.rateEy)}</p>${x.sample ? `<p class="smpb">${T(S.smpTag)}</p>` : ''}<p class="amt onr">${T(S.onReq)}</p><p>${T(x.sample ? S.smpNote : S.onReqP)}</p><a class="btn" style="background:#7CC4FA;color:#071E4A;margin-top:12px" href="mailto:inboundtravel@deimagroup.com?subject=${encodeURIComponent('Quote request · ' + x.name[0])}">${T(S.askQ)}</a>
+<a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a></div>` : `<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${pp(x).toLocaleString('en-US')}</p><p>${x.rates ? T(S.rateFrom) : T(S.rateNote)} · ${T(x.meals)}</p>
 ${x.rates ? `<dl class="rb"><dt>${T(S.rbHotel)}</dt><dd><span>${T(S.h4)}</span><b>${usd(x.rates[0])}</b></dd><dd><span>${T(S.h5)}</span><b>${usd(x.rates[1])}</b></dd>
 <dt>${T(S.rbSight)}</dt><dd><span>${T(S.rbPP)}</span><b>${usd(x.xpp)}</b></dd>
 <dt>${T(S.rbTrans)}</dt>${D.transport.map(([n, c, v]) => `<dd><span>${n} ${T(S.paxU)} · ${T(v)}</span><b>${usd(c)}</b></dd>`).join('')}<dd><span>${T(S.busRow)}</span><b>${T(S.busFrom).replace('{b}', D.busPP)}</b></dd></dl>
 <p class="peak">${T(S.peak)}</p>` : ''}<p>${T(S.rateTerms)}</p>
 <a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a>
-</div>
-${calcHtml(x)}
+</div>`}
+${x.onreq ? '' : calcHtml(x)}
 <div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p><p class="kgj2">${T(S.kgTourJp)}</p></div>
 <div class="card minec" style="padding:22px;font-size:15px;color:#2C3D63"><b style="color:var(--navy)">${T(S.mine)}</b><p style="margin:6px 0 0">${T(S.mineP)}</p>
 <p class="tct"><a href="mailto:inboundtravel@deimagroup.com">inboundtravel@deimagroup.com</a><br><a href="tel:+94112366966">+94 112 366 966</a> · <a href="tel:+94713321321">+94 713 321 321</a></p></div>

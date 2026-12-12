@@ -76,7 +76,7 @@ window.DT = {
       'Knuckles': [80.800, 7.450, 'start', 8, 4], 'Kitulgala': [80.418, 6.991, 'end', -8, 4], 'Nuwara Eliya': [80.783, 6.970, 'start', 8, 5],
       'Horton Plains': [80.800, 6.800, 'end', -8, 4], 'Ella': [81.046, 6.867, 'start', 8, 2], 'Haputale': [80.958, 6.768, 'start', 8, 13],
       'Bentota': [79.996, 6.421, 'end', -8, 4], 'Galle': [80.217, 6.053, 'end', -8, 4], 'Mirissa': [80.457, 5.948, 'middle', 0, 18],
-      'Southern Coast': [80.430, 5.970, 'middle', 0, 20], 'Tangalle': [80.797, 6.024, 'start', 8, 12], 'Yala Coast': [81.300, 6.280, 'start', 8, 4], 'Wilpattu': [80.02, 8.45, 'start', 8, 4], 'Udawalawe': [80.88, 6.47, 'end', -8, 4], 'Yala': [81.3, 6.28, 'start', 8, 4], 'Sinharaja': [80.45, 6.4, 'end', -8, 4]
+      'Southern Coast': [80.430, 5.970, 'middle', 0, 20], 'Tangalle': [80.797, 6.024, 'start', 8, 12], 'Yala Coast': [81.300, 6.280, 'start', 8, 4], 'Wilpattu': [80.02, 8.45, 'start', 8, 4], 'Udawalawe': [80.88, 6.47, 'end', -8, 4], 'Yala': [81.3, 6.28, 'start', 8, 4], 'Sinharaja': [80.45, 6.4, 'end', -8, 4], 'Negombo': [79.84, 7.21, 'end', -8, 4], 'Polonnaruwa': [81.0, 7.94, 'start', 8, 4], 'Hambantota': [81.12, 6.12, 'end', -8, 4]
     }
   },
 
@@ -96,7 +96,7 @@ window.DT = {
     'Bentota': ['Bentota', '벤토타', 'ベントタ'],
     'Tangalle': ['Tangalle', '탕갈레', 'タンガッラ'],
     'Yala Coast': ['Yala Coast', '얄라 해안', 'ヤーラ海岸'],
-    'Wilpattu': ['Wilpattu', '윌파투', 'ウィルパットゥ'], 'Udawalawe': ['Udawalawe', '우다왈라웨', 'ウダワラウェ'], 'Yala': ['Yala', '얄라', 'ヤーラ'], 'Sinharaja': ['Sinharaja', '신하라자', 'シンハラジャ'],
+    'Wilpattu': ['Wilpattu', '윌파투', 'ウィルパットゥ'], 'Udawalawe': ['Udawalawe', '우다왈라웨', 'ウダワラウェ'], 'Yala': ['Yala', '얄라', 'ヤーラ'], 'Sinharaja': ['Sinharaja', '신하라자', 'シンハラジャ'], 'Negombo': ['Negombo', '네곰보', 'ネゴンボ'], 'Polonnaruwa': ['Polonnaruwa', '폴론나루와', 'ポロンナルワ'], 'Hambantota': ['Hambantota', '함반토타', 'ハンバントタ'],
     'Kitulgala': ['Kitulgala', '키툴갈라', 'キトゥルガラ'],
     'Knuckles': ['Knuckles', '너클스', 'ナックルズ'],
     'Southern Coast': ['Southern Coast', '남부 해안', '南海岸']
@@ -362,6 +362,153 @@ window.DT = {
       [['Knuckles → Bentota', '너클스 → 벤토타', 'ナックルズ → ベントタ'], ['Down to Sri Lanka’s water-sports capital for jet skiing, banana boats, windsurfing or snorkelling, and a sunset beach walk.', '스리랑카 수상 스포츠의 중심 벤토타에서 제트스키, 바나나 보트, 윈드서핑, 스노클링과 해질녘 해변 산책.', 'マリンスポーツの町ベントタでジェットスキー、バナナボート、ウィンドサーフィン、シュノーケリング。夕暮れのビーチ散歩。']],
       [['Bentota → Colombo', '벤토타 → 콜롬보', 'ベントタ → コロンボ'], ['A Madu River mangrove safari by boat, then back to Colombo for a farewell dinner.', '보트를 타고 마두 강 맹그로브 사파리를 즐긴 뒤 콜롬보에서 송별 만찬.', 'ボートでマドゥ川のマングローブ・サファリ。コロンボに戻ってお別れディナー。']],
       [['Colombo → departure', '콜롬보 → 출국', 'コロンボ → 出国'], ['A relaxed morning, then transfer to Bandaranaike International Airport.', '여유로운 아침 후 반다라나이케 국제공항으로 이동합니다.', 'ゆったりした朝の後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  },
+  {
+    id: 'golf', own: true, sample: true, onreq: true, lbl: { 'Hambantota': ['end', -8, 4], 'Yala': ['start', 8, 4] },
+    img: 'img/tour-golf.webp', hero: 'img/hero-golf.webp',
+    dur: ['7D / 6N', '7일 / 6박', '7日間 / 6泊'], durL: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Golf', '골프', 'ゴルフ'],
+    name: ['Grand Golf & Wildlife Experience', '그랜드 골프 & 야생동물 여행', 'グランド・ゴルフ＆ワイルドライフ'],
+    blurb: ['Three 18-hole rounds at Victoria, Shangri-La and Royal Colombo, with a seaplane flight, a Yala safari and Galle Fort.', '빅토리아, 샹그릴라, 로열 콜롬보에서 18홀 3라운드. 수상비행기, 얄라 사파리, 갈레 요새까지.', 'ビクトリア、シャングリ・ラ、ロイヤル・コロンボで18ホール×3ラウンド。水上飛行機、ヤーラ・サファリ、ゴール旧市街も。'],
+    intro: ['A six-night luxury programme that combines three rounds of golf with a scenic domestic seaplane flight, a Yala National Park safari, cultural visits in Kandy and the UNESCO-listed Galle Fort. Courses range from the hills above the Victoria Reservoir to the tropical coast of Hambantota and the historic fairways of Colombo.', '골프 3라운드에 국내선 수상비행기, 얄라 국립공원 사파리, 캔디 문화 체험, 유네스코 유산 갈레 요새를 더한 6박 럭셔리 프로그램입니다. 빅토리아 저수지를 내려다보는 언덕, 함반토타의 열대 해안, 콜롬보의 역사 깊은 코스에서 라운드합니다.', 'ゴルフ3ラウンドに、国内線の水上飛行機、ヤーラ国立公園サファリ、キャンディの文化体験、世界遺産ゴール旧市街を組み合わせた6泊のラグジュアリープログラム。ビクトリア貯水池を望む丘、ハンバントタの熱帯の海岸、コロンボの歴史あるコースでプレーします。'],
+    pace: ['Moderate', '보통', '標準'], best: ['Golfers and incentive groups', '골프 애호가 · 인센티브 단체', 'ゴルファー・報奨旅行'],
+    key: ['3 × 18 holes + seaplane', '18홀 3라운드 + 수상비행기', '18ホール×3＋水上飛行機'],
+    route: ['Colombo', 'Kandy', 'Hambantota', 'Yala', 'Galle', 'Colombo'],
+    moments: ['Victoria, Shangri-La and Royal Colombo golf, seaplane over the hills, Yala safari, Galle Fort', '빅토리아·샹그릴라·로열 콜롬보 골프, 수상비행기, 얄라 사파리, 갈레 요새', 'ビクトリア・シャングリ・ラ・ロイヤル・コロンボでゴルフ、水上飛行機、ヤーラ・サファリ、ゴール旧市街'],
+    hotels: [['Kandy', 'Victoria Golf Resort or equivalent'], ['Kandy', 'Victoria Golf Resort or equivalent'], ['Hambantota', 'Shangri-La Hambantota'], ['Hambantota', 'Shangri-La Hambantota'], ['Colombo', 'Galle Face Hotel'], ['Colombo', 'Galle Face Hotel']],
+    inc: [
+      ['Six nights in the hotels set in the final quotation, with daily breakfast', '최종 견적서의 호텔 6박, 매일 조식', '最終見積もりのホテル6泊、毎日朝食付き'],
+      ['Airport transfers and a private air-conditioned vehicle', '공항 송영과 전용 에어컨 차량', '空港送迎と専用エアコン車'],
+      ['English-speaking chauffeur-guide or accompanying guide, as agreed', '영어 기사 겸 가이드 또는 동행 가이드 (협의)', '英語のドライバーガイドまたは同行ガイド（要相談）'],
+      ['One 18-hole round each at Victoria Golf & Country Resort, Shangri-La Golf & Country Club and Royal Colombo Golf Club', '빅토리아 골프 & 컨트리 리조트, 샹그릴라 골프 & 컨트리 클럽, 로열 콜롬보 골프 클럽 각 18홀 1라운드', 'ビクトリア・ゴルフ＆カントリーリゾート、シャングリ・ラ・ゴルフ＆カントリークラブ、ロイヤル・コロンボ・ゴルフクラブで各18ホール1ラウンド'],
+      ['Seaplane (Victoria Reservoir to Hambantota / Weerawila) and Yala jeep safari, only if confirmed in the final quotation', '수상비행기(빅토리아 저수지 → 함반토타/위라윌라)와 얄라 지프 사파리는 최종 견적서에 포함된 경우에만', '水上飛行機（ビクトリア貯水池→ハンバントタ／ウィーラウィラ）とヤーラのジープサファリは最終見積もりに含まれる場合のみ'],
+      ['Pinnawala, spice garden, Kandy gem and woodcarving visits, Koggala stilt fishing, Galle Fort and a Colombo city tour, subject to timing', '핀나왈라, 향신료 정원, 캔디 보석·목공예, 코갈라 장대 낚시, 갈레 요새, 콜롬보 시내 관광 (시간에 따름)', 'ピンナワラ、スパイスガーデン、キャンディの宝石・木彫り、コッガラの竿釣り、ゴール旧市街、コロンボ市内観光（時間次第）']
+    ],
+    exc: [
+      ['International air tickets and visa fees', '국제선 항공권, 비자 비용', '国際線航空券、ビザ代'],
+      ['Lunches and dinners unless stated', '명시되지 않은 점심·저녁', '記載のない昼食・夕食'],
+      ['Golf extras: caddies, carts, club hire and equipment, unless included', '골프 추가 비용: 캐디, 카트, 클럽 대여, 장비 (포함 시 제외)', 'ゴルフ追加費用：キャディ、カート、クラブレンタル、用具（含まれる場合を除く）'],
+      ['Seaplane and Yala safari costs unless expressly included in the final quotation', '최종 견적서에 명시되지 않은 수상비행기·얄라 사파리 비용', '最終見積もりに明記されていない水上飛行機・ヤーラ・サファリの費用'],
+      ['Tips, travel insurance and personal expenses', '팁, 여행자 보험, 개인 경비', 'チップ、旅行保険、個人的な費用']
+    ],
+    tips: [
+      ['Golf rounds depend on course access and tee-time confirmation. Green fees and golf extras are itemised in the final quotation.', '골프 라운드는 코스 이용과 티타임 확정에 따릅니다. 그린피와 추가 비용은 최종 견적서에 항목별로 표시됩니다.', 'ゴルフはコースの利用とティータイムの確定によります。グリーンフィーと追加費用は最終見積もりに項目別に記載します。'],
+      ['The seaplane depends on the operator, weather and approvals. A road transfer is arranged if it does not fly.', '수상비행기는 운항사, 날씨, 승인에 따라 달라지며, 운항하지 않으면 육로로 이동합니다.', '水上飛行機は運航会社、天候、許可によります。運航しない場合は陸路で移動します。'],
+      ['Day 5 is a long touring day: an early Yala safari, then Galle and Colombo. Wildlife sightings, including leopards, cannot be guaranteed.', '5일차는 이른 아침 얄라 사파리 후 갈레와 콜롬보로 이동하는 긴 일정입니다. 표범 등 야생동물 관찰은 보장되지 않습니다.', '5日目は早朝のヤーラ・サファリの後、ゴールとコロンボへ移動する長い一日です。ヒョウなど野生動物の観察は保証できません。']
+    ],
+    days: [
+      [['Arrival → Kandy', '도착 → 캔디', '到着 → キャンディ'], ['Meet your representative at the airport and drive to Kandy, with stops at Pinnawala for the elephants and a spice garden in Mawanella if time allows. Depending on arrival, a short visit to Kandy Lake or the Temple of the Tooth.', '공항에서 담당자를 만나 캔디로 이동합니다. 시간이 되면 핀나왈라에서 코끼리를 보고 마와넬라 향신료 정원에 들릅니다. 도착 시간에 따라 캔디 호수나 불치사를 잠시 둘러봅니다.', '空港で担当者と合流し、キャンディへ。時間があればピンナワラでゾウを見て、マワネッラのスパイスガーデンに立ち寄ります。到着時間により、キャンディ湖や仏歯寺を短時間見学します。']],
+      [['Victoria Golf · Kandy culture', '빅토리아 골프 · 캔디 문화', 'ビクトリア・ゴルフ · キャンディ文化'], ['18 holes at Victoria Golf & Country Resort above the Victoria Reservoir, then a gem showroom and a traditional woodcarving demonstration, with the Peradeniya Botanical Gardens if time allows.', '빅토리아 저수지를 내려다보는 빅토리아 골프 & 컨트리 리조트에서 18홀을 돈 뒤, 보석 전시장과 전통 목공예 시연을 보고 시간이 되면 페라데니야 식물원에 갑니다.', 'ビクトリア貯水池を望むビクトリア・ゴルフ＆カントリーリゾートで18ホール。その後、宝石店と伝統の木彫り実演、時間があればペラデニヤ植物園へ。']],
+      [['Seaplane to Hambantota', '수상비행기로 함반토타', '水上飛行機でハンバントタへ'], ['A scenic seaplane flight from the Victoria Reservoir to Hambantota / Weerawila over the highlands and reservoirs, then on to Shangri-La Hambantota for an afternoon at the resort.', '빅토리아 저수지에서 수상비행기를 타고 고원과 저수지 위를 날아 함반토타/위라윌라로 갑니다. 이어서 샹그릴라 함반토타 리조트에서 오후를 보냅니다.', 'ビクトリア貯水池から水上飛行機で高原と貯水池の上を飛び、ハンバントタ／ウィーラウィラへ。その後シャングリ・ラ・ハンバントタで午後を過ごします。']],
+      [['Shangri-La golf & resort', '샹그릴라 골프 & 리조트', 'シャングリ・ラでゴルフ＆リゾート'], ['18 holes on the coastal course of Shangri-La Golf & Country Club, then the beach, pool and spa.', '샹그릴라 골프 & 컨트리 클럽의 해안 코스에서 18홀을 즐긴 뒤 해변, 수영장, 스파에서 쉽니다.', 'シャングリ・ラ・ゴルフ＆カントリークラブの海岸コースで18ホール。その後はビーチ、プール、スパでゆっくり。']],
+      [['Yala safari · Galle Fort · Colombo', '얄라 사파리 · 갈레 요새 · 콜롬보', 'ヤーラ・サファリ · ゴール旧市街 · コロンボ'], ['An early 4WD safari in Yala National Park, then west along the coast past the Koggala stilt fishermen to a guided walk in Galle Fort, and on to Colombo.', '이른 아침 얄라 국립공원에서 사륜구동 사파리를 즐긴 뒤, 해안을 따라 코갈라의 장대 낚시꾼을 지나 갈레 요새를 가이드와 걷고 콜롬보로 갑니다.', '早朝、ヤーラ国立公園で4WDサファリ。海岸沿いに西へ進み、コッガラの竿釣りを経てゴール旧市街をガイドと散策し、コロンボへ。']],
+      [['Royal Colombo Golf · city tour', '로열 콜롬보 골프 · 시내 관광', 'ロイヤル・コロンボ・ゴルフ · 市内観光'], ['18 holes at the Royal Colombo Golf Club, then a city tour: Galle Face Green, Colombo Fort, Gangaramaya Temple and Beira Lake, Independence Square and Cinnamon Gardens.', '로열 콜롬보 골프 클럽에서 18홀을 돈 뒤 갈레 페이스 그린, 콜롬보 포트, 강가라마야 사원과 베이라 호수, 독립 광장, 시나몬 가든을 둘러봅니다.', 'ロイヤル・コロンボ・ゴルフクラブで18ホール。その後、ゴール・フェイス・グリーン、コロンボ・フォート、ガンガラーマ寺院とベイラ湖、独立広場、シナモンガーデンを巡る市内観光。']],
+      [['Departure', '출국', '出国'], ['Breakfast as flight time allows, then a private transfer to Bandaranaike International Airport.', '항공편 시간에 맞춰 조식 후 반다라나이케 국제공항으로 이동합니다.', 'フライト時間に合わせて朝食後、バンダラナイケ国際空港へお送りします。']]
+    ]
+  },
+  {
+    id: 'hill', own: true, onreq: true, lbl: { 'Nuwara Eliya': ['end', -8, 4], 'Ella': ['start', 8, 4] },
+    img: 'img/tour-hill.webp', hero: 'img/hero-hill.webp',
+    dur: ['5D / 4N', '5일 / 4박', '5日間 / 4泊'], durL: ['5 days / 4 nights', '5일 / 4박', '5日間 / 4泊'],
+    meals: ['As quoted', '견적에 따름', '見積もりによる'],
+    theme: ['Hill country', '고원 지대', '高原地帯'],
+    name: ['Hill Country & Tea Trails', '고원 지대와 차 트레일', '丘陵地帯と紅茶の道'],
+    blurb: ['Kandy, tea estates, World’s End at dawn and the blue train to Ella.', '캔디, 다원, 새벽의 월즈 엔드, 엘라행 파란 기차.', 'キャンディ、茶園、夜明けのワールズエンド、エッラへの青い列車。'],
+    intro: ['A short, slow-paced trip through the cool hills: the sacred city of Kandy, a working tea factory, a dawn walk to World’s End and the famous train ride to Ella and the Nine Arches Bridge.', '시원한 고원을 천천히 도는 짧은 여행입니다. 성스러운 도시 캔디, 실제 차 공장, 새벽의 월즈 엔드 트레킹, 엘라와 나인 아치 브리지로 가는 유명한 기차 여행을 담았습니다.', '涼しい高原をゆったり巡る短い旅。聖地キャンディ、稼働中の紅茶工場、夜明けのワールズエンド、そしてエッラとナインアーチ橋への名物列車の旅。'],
+    pace: ['Easy to moderate', '쉬움~보통', 'やさしい〜標準'], best: ['Short breaks and slow travellers', '짧은 휴가 · 느린 여행', '短い休暇・ゆったり旅'],
+    key: ['Blue train ride', '파란 기차 여행', '青い列車の旅'],
+    route: ['Colombo', 'Kandy', 'Nuwara Eliya', 'Horton Plains', 'Ella', 'Colombo'],
+    moments: ['Temple of the Tooth, tea factory, World’s End, the blue train, Nine Arches Bridge', '불치사, 차 공장, 월즈 엔드, 파란 기차, 나인 아치 브리지', '仏歯寺、紅茶工場、ワールズエンド、青い列車、ナインアーチ橋'],
+    hotels: [],
+    inc: [['Hotels, private car with chauffeur-guide, and sightseeing as in the itinerary', '호텔, 전용 차량과 기사 겸 가이드, 일정 내 관광', 'ホテル、専用車とドライバーガイド、行程内の観光']],
+    exc: [['International flights and visa', '국제선 항공권, 비자', '国際線航空券、ビザ'], ['Anything not listed in your quotation', '견적서에 없는 모든 항목', '見積もりに記載のないもの']],
+    tips: [['Train seats depend on availability from Sri Lanka Railways.', '열차 좌석은 스리랑카 철도청의 좌석 상황에 따릅니다.', '列車の座席はスリランカ鉄道の空席状況によります。'], ['Bring warm layers for the hills.', '고원 지대를 위해 따뜻한 옷을 준비해 주세요.', '高原用に暖かい服をご用意ください。']],
+    days: [
+      [['Kandy, the hill capital', '고원의 수도, 캔디', '高原の都キャンディ'], ['The Temple of the Tooth Relic beside Kandy Lake, Sri Lanka’s most sacred temple, and the orchids, spice trees and giant bamboo of the Peradeniya Botanical Garden.', '캔디 호숫가에 있는 스리랑카에서 가장 성스러운 사원 불치사, 그리고 난초와 향신료 나무, 거대한 대나무가 있는 페라데니야 식물원을 찾습니다.', 'キャンディ湖畔にあるスリランカ最高の聖地・仏歯寺と、ランやスパイスの木、巨大な竹のペラデニヤ植物園へ。']],
+      [['Into tea country', '차 산지로', '紅茶の里へ'], ['A tea estate and factory to see how a leaf becomes a cup, with a fresh tasting, then a cool-air walk at Gregory Lake in Nuwara Eliya, “Little England”.', '다원과 차 공장에서 찻잎이 차가 되는 과정을 보고 갓 만든 차를 맛본 뒤, ‘리틀 잉글랜드’ 누와라엘리야의 그레고리 호수를 산책합니다.', '茶園と工場で茶葉が紅茶になる工程を見て試飲し、「リトル・イングランド」ヌワラエリヤのグレゴリー湖を散策。']],
+      [['World’s End at dawn', '새벽의 월즈 엔드', '夜明けのワールズエンド'], ['An early hike across Horton Plains to World’s End, a 900 m drop with views towards the south coast.', '이른 아침 호튼 플레인스를 걸어 남부 해안까지 보이는 900m 절벽, 월즈 엔드에 오릅니다.', '早朝、ホートン・プレインズを歩き、南海岸まで見渡せる900mの断崖ワールズエンドへ。']],
+      [['The famous blue train', '유명한 파란 기차', '名物の青い列車'], ['Board the scenic train at Nanu Oya through the tea hills to Ella, watch a train cross the stone Nine Arches Bridge, and take an easy sunset hike up Little Adam’s Peak.', '나누오야역에서 차밭 언덕을 지나는 기차를 타고 엘라로 갑니다. 돌다리 나인 아치 브리지를 지나는 기차를 보고, 해 질 녘 리틀 아담스 피크에 가볍게 오릅니다.', 'ナヌオヤ駅から茶畑の丘を走る列車でエッラへ。石造りのナインアーチ橋を渡る列車を眺め、夕暮れにリトル・アダムスピークへ軽いハイキング。']],
+      [['Waterfalls and onward', '폭포를 지나 다음 여정으로', '滝を経て次の旅へ'], ['Ravana Falls on the way down the hills, then the airport, or carry on to the beach.', '고원을 내려오는 길에 라바나 폭포를 보고 공항으로 가거나 해변으로 이어갑니다.', '高原を下る途中でラーワナ滝に立ち寄り、空港へ。またはビーチへ延長。']]
+    ]
+  },
+  {
+    id: 'south', own: true, onreq: true, lbl: { 'Udawalawe': ['end', -8, 4], 'Yala': ['start', 8, 4], 'Tangalle': ['middle', 0, 18] },
+    img: 'img/tour-south.webp', hero: 'img/hero-south.webp',
+    dur: ['6D / 5N', '6일 / 5박', '6日間 / 5泊'], durL: ['6 days / 5 nights', '6일 / 5박', '6日間 / 5泊'],
+    meals: ['As quoted', '견적에 따름', '見積もりによる'],
+    theme: ['Wild south', '야생의 남부', '野生の南部'],
+    name: ['Wild South & Beaches', '야생의 남부와 해변', '野生の南部とビーチ'],
+    blurb: ['Galle Fort, whale watching in Mirissa, Udawalawe elephants and a Yala leopard safari.', '갈레 요새, 미리사 고래 관찰, 우다왈라웨 코끼리, 얄라 표범 사파리.', 'ゴール旧市街、ミリッサのホエールウォッチング、ウダワラウェのゾウ、ヤーラのヒョウ・サファリ。'],
+    intro: ['Leopards and waves: the Dutch fort at Galle, a morning at sea with the whales off Mirissa, baby elephants and big herds at Udawalawe, a dawn safari in Yala and a quiet beach day in Tangalle.', '표범과 파도의 여행입니다. 갈레의 네덜란드 요새, 미리사 앞바다의 고래, 우다왈라웨의 아기 코끼리와 코끼리 떼, 얄라의 새벽 사파리, 탕갈레의 조용한 해변을 담았습니다.', 'ヒョウと波の旅。ゴールのオランダ要塞、ミリッサ沖のクジラ、ウダワラウェの子ゾウと群れ、ヤーラの夜明けのサファリ、タンガッラの静かなビーチ。'],
+    pace: ['Moderate', '보통', '標準'], best: ['Nature and beach lovers', '자연·해변 애호가', '自然・ビーチ好きの方'],
+    key: ['2 safaris + whales', '사파리 2회 + 고래', 'サファリ2回＋クジラ'],
+    route: ['Colombo', 'Galle', 'Mirissa', 'Udawalawe', 'Yala', 'Tangalle', 'Colombo'],
+    moments: ['Galle Fort, whale watching, Elephant Transit Home, Yala safari, Tangalle beach', '갈레 요새, 고래 관찰, 코끼리 보호소, 얄라 사파리, 탕갈레 해변', 'ゴール旧市街、ホエールウォッチング、ゾウの保護施設、ヤーラ・サファリ、タンガッラのビーチ'],
+    hotels: [],
+    inc: [['Hotels, private car with chauffeur and jeep safaris, as quoted', '호텔, 전용 차량과 기사, 지프 사파리 (견적에 따름)', 'ホテル、専用車とドライバー、ジープサファリ（見積もりによる）']],
+    exc: [['International flights and visa', '국제선 항공권, 비자', '国際線航空券、ビザ'], ['Anything not listed in your quotation', '견적서에 없는 모든 항목', '見積もりに記載のないもの']],
+    tips: [['Whale watching runs in season and depends on the sea.', '고래 관찰은 시즌에만 운항하며 바다 상황에 따릅니다.', 'ホエールウォッチングはシーズン中のみで、海の状況によります。'], ['Wildlife sightings cannot be guaranteed.', '야생동물 관찰은 보장되지 않습니다.', '野生動物の観察は保証できません。']],
+    days: [
+      [['Galle Fort', '갈레 요새', 'ゴール旧市街'], ['Ramparts, cafés and a lighthouse inside the Dutch fort at Galle.', '네덜란드 요새 안의 성벽, 카페, 등대를 둘러봅니다.', 'オランダ要塞の城壁、カフェ、灯台を散策。']],
+      [['Whales and palm hills', '고래와 야자 언덕', 'クジラとヤシの丘'], ['A morning whale-watching boat from Mirissa harbour (in season), then golden-hour photos at Coconut Tree Hill.', '미리사 항구에서 아침 고래 관찰 보트를 타고(시즌 중), 해 질 녘 코코넛 트리 힐에서 사진을 찍습니다.', 'ミリッサ港から朝のホエールウォッチング（シーズン中）。夕方はココナッツツリーヒルで写真を。']],
+      [['Elephants', '코끼리', 'ゾウ'], ['Orphaned baby elephants at feeding time at the Elephant Transit Home, then an afternoon jeep safari among the big herds of Udawalawe.', '코끼리 보호소에서 고아 아기 코끼리의 먹이 시간을 보고, 오후에는 우다왈라웨에서 코끼리 떼 사이로 지프 사파리를 합니다.', 'ゾウの保護施設で孤児の子ゾウの食事時間を見学し、午後はウダワラウェでゾウの群れの中をジープサファリ。']],
+      [['Leopard country', '표범의 땅', 'ヒョウの国'], ['A dawn safari in Yala National Park for leopards, elephants and sloth bears.', '새벽에 얄라 국립공원에서 표범, 코끼리, 느림보곰을 찾는 사파리를 합니다.', '夜明けにヤーラ国立公園でヒョウ、ゾウ、ナマケグマを探すサファリ。']],
+      [['Beach day', '해변의 하루', 'ビーチの一日'], ['Wide, quiet sand at Tangalle, with nothing to do but swim.', '넓고 조용한 탕갈레 해변에서 수영하며 쉽니다.', '広く静かなタンガッラのビーチで泳いでのんびり。']],
+      [['Back to the airport', '공항으로', '空港へ'], ['Transfer to the airport by expressway.', '고속도로로 공항까지 이동합니다.', '高速道路で空港へ。']]
+    ]
+  },
+  {
+    id: 'triangle', own: true, onreq: true, lbl: { 'Negombo': ['end', -8, 4], 'Polonnaruwa': ['start', 8, 4], 'Dambulla': ['end', -8, 4] },
+    img: 'img/tour-triangle.webp', hero: 'img/hero-triangle.webp',
+    dur: ['6D / 5N', '6일 / 5박', '6日間 / 5泊'], durL: ['6 days / 5 nights', '6일 / 5박', '6日間 / 5泊'],
+    meals: ['As quoted', '견적에 따름', '見積もりによる'],
+    theme: ['Cultural Triangle', '문화 삼각지대', '文化三角地帯'],
+    name: ['Sri Lanka Cultural Triangle', '스리랑카 문화 삼각지대', 'スリランカ文化三角地帯'],
+    blurb: ['Dambulla caves, a sunrise climb of Sigiriya, Minneriya elephants, Polonnaruwa and Kandy.', '담불라 동굴, 시기리야 일출 등반, 미네리야 코끼리, 폴론나루와, 캔디.', 'ダンブッラの石窟、シーギリヤの朝日登頂、ミンネリヤのゾウ、ポロンナルワ、キャンディ。'],
+    intro: ['A first visit to Sri Lanka in six days: painted cave temples, the 5th-century rock palace of Sigiriya at sunrise, elephant herds in Minneriya, the royal ruins of Polonnaruwa by bicycle and the Temple of the Tooth in Kandy.', '스리랑카 첫 방문을 위한 6일 일정입니다. 벽화가 있는 동굴 사원, 일출의 5세기 바위 궁전 시기리야, 미네리야의 코끼리 떼, 자전거로 도는 폴론나루와 왕궁 유적, 캔디의 불치사를 찾습니다.', '初めてのスリランカに最適な6日間。壁画の石窟寺院、朝日に染まる5世紀の岩の宮殿シーギリヤ、ミンネリヤのゾウの群れ、自転車で巡るポロンナルワの王都遺跡、キャンディの仏歯寺。'],
+    pace: ['Moderate', '보통', '標準'], best: ['First-time visitors', '첫 방문객', '初めての方'],
+    key: ['Sigiriya at sunrise', '시기리야 일출', '朝日のシーギリヤ'],
+    route: ['Colombo', 'Negombo', 'Dambulla', 'Sigiriya', 'Polonnaruwa', 'Kandy', 'Colombo'],
+    moments: ['Dambulla caves, Sigiriya, Minneriya safari, Polonnaruwa by bike, Temple of the Tooth', '담불라 동굴, 시기리야, 미네리야 사파리, 자전거 폴론나루와, 불치사', 'ダンブッラ石窟、シーギリヤ、ミンネリヤ・サファリ、自転車でポロンナルワ、仏歯寺'],
+    hotels: [],
+    inc: [['Hotels, private car with chauffeur-guide, Minneriya jeep safari and sightseeing, as quoted', '호텔, 전용 차량과 기사 겸 가이드, 미네리야 지프 사파리, 관광 (견적에 따름)', 'ホテル、専用車とドライバーガイド、ミンネリヤのジープサファリ、観光（見積もりによる）']],
+    exc: [['International flights and visa', '국제선 항공권, 비자', '国際線航空券、ビザ'], ['Anything not listed in your quotation', '견적서에 없는 모든 항목', '見積もりに記載のないもの']],
+    tips: [['Cover shoulders and knees at temples.', '사원에서는 어깨와 무릎을 가리는 복장이 필요합니다.', '寺院では肩と膝を覆う服装が必要です。'], ['Sigiriya has about 1,200 steps; start early to avoid the heat.', '시기리야는 계단이 약 1,200개입니다. 더위를 피해 일찍 출발합니다.', 'シーギリヤは約1,200段。暑さを避けて早朝に出発します。']],
+    days: [
+      [['Arrive in Sri Lanka', '스리랑카 도착', 'スリランカ到着'], ['Meet your chauffeur-guide at the airport and spend the first night in Negombo, a beach and lagoon town.', '공항에서 기사 겸 가이드를 만나 해변과 석호의 도시 네곰보에서 첫날 밤을 보냅니다.', '空港でドライバーガイドと合流し、ビーチとラグーンの町ネゴンボで初日の夜を過ごします。']],
+      [['Cave temples', '동굴 사원', '石窟寺院'], ['Dambulla Cave Temple: five caves of ancient paintings and Buddha statues.', '고대 벽화와 불상이 있는 다섯 개의 동굴, 담불라 석굴 사원을 찾습니다.', '古代の壁画と仏像が残る5つの石窟、ダンブッラ石窟寺院へ。']],
+      [['Lion Rock and elephants', '사자 바위와 코끼리', 'ライオンロックとゾウ'], ['Climb the 5th-century rock palace of Sigiriya at sunrise, then a jeep safari to see the elephant herds of Minneriya.', '일출에 5세기 바위 궁전 시기리야에 오르고, 미네리야에서 지프 사파리로 코끼리 떼를 봅니다.', '朝日とともに5世紀の岩の宮殿シーギリヤに登り、ミンネリヤでジープサファリ。ゾウの群れを観察します。']],
+      [['Ancient capital', '고대 왕도', '古都'], ['Cycle between the royal ruins of Polonnaruwa and the Gal Vihara Buddhas.', '자전거를 타고 폴론나루와의 왕궁 유적과 갈 비하라 불상을 둘러봅니다.', '自転車でポロンナルワの王都遺跡とガル・ヴィハーラの仏像を巡ります。']],
+      [['Kandy', '캔디', 'キャンディ'], ['The Temple of the Tooth Relic, Sri Lanka’s most sacred temple, and the Peradeniya Botanical Garden.', '스리랑카에서 가장 성스러운 사원 불치사와 페라데니야 식물원을 찾습니다.', 'スリランカ最高の聖地・仏歯寺とペラデニヤ植物園へ。']],
+      [['Colombo and departure', '콜롬보와 출국', 'コロンボ・出国'], ['A sea-front walk and street food on Galle Face Green, then the airport.', '갈레 페이스 그린에서 바닷가 산책과 길거리 음식을 즐긴 뒤 공항으로 갑니다.', 'ゴール・フェイス・グリーンで海辺の散歩と屋台料理を楽しみ、空港へ。']]
+    ]
+  },
+  {
+    id: 'lkmv', own: true, onreq: true, lbl: { 'Dambulla': ['end', -8, 4] },
+    img: 'img/tour-lkmv.webp', hero: 'img/hero-lkmv.webp',
+    dur: ['8D / 7N', '8일 / 7박', '8日間 / 7泊'], durL: ['8 days / 7 nights', '8일 / 7박', '8日間 / 7泊'],
+    meals: ['As quoted', '견적에 따름', '見積もりによる'],
+    theme: ['Sri Lanka + Maldives', '스리랑카 + 몰디브', 'スリランカ＋モルディブ'],
+    name: ['Sri Lanka + Maldives Island Hop', '스리랑카 + 몰디브 아일랜드 호핑', 'スリランカ＋モルディブ アイランドホップ'],
+    blurb: ['Lion Rock, the Temple of the Tooth, then three nights in an overwater villa in the Maldives.', '사자 바위와 불치사를 본 뒤 몰디브 수상 빌라에서 3박.', 'ライオンロックと仏歯寺の後、モルディブの水上ヴィラで3泊。'],
+    intro: ['Culture first, then the lagoon: cave temples, Sigiriya at sunrise, an elephant safari and Kandy’s Temple of the Tooth, followed by an 80-minute flight to the Maldives for resort time in South Malé Atoll.', '먼저 문화, 그다음은 석호입니다. 동굴 사원, 일출의 시기리야, 코끼리 사파리, 캔디 불치사를 본 뒤 80분 비행으로 몰디브 남말레 환초의 리조트로 갑니다.', 'まず文化、それからラグーンへ。石窟寺院、朝日のシーギリヤ、ゾウのサファリ、キャンディの仏歯寺の後、80分のフライトでモルディブ南マーレ環礁のリゾートへ。'],
+    pace: ['Easy', '쉬움', 'やさしい'], best: ['Honeymooners and couples', '신혼부부 · 커플', 'ハネムーン・カップル'],
+    key: ['Overwater villa', '수상 빌라', '水上ヴィラ'],
+    route: ['Colombo', 'Dambulla', 'Sigiriya', 'Kandy', 'Colombo'],
+    moments: ['Dambulla caves, Sigiriya, Minneriya safari, Temple of the Tooth, Maldives resort', '담불라 동굴, 시기리야, 미네리야 사파리, 불치사, 몰디브 리조트', 'ダンブッラ石窟、シーギリヤ、ミンネリヤ・サファリ、仏歯寺、モルディブのリゾート'],
+    hotels: [],
+    inc: [['Hotels in Sri Lanka, a Maldives resort chosen with you, the Colombo–Malé flight, transfers and sightseeing, as quoted', '스리랑카 호텔, 함께 고르는 몰디브 리조트, 콜롬보–말레 항공, 이동, 관광 (견적에 따름)', 'スリランカのホテル、一緒に選ぶモルディブのリゾート、コロンボ〜マーレ便、送迎、観光（見積もりによる）']],
+    exc: [['International flights to Sri Lanka and visas', '스리랑카행 국제선 항공권, 비자', 'スリランカへの国際線航空券、ビザ'], ['Anything not listed in your quotation', '견적서에 없는 모든 항목', '見積もりに記載のないもの']],
+    tips: [['The Maldives resort is chosen with you at quotation.', '몰디브 리조트는 견적 시 함께 정합니다.', 'モルディブのリゾートは見積もり時に一緒に決めます。']],
+    days: [
+      [['Into the Cultural Triangle', '문화 삼각지대로', '文化三角地帯へ'], ['Meet your chauffeur-guide at the airport and visit the painted Dambulla cave temples on the way north.', '공항에서 기사 겸 가이드를 만나 북쪽으로 가는 길에 벽화가 있는 담불라 석굴 사원을 찾습니다.', '空港でドライバーガイドと合流し、北へ向かう途中で壁画のダンブッラ石窟寺院へ。']],
+      [['Lion Rock', '사자 바위', 'ライオンロック'], ['A sunrise climb to the palace on Sigiriya rock, then an afternoon elephant safari in Minneriya.', '일출에 시기리야 바위 위 궁전에 오르고, 오후에는 미네리야에서 코끼리 사파리를 합니다.', '朝日とともにシーギリヤの岩の宮殿へ。午後はミンネリヤでゾウのサファリ。']],
+      [['Kandy', '캔디', 'キャンディ'], ['The evening ceremony with drums at the Temple of the Tooth Relic.', '불치사에서 북소리가 울리는 저녁 의식을 봅니다.', '仏歯寺で太鼓が響く夕べの儀式を見学。']],
+      [['Fly to the Maldives', '몰디브로', 'モルディブへ'], ['An 80-minute flight from Colombo to Malé, then a speedboat to your resort.', '콜롬보에서 말레까지 80분 비행 후 스피드보트로 리조트에 갑니다.', 'コロンボからマーレへ80分のフライト、スピードボートでリゾートへ。'], '4'],
+      [['Resort time', '리조트에서', 'リゾートで'], ['Snorkelling, a sandbank picnic and a sunset cruise in South Malé Atoll (resort chosen with you).', '남말레 환초에서 스노클링, 모래톱 피크닉, 선셋 크루즈를 즐깁니다 (리조트는 함께 선택).', '南マーレ環礁でシュノーケリング、砂州でのピクニック、サンセットクルーズ（リゾートは一緒に選びます）。'], '5–7'],
+      [['Fly home', '귀국', '帰国'], ['Fly home via Colombo or direct from Malé.', '콜롬보 경유 또는 말레에서 직항으로 귀국합니다.', 'コロンボ経由またはマーレから直行便で帰国。'], '8']
     ]
   }
   ]
