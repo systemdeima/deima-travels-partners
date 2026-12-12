@@ -83,6 +83,8 @@ const S = {
   mdNote: ['Photos up to 1600 px, JPG. Please use them only to promote Deima Travels tours.', '최대 1600px JPG 사진입니다. Deima Travels 투어 홍보 목적으로만 사용해 주세요.', '最大1600pxのJPG写真です。Deima Travelsのツアーの販促にのみご利用ください。'],
   mdTourH: ['Photos for promotion', '홍보용 사진', '販促用の写真'], mdSeeAll: ['See all {n} photos and download', '사진 {n}장 모두 보기·다운로드', '写真{n}枚をすべて見る・ダウンロード'],
   viewTour: ['View the tour', '투어 보기', 'ツアーを見る'],
+  mdPhoto: ['Photo', '사진', '写真'],
+  mdStock: ['Free stock photos from Unsplash (Unsplash License): free for commercial use. Credit to the photographer is appreciated.', 'Unsplash 무료 스톡 사진입니다(Unsplash 라이선스). 상업적 사용이 무료이며, 사진작가 표기를 권장합니다.', 'Unsplashの無料ストック写真です（Unsplashライセンス）。商用利用も無料で、撮影者のクレジット表記を推奨します。'],
   mdView: ['View photo', '사진 보기', '写真を見る'],
   pkEy: ['For your marketing', '마케팅 자료', '販促素材'], pkH: ['Photos to sell our tours', '투어 판매용 사진', 'ツアー販売用の写真'],
   pkP: ['{n} photos sorted by package, ready for your brochures, website and social media. Download one by one or a whole package at once.', '패키지별로 정리한 사진 {n}장을 브로셔, 웹사이트, SNS에 바로 쓸 수 있습니다. 한 장씩 또는 패키지별로 한 번에 내려받으세요.', 'パッケージ別に整理した写真{n}枚を、パンフレット、ウェブサイト、SNSにすぐ使えます。1枚ずつ、またはパッケージごとにまとめてダウンロードできます。'],
@@ -611,29 +613,32 @@ function rfpInit() {
   });
 }
 
+const SU = (id, w, h) => `https://images.unsplash.com/${id}?w=${w}${h ? '&h=' + h : ''}&q=75&auto=format&fit=crop`;
+const hasPics = (id) => D.media[id] || (D.stock && D.stock[id]);
 function mImg(k, i) { return `media/${k}/deima-${k}-${String(i).padStart(2, '0')}`; }
 function vMedia(sel) {
-  const ids = D.tours.map((x) => x.id).filter((id) => D.media[id]);
-  const cur = ids.includes(sel) ? sel : ids[0], x = tour(cur), m = D.media[cur];
-  const tabs = ids.map((id) => `<button role="tab" aria-selected="${id === cur}" class="${id === cur ? 'on' : ''}" data-go="media-${id}"><img src="${mImg(id, 1).replace(`deima-${id}`, `t/deima-${id}`)}.webp" alt="" loading="lazy">${T(tour(id).theme)}<small>${D.media[id].n}</small></button>`).join('');
-  const grid = Array.from({ length: m.n }, (_, i) => { const p = mImg(cur, i + 1), f = p.split('/').pop(); return `<figure class="mtile"><button type="button" class="mview" data-full="${p}.jpg" aria-label="${T(S.mdView)} ${i + 1}"><img src="${p.replace(`deima-${cur}`, `t/deima-${cur}`)}.webp" alt="${T(x.theme)} · ${i + 1}" loading="lazy" decoding="async"></button><a class="mdl" href="${p}.jpg" download="${f}.jpg" aria-label="${T(S.mdOne)} ${i + 1}">${icon.down}</a></figure>`; }).join('');
+  const ids = D.tours.map((x) => x.id).filter(hasPics);
+  const cur = ids.includes(sel) ? sel : ids[0], x = tour(cur), st = !D.media[cur] && D.stock[cur], m = D.media[cur] || { n: st.length };
+  const tabs = ids.map((id) => `<button role="tab" aria-selected="${id === cur}" class="${id === cur ? 'on' : ''}" data-go="media-${id}"><img src="${D.media[id] ? mImg(id, 1).replace(`deima-${id}`, `t/deima-${id}`) + '.webp' : SU(D.stock[id][0][0], 120, 120)}" alt="" loading="lazy">${T(tour(id).theme)}<small>${D.media[id] ? D.media[id].n : D.stock[id].length}</small></button>`).join('');
+  const grid = st ? st.map(([pid, who, what], i) => `<figure class="mtile"><button type="button" class="mview" data-full="${SU(pid, 1800)}" aria-label="${T(S.mdView)} ${i + 1}"><img src="${SU(pid, 520)}" alt="${esc(what)}" loading="lazy" decoding="async"></button><a class="mdl" href="${SU(pid, 2400)}&fm=jpg&dl=deima-${cur}-${String(i + 1).padStart(2, '0')}.jpg" aria-label="${T(S.mdOne)} ${i + 1}">${icon.down}</a><figcaption class="cred">${T(S.mdPhoto)}: ${esc(who)} / Unsplash</figcaption></figure>`).join('') : Array.from({ length: m.n }, (_, i) => { const p = mImg(cur, i + 1), f = p.split('/').pop(); return `<figure class="mtile"><button type="button" class="mview" data-full="${p}.jpg" aria-label="${T(S.mdView)} ${i + 1}"><img src="${p.replace(`deima-${cur}`, `t/deima-${cur}`)}.webp" alt="${T(x.theme)} · ${i + 1}" loading="lazy" decoding="async"></button><a class="mdl" href="${p}.jpg" download="${f}.jpg" aria-label="${T(S.mdOne)} ${i + 1}">${icon.down}</a></figure>`; }).join('');
   return `
 <section class="thero"><div class="box mdhero"><img src="img/hero-home.webp" alt="" fetchpriority="high">
 <div class="w"><p class="crumb"><button data-go="home">${T(S.home)}</button> / ${T(S.mdNav)}</p><p class="ey" style="color:#9CCBFB;margin-top:10px">${T(S.mdEy)}</p><h1 class="bb">${T(S.mdH)}</h1><p class="mclead">${T(S.mdLead)}</p></div>
 </div></section>
 <section class="w media" style="padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(64px,8vw,100px)">
 <div class="mtabs" role="tablist">${tabs}</div>
-<div class="mhead"><div><h2 class="h2 bb">${T(x.name)}</h2><p class="note">${m.n} ${T(S.mdPhotos)} · ${T(S.mdNote)}</p></div>
-<div class="macts"><button class="btn ghost" data-tour="${cur}">${T(S.viewTour)} ${icon.arrow}</button><a class="btn" href="https://systemdeima.github.io/deima-travels-partners/media/${cur}/Deima-${cur}-photos.zip" download>${icon.down} ${T(S.mdAll)} · ${m.n} ${T(S.mdPhotos)} · ${m.mb} MB</a></div></div>
+<div class="mhead"><div><h2 class="h2 bb">${T(x.name)}</h2><p class="note">${m.n} ${T(S.mdPhotos)} · ${T(st ? S.mdStock : S.mdNote)}</p></div>
+<div class="macts"><button class="btn ghost" data-tour="${cur}">${T(S.viewTour)} ${icon.arrow}</button>${st ? '' : `<a class="btn" href="https://systemdeima.github.io/deima-travels-partners/media/${cur}/Deima-${cur}-photos.zip" download>${icon.down} ${T(S.mdAll)} · ${m.n} ${T(S.mdPhotos)} · ${m.mb} MB</a>`}</div></div>
 <div class="mgrid">${grid}</div>
 </section>
 <dialog id="mbox" class="certbox mbox"><form method="dialog"><button class="x" aria-label="${T(S.close)}">✕</button></form><img id="mimg" alt=""><a class="btn" id="mdl" href="#" download>${icon.down} ${T(S.mdOne)}</a></dialog>`;
 }
 function photoStrip(x) {
-  const m = D.media[x.id]; if (!m) return '';
+  const stp = !D.media[x.id] && D.stock && D.stock[x.id];
+  const m = D.media[x.id] || (stp && { n: stp.length }); if (!m) return '';
   const k = Math.min(6, m.n);
   return `<h2 class="h3 bb">${T(S.mdTourH)}</h2>
-<div class="pstrip">${Array.from({ length: k }, (_, i) => `<button data-go="media-${x.id}" aria-label="${T(S.mdView)} ${i + 1}"><img src="${mImg(x.id, i + 1).replace(`deima-${x.id}`, `t/deima-${x.id}`)}.webp" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>
+<div class="pstrip">${Array.from({ length: k }, (_, i) => `<button data-go="media-${x.id}" aria-label="${T(S.mdView)} ${i + 1}"><img src="${stp ? SU(stp[i][0], 300, 300) : mImg(x.id, i + 1).replace(`deima-${x.id}`, `t/deima-${x.id}`) + '.webp'}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>
 <a class="tlink2 noprint" href="#${pre()}media-${x.id}" data-go="media-${x.id}">${icon.down} ${T(S.mdSeeAll).replace('{n}', m.n)} →</a>`;
 }
 
@@ -784,6 +789,8 @@ document.getElementById('menu').addEventListener('click', (e) => {
   e.currentTarget.setAttribute('aria-expanded', open ? 'true' : 'false');
 });
 window.addEventListener('afterprint', () => document.body.classList.remove('wl'));
+const FB = {}; D.tours.forEach((x) => { if (x.fbImg) { FB[x.img] = x.fbImg; FB[x.hero] = x.fbHero; } });
+document.addEventListener('error', (e) => { const im = e.target; if (im.tagName === 'IMG' && !im.dataset.fb && FB[im.getAttribute('src')]) { im.dataset.fb = 1; im.src = FB[im.getAttribute('src')]; } }, true);
 window.addEventListener('hashchange', () => render(true));
 window.addEventListener('popstate', () => render(true));
 window.addEventListener('scroll', () => document.getElementById('top').classList.toggle('s', scrollY > 10), { passive: true });
