@@ -13,7 +13,7 @@
 
   /* 15 · glass nav: frosted pill after 60px */
   const top = document.getElementById('top');
-  const navState = () => top && top.classList.toggle('pill', scrollY > 60);
+  const navState = () => top && top.classList.toggle('glass', scrollY > 60);
   addEventListener('scroll', navState, { passive: true });
 
   /* 12 · split text: letters rise in, 28ms apart. Words stay whole so lines never break mid-word */

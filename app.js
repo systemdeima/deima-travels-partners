@@ -788,7 +788,7 @@ function carousel() {
     document.getElementById('cnt').textContent = String(cur + 1).padStart(2, '0');
     document.getElementById('nowImg').src = x.img; document.getElementById('nowName').textContent = t(x.name);
     document.getElementById('nowPrice').innerHTML = priceTag(x);
-    document.getElementById('stage').dataset.tour = x.id;
+    document.getElementById('stage').dataset.cur = x.id;
     window.dispatchEvent(new CustomEvent('dt-route', { detail: x }));
   };
   const step = (d) => {
