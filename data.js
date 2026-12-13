@@ -67,7 +67,7 @@ window.DT = {
   /* Promotional photo library: media/<tour>/deima-<tour>-NN.jpg, thumbnails in t/, one ZIP per tour */
   media: {'culture': {'n': 30, 'mb': 4.2}, 'tea': {'n': 11, 'mb': 1.9}, 'rail': {'n': 8, 'mb': 0.8}, 'beach': {'n': 13, 'mb': 1.6}, 'wildlife': {'n': 22, 'mb': 1.4}, 'culinary': {'n': 17, 'mb': 2.4}, 'ayurveda': {'n': 10, 'mb': 1.3}, 'adventure': {'n': 25, 'mb': 3.7}},
   /* Free Unsplash photos (Unsplash License), loaded from images.unsplash.com: [photo id, photographer, subject] */
-  stock: {"golf": [["photo-1708668118602-51d15fc1b09a", "Tra Tran", "golf course hills (Vietnam)"], ["photo-1708906442086-9727ce7b804e", "César Badilla Miranda", "golfer swing (Costa Rica)"]], "hill": [["photo-1760532511219-c8b7566f90af", "Erik Esly", "misty tea"], ["photo-1559038300-07cb5d6c3d27", "Egle Sidaraviciute", "tea plantation"], ["photo-1619974643633-12acfdcedd16", "Subodha Karunarathne", "Nuwara Eliya lake"], ["photo-1704797389261-1876ba24d529", "Matt Dany", "Nine Arches train"], ["photo-1550679193-d8ec2f2c3a25", "Mariana Proença", "Nine Arches train"], ["photo-1642095012223-65ee6d570974", "Promodhya Abeysekara", "Temple of the Tooth"]], "south": [["photo-1643896093807-15842d79b128", "anistanwatt", "Galle Fort"], ["photo-1743614887671-92c9f274cd7d", "Zoshua Colah", "Galle Fort ramparts"]], "triangle": [["photo-1704797390901-e1d20bd46647", "Matt Dany", "Sigiriya rock"], ["photo-1627895457805-c7bf42cb9873", "Jannes Jacobs", "Sigiriya rock"], ["photo-1642095012223-65ee6d570974", "Promodhya Abeysekara", "Temple of the Tooth"]], "lkmv": [["photo-1720530522502-df0adff8143b", "Mike Swigunski", "Maldives resort aerial"], ["photo-1602217401731-1b9d5c2384f7", "Upgraded Points", "Maldives overwater walkway"], ["photo-1633503750131-068cee6ef258", "Nabit Photos", "Maldives couple in water"], ["photo-1627895457805-c7bf42cb9873", "Jannes Jacobs", "Sigiriya rock"], ["photo-1642095012223-65ee6d570974", "Promodhya Abeysekara", "Temple of the Tooth"]]},
+  stock: {"golf": [["photo-1708668118602-51d15fc1b09a", "Tra Tran", "Golf course in the hills"], ["photo-1535132011086-b8818f016104", "Courtney Cook", "Golf swing with mountain view"], ["photo-1639350059346-6dbe5a612c86", "Freysteinn G. Jonsson", "Golf course from the air"], ["photo-1699394426296-9c549c27fcaf", "Cristina Anne Costello", "Long fairway"], ["photo-1605144884288-49eb7f9bb447", "Welcome", "Golf course and water from the air"], ["photo-1730372645289-a1b54da81e98", "Frederik Rosar", "Golfer on a seaside course"], ["photo-1708906442086-9727ce7b804e", "César Badilla Miranda", "Golfer on a tropical course"], ["https://images.pexels.com/photos/4652247/pexels-photo-4652247.jpeg", "Pexels", "Golfer with mountains and palm trees"], ["https://images.pexels.com/photos/2891910/pexels-photo-2891910.jpeg", "Pexels", "Golfer on a hillside course"]], "hill": [["photo-1760532511219-c8b7566f90af", "Erik Esly", "misty tea"], ["photo-1559038300-07cb5d6c3d27", "Egle Sidaraviciute", "tea plantation"], ["photo-1619974643633-12acfdcedd16", "Subodha Karunarathne", "Nuwara Eliya lake"], ["photo-1704797389261-1876ba24d529", "Matt Dany", "Nine Arches train"], ["photo-1550679193-d8ec2f2c3a25", "Mariana Proença", "Nine Arches train"], ["photo-1642095012223-65ee6d570974", "Promodhya Abeysekara", "Temple of the Tooth"]], "south": [["photo-1643896093807-15842d79b128", "anistanwatt", "Galle Fort"], ["photo-1743614887671-92c9f274cd7d", "Zoshua Colah", "Galle Fort ramparts"]], "triangle": [["photo-1704797390901-e1d20bd46647", "Matt Dany", "Sigiriya rock"], ["photo-1627895457805-c7bf42cb9873", "Jannes Jacobs", "Sigiriya rock"], ["photo-1642095012223-65ee6d570974", "Promodhya Abeysekara", "Temple of the Tooth"]], "lkmv": [["photo-1720530522502-df0adff8143b", "Mike Swigunski", "Maldives resort aerial"], ["photo-1602217401731-1b9d5c2384f7", "Upgraded Points", "Maldives overwater walkway"], ["photo-1633503750131-068cee6ef258", "Nabit Photos", "Maldives couple in water"], ["photo-1627895457805-c7bf42cb9873", "Jannes Jacobs", "Sigiriya rock"], ["photo-1642095012223-65ee6d570974", "Promodhya Abeysekara", "Temple of the Tooth"]]},
   guideFee: 150,
   map: {
     outline: 'M79.7,19.2 L86.9,28.6 L87.5,29.4 L88.7,30.5 L93.7,35.8 L112.7,50.4 L114.1,51.3 L114.6,51.6 L116.6,52.6 L118.5,53.8 L119.9,54.8 L122.4,56.8 L123.3,57.5 L128.2,62.5 L133.7,68.0 L137.3,71.9 L137.7,72.3 L140.2,75.7 L142.4,79.5 L142.9,80.5 L152.0,100.0 L151.8,106.8 L151.3,107.0 L150.9,107.3 L149.9,109.6 L149.9,110.2 L150.1,110.8 L150.8,111.6 L151.2,111.9 L151.8,112.1 L152.4,112.2 L152.9,112.0 L155.0,111.0 L155.5,110.7 L156.0,109.8 L162.5,113.7 L177.8,132.6 L184.0,141.5 L184.9,142.9 L185.1,143.4 L187.4,153.6 L187.4,154.2 L187.2,154.9 L186.8,155.2 L186.3,155.4 L185.6,155.5 L184.9,155.4 L184.5,155.1 L184.7,153.0 L184.5,152.4 L184.2,152.0 L183.7,151.7 L183.0,151.6 L182.4,151.7 L176.2,156.1 L175.4,156.9 L173.8,159.0 L173.9,159.5 L174.6,160.3 L175.1,160.6 L183.7,163.6 L187.5,164.4 L188.7,164.6 L189.3,164.5 L190.3,163.9 L190.7,163.5 L191.6,162.1 L191.8,161.6 L191.8,160.8 L191.6,160.3 L191.3,159.8 L191.4,159.3 L194.7,157.3 L195.3,157.2 L196.0,157.3 L198.6,160.1 L199.3,160.9 L199.5,161.5 L202.2,172.2 L202.5,173.4 L206.0,192.3 L203.8,194.2 L203.4,193.9 L202.9,194.1 L202.6,198.1 L205.9,204.1 L206.2,204.5 L216.6,214.5 L227.0,233.8 L235.5,240.7 L236.7,241.8 L237.4,242.7 L238.0,244.3 L237.9,245.8 L235.1,247.3 L235.0,249.5 L237.3,252.9 L238.6,254.2 L240.0,254.3 L242.4,257.2 L244.4,261.8 L243.6,264.2 L242.7,268.7 L242.8,269.4 L243.8,273.6 L246.9,275.6 L248.6,275.9 L249.3,272.6 L249.9,272.4 L250.5,272.5 L250.8,272.9 L253.6,279.9 L255.4,285.7 L255.6,286.9 L256.2,290.2 L256.5,292.8 L256.2,306.0 L257.6,323.0 L257.5,324.4 L256.4,329.1 L252.9,343.0 L251.0,350.3 L248.3,357.6 L246.7,359.8 L245.9,360.5 L245.8,363.7 L245.8,364.5 L245.5,365.8 L245.1,366.8 L243.5,369.8 L237.6,379.3 L236.5,381.2 L234.0,384.1 L232.2,386.1 L226.8,390.2 L204.4,406.7 L195.2,412.7 L194.1,413.1 L165.6,422.6 L161.6,423.2 L158.6,423.9 L147.4,427.7 L140.7,430.0 L136.7,432.7 L135.3,434.0 L131.5,437.0 L126.6,439.0 L114.6,443.5 L114.1,443.5 L99.3,440.5 L81.3,435.5 L80.8,435.4 L76.3,433.7 L71.6,431.6 L69.8,430.7 L62.0,421.7 L58.6,416.0 L54.6,408.1 L51.9,398.7 L48.0,386.9 L46.2,376.7 L46.1,376.1 L44.2,371.2 L41.2,363.7 L38.4,356.7 L36.4,351.9 L34.2,347.3 L33.8,346.3 L33.2,342.5 L31.5,332.1 L31.5,331.5 L31.7,330.9 L32.8,328.9 L34.3,326.7 L34.3,325.3 L33.3,311.0 L30.9,302.8 L31.5,295.0 L31.2,291.9 L29.4,280.2 L29.1,278.9 L26.0,258.0 L26.7,257.4 L27.0,254.7 L27.2,251.7 L25.7,241.9 L22.3,227.3 L21.3,223.1 L20.8,222.0 L20.1,220.5 L19.4,218.9 L18.5,216.1 L18.1,214.9 L17.8,213.7 L17.2,210.6 L16.8,205.8 L16.2,193.4 L16.3,192.8 L17.4,190.2 L19.0,187.9 L21.9,185.3 L19.3,200.4 L19.2,201.0 L19.7,212.2 L19.8,212.9 L19.9,213.5 L20.2,214.0 L21.0,214.7 L21.7,215.5 L22.2,215.8 L23.4,216.2 L26.1,216.6 L27.6,216.6 L28.8,216.3 L29.4,216.1 L29.9,215.8 L30.6,215.0 L30.8,214.5 L30.8,213.1 L30.4,212.0 L29.1,210.2 L28.9,187.5 L34.6,156.3 L34.8,155.6 L35.1,155.2 L35.5,154.9 L38.0,153.6 L40.1,152.7 L43.1,145.1 L44.0,134.9 L44.0,133.4 L41.8,122.2 L40.3,112.0 L40.4,111.3 L40.9,111.0 L46.5,107.6 L48.6,106.6 L53.6,103.2 L54.5,102.6 L55.0,101.6 L56.6,97.7 L61.3,84.7 L61.8,82.7 L63.1,77.2 L63.0,76.5 L62.5,72.0 L62.2,71.5 L61.4,70.8 L60.3,70.3 L59.9,59.2 L64.4,57.7 L70.9,52.8 L70.3,51.2 L69.7,50.2 L68.9,49.5 L66.6,47.2 L64.3,45.7 L62.8,44.9 L59.0,42.5 L56.2,40.7 L55.3,40.0 L55.0,39.5 L55.2,39.1 L56.7,39.1 L59.3,39.6 L75.7,46.1 L79.9,49.5 L101.5,50.7 L103.8,51.5 L107.0,52.9 L108.7,53.6 L109.9,54.7 L110.9,55.3 L112.1,55.6 L116.4,56.1 L116.8,55.8 L116.6,55.2 L114.3,53.7 L108.6,50.4 L100.6,46.0 L96.9,45.3 L96.5,45.4 L94.3,45.9 L92.2,46.2 L91.8,46.1 L91.5,45.9 L86.0,43.4 L84.1,41.5 L82.4,40.2 L72.6,34.5 L71.1,33.7 L70.0,33.2 L69.4,33.1 L68.7,33.2 L68.2,33.4 L67.9,33.8 L67.8,34.5 L68.0,35.0 L69.0,36.3 L70.0,36.9 L71.1,38.0 L71.4,38.5 L71.4,39.2 L71.3,39.8 L71.0,40.2 L70.5,40.5 L69.8,40.5 L62.8,38.5 L52.2,33.6 L44.1,29.0 L43.5,28.7 L43.2,28.2 L42.8,27.2 L41.3,22.6 L41.3,19.7 L46.2,15.4 L47.1,14.8 L47.7,14.6 L51.3,14.4 L52.8,14.5 L62.0,16.2 L63.2,18.9 L64.5,19.9 L67.4,20.0 L71.1,22.0 L74.4,21.8 L75.2,22.6 L77.0,26.1 L79.7,28.1 L83.4,32.8 L83.8,33.1 L88.2,36.3 L89.6,37.3 L92.3,39.1 L92.9,39.4 L98.4,41.6 L98.3,41.1 L97.9,40.7 L79.5,25.3 L74.1,19.3 L71.8,19.8 L70.3,19.7 L66.9,18.5 L66.3,18.3 L65.0,17.4 L66.8,16.0 L66.8,15.6 L66.9,15.2 L67.1,15.0 L67.4,14.8 L67.8,14.7 L75.8,13.4 L76.4,13.4 L77.1,13.6 L77.4,13.9 L77.7,14.4 L77.8,15.1 L78.1,16.3 L78.5,17.4 L79.7,19.2Z',
@@ -98,7 +98,7 @@ window.DT = {
     'Bentota': ['Bentota', '벤토타', 'ベントタ'],
     'Tangalle': ['Tangalle', '탕갈레', 'タンガッラ'],
     'Yala Coast': ['Yala Coast', '얄라 해안', 'ヤーラ海岸'],
-    'Wilpattu': ['Wilpattu', '윌파투', 'ウィルパットゥ'], 'Udawalawe': ['Udawalawe', '우다왈라웨', 'ウダワラウェ'], 'Yala': ['Yala', '얄라', 'ヤーラ'], 'Sinharaja': ['Sinharaja', '신하라자', 'シンハラジャ'], 'Negombo': ['Negombo', '네곰보', 'ネゴンボ'], 'Polonnaruwa': ['Polonnaruwa', '폴론나루와', 'ポロンナルワ'], 'Hambantota': ['Hambantota', '함반토타', 'ハンバントタ'],
+    'Wilpattu': ['Wilpattu', '윌파투', 'ウィルパットゥ'], 'Udawalawe': ['Udawalawe', '우다왈라웨', 'ウダワラウェ'], 'Yala': ['Yala', '얄라', 'ヤーラ'], 'Sinharaja': ['Sinharaja', '신하라자', 'シンハラジャ'], 'Negombo': ['Negombo', '네곰보', 'ネゴンボ'], 'Polonnaruwa': ['Polonnaruwa', '폴론나루와', 'ポロンナルワ'], 'Hambantota': ['Hambantota', '함반토타', 'ハンバントタ'], 'Bangkok': ['Bangkok', '방콕', 'バンコク'], 'Dubai': ['Dubai', '두바이', 'ドバイ'], 'Abu Dhabi': ['Abu Dhabi', '아부다비', 'アブダビ'], 'Maldives': ['Maldives', '몰디브', 'モルディブ'], 'Singapore': ['Singapore', '싱가포르', 'シンガポール'],
     'Kitulgala': ['Kitulgala', '키툴갈라', 'キトゥルガラ'],
     'Knuckles': ['Knuckles', '너클스', 'ナックルズ'],
     'Southern Coast': ['Southern Coast', '남부 해안', '南海岸']
@@ -368,7 +368,7 @@ window.DT = {
   },
   {
     id: 'golf', own: true, sample: true, onreq: true, lbl: { 'Hambantota': ['end', -8, 4], 'Yala': ['start', 8, 4] },
-    img: 'https://images.unsplash.com/photo-1708668118602-51d15fc1b09a?w=900&h=510&q=75&auto=format&fit=crop&crop=bottom', hero: 'https://images.unsplash.com/photo-1708668118602-51d15fc1b09a?w=1600&h=900&q=75&auto=format&fit=crop&crop=bottom', fbImg: 'img/tour-golf.webp', fbHero: 'img/hero-golf.webp',
+    img: 'https://images.unsplash.com/photo-1708668118602-51d15fc1b09a?w=900&h=510&q=75&auto=format&fit=crop&crop=bottom', hero: 'https://images.unsplash.com/photo-1708668118602-51d15fc1b09a?w=1600&h=900&q=75&auto=format&fit=crop&crop=bottom', fbImg: '', fbHero: '', stockCover: true,
     dur: ['7D / 6N', '7일 / 6박', '7日間 / 6泊'], durL: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
     meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
     theme: ['Golf', '골프', 'ゴルフ'],
@@ -412,7 +412,7 @@ window.DT = {
   },
   {
     id: 'hill', own: true, onreq: true, lbl: { 'Nuwara Eliya': ['end', -8, 4], 'Ella': ['start', 8, 4] },
-    img: 'https://images.unsplash.com/photo-1760532511219-c8b7566f90af?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1760532511219-c8b7566f90af?w=1600&h=900&q=75&auto=format&fit=crop', fbImg: 'img/tour-hill.webp', fbHero: 'img/hero-hill.webp',
+    img: 'https://images.unsplash.com/photo-1760532511219-c8b7566f90af?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1760532511219-c8b7566f90af?w=1600&h=900&q=75&auto=format&fit=crop', stockCover: true, fbImg: 'img/tour-hill.webp', fbHero: 'img/hero-hill.webp',
     dur: ['5D / 4N', '5일 / 4박', '5日間 / 4泊'], durL: ['5 days / 4 nights', '5일 / 4박', '5日間 / 4泊'],
     meals: ['As quoted', '견적에 따름', '見積もりによる'],
     theme: ['Hill country', '고원 지대', '高原地帯'],
@@ -437,7 +437,7 @@ window.DT = {
   },
   {
     id: 'south', own: true, onreq: true, lbl: { 'Udawalawe': ['end', -8, 4], 'Yala': ['start', 8, 4], 'Tangalle': ['middle', 0, 18] },
-    img: 'https://images.unsplash.com/photo-1643896093807-15842d79b128?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1643896093807-15842d79b128?w=1600&h=900&q=75&auto=format&fit=crop', fbImg: 'img/tour-south.webp', fbHero: 'img/hero-south.webp',
+    img: 'https://images.unsplash.com/photo-1643896093807-15842d79b128?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1643896093807-15842d79b128?w=1600&h=900&q=75&auto=format&fit=crop', stockCover: true, fbImg: 'img/tour-south.webp', fbHero: 'img/hero-south.webp',
     dur: ['6D / 5N', '6일 / 5박', '6日間 / 5泊'], durL: ['6 days / 5 nights', '6일 / 5박', '6日間 / 5泊'],
     meals: ['As quoted', '견적에 따름', '見積もりによる'],
     theme: ['Wild south', '야생의 남부', '野生の南部'],
@@ -463,7 +463,7 @@ window.DT = {
   },
   {
     id: 'triangle', own: true, onreq: true, lbl: { 'Negombo': ['end', -8, 4], 'Polonnaruwa': ['start', 8, 4], 'Dambulla': ['end', -8, 4] },
-    img: 'https://images.unsplash.com/photo-1704797390901-e1d20bd46647?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1704797390901-e1d20bd46647?w=1600&h=900&q=75&auto=format&fit=crop', fbImg: 'img/tour-triangle.webp', fbHero: 'img/hero-triangle.webp',
+    img: 'https://images.unsplash.com/photo-1704797390901-e1d20bd46647?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1704797390901-e1d20bd46647?w=1600&h=900&q=75&auto=format&fit=crop', stockCover: true, fbImg: 'img/tour-triangle.webp', fbHero: 'img/hero-triangle.webp',
     dur: ['6D / 5N', '6일 / 5박', '6日間 / 5泊'], durL: ['6 days / 5 nights', '6일 / 5박', '6日間 / 5泊'],
     meals: ['As quoted', '견적에 따름', '見積もりによる'],
     theme: ['Cultural Triangle', '문화 삼각지대', '文化三角地帯'],
@@ -489,7 +489,7 @@ window.DT = {
   },
   {
     id: 'lkmv', own: true, onreq: true, lbl: { 'Dambulla': ['end', -8, 4] },
-    img: 'https://images.unsplash.com/photo-1720530522502-df0adff8143b?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1720530522502-df0adff8143b?w=1600&h=900&q=75&auto=format&fit=crop', fbImg: 'img/tour-lkmv.webp', fbHero: 'img/hero-lkmv.webp',
+    img: 'https://images.unsplash.com/photo-1720530522502-df0adff8143b?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1720530522502-df0adff8143b?w=1600&h=900&q=75&auto=format&fit=crop', stockCover: true, fbImg: 'img/tour-lkmv.webp', fbHero: 'img/hero-lkmv.webp',
     dur: ['8D / 7N', '8일 / 7박', '8日間 / 7泊'], durL: ['8 days / 7 nights', '8일 / 7박', '8日間 / 7泊'],
     meals: ['As quoted', '견적에 따름', '見積もりによる'],
     theme: ['Sri Lanka + Maldives', '스리랑카 + 몰디브', 'スリランカ＋モルディブ'],
@@ -511,6 +511,107 @@ window.DT = {
       [['Fly to the Maldives', '몰디브로', 'モルディブへ'], ['An 80-minute flight from Colombo to Malé, then a speedboat to your resort.', '콜롬보에서 말레까지 80분 비행 후 스피드보트로 리조트에 갑니다.', 'コロンボからマーレへ80分のフライト、スピードボートでリゾートへ。'], '4'],
       [['Resort time', '리조트에서', 'リゾートで'], ['Snorkelling, a sandbank picnic and a sunset cruise in South Malé Atoll (resort chosen with you).', '남말레 환초에서 스노클링, 모래톱 피크닉, 선셋 크루즈를 즐깁니다 (리조트는 함께 선택).', '南マーレ環礁でシュノーケリング、砂州でのピクニック、サンセットクルーズ（リゾートは一緒に選びます）。'], '5–7'],
       [['Fly home', '귀국', '帰国'], ['Fly home via Colombo or direct from Malé.', '콜롬보 경유 또는 말레에서 직항으로 귀국합니다.', 'コロンボ経由またはマーレから直行便で帰国。'], '8']
+    ]
+  },
+  {
+    id: 'bkk', own: true, onreq: true, abroad: true, credit: 'Photo: Chainwit. / Wikimedia Commons, CC BY 4.0',
+    ptxt: ['LKR 175,000', 'LKR 175,000', 'LKR 175,000'], pnote: ['Per person from Colombo, 23–27 December, with a special air fare on SriLankan Airlines direct flights.', '콜롬보 출발 1인 요금, 12월 23~27일, 스리랑카항공 직항 특가 항공 포함.', 'コロンボ発お一人様料金、12月23〜27日、スリランカ航空直行便の特別運賃付き。'],
+    img: 'img/tour-bkk.webp', hero: 'img/hero-bkk.webp',
+    dur: ['5D / 4N', '5일 / 4박', '5日間 / 4泊'], durL: ['5 days / 4 nights · 23–27 Dec', '5일 / 4박 · 12월 23~27일', '5日間 / 4泊 · 12月23〜27日'],
+    meals: ['As quoted', '견적에 따름', '見積もりによる'],
+    theme: ['Bangkok · Christmas', '방콕 · 크리스마스', 'バンコク · クリスマス'],
+    name: ['Bangkok Christmas Getaway', '방콕 크리스마스 여행', 'バンコク・クリスマスの旅'],
+    blurb: ['Temples, a Christmas Eve river cruise and Bangkok’s best malls and markets.', '사원, 크리스마스이브 강 크루즈, 방콕 최고의 쇼핑몰과 시장.', '寺院、クリスマスイブのリバークルーズ、バンコク屈指のモールと市場。'],
+    intro: ['A Christmas special from Colombo on SriLankan Airlines direct flights: the Grand Palace and Wat Arun, a dinner cruise on the Chao Phraya on Christmas Eve, and plenty of time for Bangkok’s malls, night markets and street food.', '스리랑카항공 직항으로 떠나는 콜롬보 출발 크리스마스 특가 상품입니다. 왕궁과 왓 아룬, 크리스마스이브 짜오프라야 강 디너 크루즈, 방콕의 쇼핑몰·야시장·길거리 음식을 즐깁니다.', 'スリランカ航空直行便で行く、コロンボ発のクリスマス特別企画。王宮とワット・アルン、クリスマスイブのチャオプラヤー川ディナークルーズ、バンコクのモール・ナイトマーケット・屋台料理を満喫します。'],
+    pace: ['Easy', '쉬움', 'やさしい'], best: ['Shoppers and families', '쇼핑 · 가족', 'ショッピング・家族'],
+    key: ['Christmas Eve cruise', '크리스마스이브 크루즈', 'クリスマスイブ・クルーズ'],
+    route: ['Bangkok'],
+    moments: ['Grand Palace, Wat Arun, river dinner cruise, Chatuchak, ICONSIAM', '왕궁, 왓 아룬, 강 디너 크루즈, 짜뚜짝 시장, 아이콘시암', '王宮、ワット・アルン、リバーディナークルーズ、チャトゥチャック、アイコンサイアム'],
+    hotels: [],
+    inc: [['Return flights Colombo–Bangkok on SriLankan Airlines, hotel, transfers and sightseeing, as quoted', '스리랑카항공 콜롬보–방콕 왕복 항공, 호텔, 이동, 관광 (견적에 따름)', 'スリランカ航空コロンボ〜バンコク往復航空券、ホテル、送迎、観光（見積もりによる）'], ['Ground arrangements can also be booked on their own', '지상 수배만 따로 예약할 수도 있습니다', '地上手配のみのご予約も可能です']],
+    exc: [['Visa, travel insurance and personal expenses', '비자, 여행자 보험, 개인 경비', 'ビザ、旅行保険、個人的な費用'], ['Anything not listed in your quotation', '견적서에 없는 모든 항목', '見積もりに記載のないもの']],
+    tips: [['Departs from Colombo (CMB). The fare is a seasonal special and depends on seat availability.', '콜롬보(CMB) 출발입니다. 시즌 특가 항공권이며 좌석 상황에 따라 달라집니다.', 'コロンボ（CMB）発です。季節限定の特別運賃で、座席状況によります。'], ['Chatuchak Weekend Market is open on weekends only.', '짜뚜짝 주말 시장은 주말에만 엽니다.', 'チャトゥチャック・ウィークエンドマーケットは週末のみの営業です。']],
+    days: [
+      [['Fly to Bangkok', '방콕으로', 'バンコクへ'], ['Direct flight from Colombo, transfer to the hotel, then the riverside night market and Ferris wheel at Asiatique, lit up for Christmas.', '콜롬보에서 직항으로 도착해 호텔로 이동한 뒤, 크리스마스 조명이 켜진 아시아티크 강변 야시장과 대관람차를 즐깁니다.', 'コロンボから直行便で到着しホテルへ。夜はクリスマスの光に包まれたアジアティークの川沿いナイトマーケットと観覧車へ。'], '1'],
+      [['Temples and Christmas Eve on the river', '사원과 강 위의 크리스마스이브', '寺院と川の上のクリスマスイブ'], ['The Grand Palace and the Emerald Buddha, the Reclining Buddha at Wat Pho, a ferry to Wat Arun at sunset, then a Christmas Eve dinner cruise on the Chao Phraya.', '왕궁과 에메랄드 불상, 왓 포의 와불을 보고 해 질 녘 배로 왓 아룬에 간 뒤, 짜오프라야 강에서 크리스마스이브 디너 크루즈를 즐깁니다.', '王宮とエメラルド仏、ワット・ポーの涅槃仏を見学し、夕暮れに船でワット・アルンへ。夜はチャオプラヤー川でクリスマスイブのディナークルーズ。'], '2'],
+      [['Christmas Day shopping', '크리스마스 쇼핑', 'クリスマスのショッピング'], ['Siam Paragon, CentralWorld and Platinum Fashion Mall, then an evening street-food walk in Chinatown.', '시암 파라곤, 센트럴월드, 플래티넘 패션몰을 둘러보고 저녁에는 차이나타운에서 길거리 음식을 맛봅니다.', 'サイアム・パラゴン、セントラルワールド、プラチナム・ファッションモールを巡り、夜はチャイナタウンで屋台グルメ。'], '3'],
+      [['Markets and malls', '시장과 쇼핑몰', '市場とモール'], ['Thousands of stalls at Chatuchak Weekend Market, then the riverside mega-mall ICONSIAM.', '수천 개의 상점이 있는 짜뚜짝 주말 시장과 강변의 대형 쇼핑몰 아이콘시암에 갑니다.', '数千の店が並ぶチャトゥチャック・ウィークエンドマーケットと、川沿いの巨大モール、アイコンサイアムへ。'], '4'],
+      [['Fly home', '귀국', '帰国'], ['Last shopping at MBK Center, then the direct flight back to Colombo.', 'MBK 센터에서 마지막 쇼핑을 하고 직항으로 콜롬보에 돌아갑니다.', 'MBKセンターで最後のショッピングをして、直行便でコロンボへ。'], '5']
+    ]
+  },
+  {
+    id: 'dxb', own: true, onreq: true, abroad: true,
+    img: 'img/tour-dxb.webp', hero: 'img/hero-dxb.webp',
+    dur: ['5D / 4N', '5일 / 4박', '5日間 / 4泊'], durL: ['5 days / 4 nights', '5일 / 4박', '5日間 / 4泊'],
+    meals: ['As quoted', '견적에 따름', '見積もりによる'],
+    theme: ['Dubai', '두바이', 'ドバイ'],
+    name: ['Dubai City & Desert', '두바이 시티 & 사막', 'ドバイ・シティ＆デザート'],
+    blurb: ['Burj Khalifa at sunset, a desert safari and an Abu Dhabi day trip.', '일몰의 부르즈 할리파, 사막 사파리, 아부다비 당일 여행.', '夕暮れのブルジュ・ハリファ、砂漠サファリ、アブダビ日帰り旅行。'],
+    intro: ['A family favourite: old Dubai by abra boat, the gold and spice souks, the Burj Khalifa and the Dubai Fountain, a night in the desert dunes and a day in Abu Dhabi at the Sheikh Zayed Grand Mosque.', '가족에게 인기 있는 상품입니다. 아브라 보트로 둘러보는 올드 두바이, 금·향신료 시장, 부르즈 할리파와 두바이 분수, 사막의 밤, 셰이크 자이드 그랜드 모스크가 있는 아부다비 당일 여행을 즐깁니다.', '家族に人気のプラン。アブラ船で巡るオールドドバイ、金とスパイスのスーク、ブルジュ・ハリファとドバイ・ファウンテン、砂漠の夜、シェイク・ザイード・グランドモスクのあるアブダビへの日帰り旅行。'],
+    pace: ['Easy', '쉬움', 'やさしい'], best: ['Families', '가족', 'ご家族'],
+    key: ['Desert safari', '사막 사파리', '砂漠サファリ'],
+    route: ['Dubai', 'Abu Dhabi'],
+    moments: ['Dhow cruise, Burj Khalifa, desert camp, Sheikh Zayed Grand Mosque, Palm Jumeirah', '다우 크루즈, 부르즈 할리파, 사막 캠프, 셰이크 자이드 그랜드 모스크, 팜 주메이라', 'ダウ船クルーズ、ブルジュ・ハリファ、砂漠キャンプ、シェイク・ザイード・グランドモスク、パーム・ジュメイラ'],
+    hotels: [],
+    inc: [['Flights from Colombo (SriLankan, Emirates or flydubai), hotel, transfers, desert safari and sightseeing, as quoted', '콜롬보 출발 항공(스리랑카항공, 에미레이트, 플라이두바이), 호텔, 이동, 사막 사파리, 관광 (견적에 따름)', 'コロンボ発航空券（スリランカ航空、エミレーツ、フライドバイ）、ホテル、送迎、砂漠サファリ、観光（見積もりによる）']],
+    exc: [['Visa, travel insurance and personal expenses', '비자, 여행자 보험, 개인 경비', 'ビザ、旅行保険、個人的な費用'], ['Optional Ferrari World tickets, unless quoted', '견적에 없는 경우 페라리 월드 입장권', '見積もりにない場合のフェラーリ・ワールド入場券']],
+    tips: [['Departs from Colombo (CMB). Dates are flexible.', '콜롬보(CMB) 출발이며 날짜는 조정할 수 있습니다.', 'コロンボ（CMB）発。日程は調整可能です。'], ['Cover shoulders and knees at the Grand Mosque.', '그랜드 모스크에서는 어깨와 무릎을 가리는 복장이 필요합니다.', 'グランドモスクでは肩と膝を覆う服装が必要です。']],
+    days: [
+      [['Arrive in Dubai', '두바이 도착', 'ドバイ到着'], ['Transfer to the hotel, then an evening dhow dinner cruise past the Dubai Marina towers.', '호텔로 이동한 뒤 저녁에 두바이 마리나의 빌딩 숲을 지나는 다우 디너 크루즈를 즐깁니다.', 'ホテルへ移動し、夜はドバイ・マリーナの高層ビル群を巡るダウ船ディナークルーズ。'], '1'],
+      [['Old Dubai and the tallest tower', '올드 두바이와 가장 높은 빌딩', 'オールドドバイと世界一の塔'], ['Al Fahidi’s wind towers, an abra across Dubai Creek, the gold souk, then the Burj Khalifa at sunset and the Dubai Fountain.', '알 파히디의 바람탑, 아브라를 타고 건너는 두바이 크릭, 금 시장을 보고 해 질 녘 부르즈 할리파와 두바이 분수를 봅니다.', 'アル・ファヒディの風の塔、アブラ船でドバイ・クリークを渡り、ゴールド・スークへ。夕暮れにブルジュ・ハリファとドバイ・ファウンテン。'], '2'],
+      [['Desert safari', '사막 사파리', '砂漠サファリ'], ['Dune bashing, a camel ride, henna and a barbecue dinner under the stars.', '모래 언덕 드라이브, 낙타 타기, 헤나, 별 아래 바비큐 저녁을 즐깁니다.', '砂丘ドライブ、ラクダ乗り、ヘナ、星空の下のバーベキューディナー。'], '3'],
+      [['Abu Dhabi day trip', '아부다비 당일 여행', 'アブダビ日帰り'], ['The white-marble Sheikh Zayed Grand Mosque, with an optional afternoon at Ferrari World on Yas Island.', '흰 대리석의 셰이크 자이드 그랜드 모스크를 보고, 원하면 오후에 야스 섬 페라리 월드에 갑니다.', '白い大理石のシェイク・ザイード・グランドモスクへ。午後はオプションでヤス島のフェラーリ・ワールドへ。'], '4'],
+      [['Palm Jumeirah and fly home', '팜 주메이라와 귀국', 'パーム・ジュメイラと帰国'], ['A photo stop at Palm Jumeirah and Atlantis, then the flight back to Colombo.', '팜 주메이라와 아틀란티스에서 사진을 찍고 콜롬보로 돌아갑니다.', 'パーム・ジュメイラとアトランティスで写真を撮り、コロンボへ帰国。'], '5']
+    ]
+  },
+  {
+    id: 'mle', own: true, onreq: true, abroad: true,
+    img: 'img/tour-mle.webp', hero: 'img/hero-mle.webp',
+    dur: ['5D / 4N', '5일 / 4박', '5日間 / 4泊'], durL: ['5 days / 4 nights', '5일 / 4박', '5日間 / 4泊'],
+    meals: ['As quoted', '견적에 따름', '見積もりによる'],
+    theme: ['Maldives', '몰디브', 'モルディブ'],
+    name: ['Maldives Honeymoon Escape', '몰디브 허니문', 'モルディブ・ハネムーン'],
+    blurb: ['An overwater villa, a sandbank picnic and a sunset dolphin cruise.', '수상 빌라, 모래톱 피크닉, 선셋 돌고래 크루즈.', '水上ヴィラ、砂州ピクニック、サンセット・ドルフィンクルーズ。'],
+    intro: ['Four nights in an overwater villa in South Malé Atoll, 80 minutes from Colombo: snorkelling on the house reef, spinner dolphins at sunset, a private sandbank picnic and a short visit to Malé.', '콜롬보에서 80분 거리, 남말레 환초의 수상 빌라에서 4박합니다. 하우스 리프 스노클링, 일몰의 돌고래, 프라이빗 모래톱 피크닉, 말레 시내 방문을 즐깁니다.', 'コロンボから80分、南マーレ環礁の水上ヴィラで4泊。ハウスリーフでのシュノーケリング、夕暮れのイルカ、プライベート砂州でのピクニック、マーレ市内観光を楽しみます。'],
+    pace: ['Easy', '쉬움', 'やさしい'], best: ['Honeymooners', '신혼부부', 'ハネムーン'],
+    key: ['Overwater villa', '수상 빌라', '水上ヴィラ'],
+    route: ['Maldives'],
+    moments: ['House reef, dolphin cruise, sandbank picnic, Old Friday Mosque', '하우스 리프, 돌고래 크루즈, 모래톱 피크닉, 올드 프라이데이 모스크', 'ハウスリーフ、ドルフィンクルーズ、砂州ピクニック、オールド・フライデー・モスク'],
+    hotels: [],
+    inc: [['Return flights Colombo–Malé on SriLankan Airlines, a resort chosen with you, speedboat transfers and excursions, as quoted', '스리랑카항공 콜롬보–말레 왕복 항공, 함께 고르는 리조트, 스피드보트 이동, 투어 (견적에 따름)', 'スリランカ航空コロンボ〜マーレ往復航空券、一緒に選ぶリゾート、スピードボート送迎、ツアー（見積もりによる）']],
+    exc: [['Travel insurance and personal expenses', '여행자 보험, 개인 경비', '旅行保険、個人的な費用'], ['Anything not listed in your quotation', '견적서에 없는 모든 항목', '見積もりに記載のないもの']],
+    tips: [['Departs from Colombo (CMB). The resort is chosen with you at quotation.', '콜롬보(CMB) 출발이며 리조트는 견적 시 함께 정합니다.', 'コロンボ（CMB）発。リゾートは見積もり時に一緒に決めます。']],
+    days: [
+      [['Fly to paradise', '몰디브로', '楽園へ'], ['An 80-minute flight from Colombo, then a speedboat to your overwater villa.', '콜롬보에서 80분 비행 후 스피드보트로 수상 빌라에 갑니다.', 'コロンボから80分のフライトの後、スピードボートで水上ヴィラへ。'], '1'],
+      [['Reef and sunset', '산호초와 일몰', 'サンゴ礁と夕日'], ['Snorkel straight from the villa, then a sunset cruise with spinner dolphins.', '빌라에서 바로 스노클링을 하고, 해 질 녘 돌고래 크루즈를 즐깁니다.', 'ヴィラから直接シュノーケリング、夕暮れはイルカのクルーズへ。'], '2'],
+      [['Sandbank picnic', '모래톱 피크닉', '砂州ピクニック'], ['A picnic for two on a strip of white sand in the lagoon.', '석호 한가운데 하얀 모래톱에서 둘만의 피크닉을 즐깁니다.', 'ラグーンの白い砂州で二人だけのピクニック。'], '3'],
+      [['Spa and Malé city', '스파와 말레 시내', 'スパとマーレ市内'], ['The 1658 coral-stone Old Friday Mosque and the fish market in Malé.', '1658년에 산호석으로 지은 올드 프라이데이 모스크와 말레 어시장을 둘러봅니다.', '1658年建造のサンゴ石のオールド・フライデー・モスクとマーレの魚市場へ。'], '4'],
+      [['Fly home', '귀국', '帰国'], ['Speedboat to the airport and the flight back to Colombo.', '스피드보트로 공항에 가서 콜롬보로 돌아갑니다.', 'スピードボートで空港へ、コロンボへ帰国。'], '5']
+    ]
+  },
+  {
+    id: 'sin', own: true, onreq: true, abroad: true,
+    img: 'img/tour-sin.webp', hero: 'img/hero-sin.webp',
+    dur: ['5D / 4N', '5일 / 4박', '5日間 / 4泊'], durL: ['5 days / 4 nights', '5일 / 4박', '5日間 / 4泊'],
+    meals: ['As quoted', '견적에 따름', '見積もりによる'],
+    theme: ['Singapore', '싱가포르', 'シンガポール'],
+    name: ['Singapore Family Fun', '싱가포르 가족 여행', 'シンガポール・ファミリー旅行'],
+    blurb: ['Universal Studios, the Night Safari and Gardens by the Bay.', '유니버설 스튜디오, 나이트 사파리, 가든스 바이 더 베이.', 'ユニバーサル・スタジオ、ナイトサファリ、ガーデンズ・バイ・ザ・ベイ。'],
+    intro: ['A school-holiday favourite: the Rain Vortex at Jewel Changi, the Supertree light show, Universal Studios and the S.E.A. Aquarium on Sentosa, the zoo and Night Safari, and the city’s neighbourhoods and skyline.', '방학 시즌 인기 상품입니다. 주얼 창이의 레인 보텍스, 슈퍼트리 조명 쇼, 센토사의 유니버설 스튜디오와 S.E.A. 아쿠아리움, 동물원과 나이트 사파리, 시내 명소와 스카이라인을 즐깁니다.', '学校休暇に人気のプラン。ジュエル・チャンギのレイン・ボルテックス、スーパーツリーの光のショー、セントーサ島のユニバーサル・スタジオとS.E.A.アクアリウム、動物園とナイトサファリ、街並みと夜景を楽しみます。'],
+    pace: ['Easy', '쉬움', 'やさしい'], best: ['Families with children', '아이 동반 가족', 'お子さま連れのご家族'],
+    key: ['Universal Studios', '유니버설 스튜디오', 'ユニバーサル・スタジオ'],
+    route: ['Singapore'],
+    moments: ['Jewel Changi, Gardens by the Bay, Universal Studios, Night Safari, Marina Bay Sands SkyPark', '주얼 창이, 가든스 바이 더 베이, 유니버설 스튜디오, 나이트 사파리, 마리나 베이 샌즈 스카이파크', 'ジュエル・チャンギ、ガーデンズ・バイ・ザ・ベイ、ユニバーサル・スタジオ、ナイトサファリ、マリーナベイ・サンズ・スカイパーク'],
+    hotels: [],
+    inc: [['Flights from Colombo (SriLankan or Singapore Airlines), hotel, transfers and attraction passes, as quoted', '콜롬보 출발 항공(스리랑카항공 또는 싱가포르항공), 호텔, 이동, 명소 입장권 (견적에 따름)', 'コロンボ発航空券（スリランカ航空またはシンガポール航空）、ホテル、送迎、観光施設の入場券（見積もりによる）']],
+    exc: [['Visa, travel insurance and personal expenses', '비자, 여행자 보험, 개인 경비', 'ビザ、旅行保険、個人的な費用'], ['Anything not listed in your quotation', '견적서에 없는 모든 항목', '見積もりに記載のないもの']],
+    tips: [['Departs from Colombo (CMB). Dates are flexible.', '콜롬보(CMB) 출발이며 날짜는 조정할 수 있습니다.', 'コロンボ（CMB）発。日程は調整可能です。']],
+    days: [
+      [['Arrive and see the lights', '도착과 야경', '到着と夜景'], ['The Rain Vortex waterfall at Jewel Changi, then the evening light show among the Supertrees at Gardens by the Bay.', '주얼 창이의 레인 보텍스 폭포를 보고 저녁에는 가든스 바이 더 베이의 슈퍼트리 조명 쇼를 봅니다.', 'ジュエル・チャンギのレイン・ボルテックスを見て、夜はガーデンズ・バイ・ザ・ベイのスーパーツリーの光のショーへ。'], '1'],
+      [['Sentosa island', '센토사 섬', 'セントーサ島'], ['Rides and shows at Universal Studios Singapore, then the S.E.A. Aquarium.', '유니버설 스튜디오 싱가포르의 놀이기구와 공연을 즐기고 S.E.A. 아쿠아리움에 갑니다.', 'ユニバーサル・スタジオ・シンガポールのアトラクションとショー、その後S.E.A.アクアリウムへ。'], '2'],
+      [['Zoo and Night Safari', '동물원과 나이트 사파리', '動物園とナイトサファリ'], ['The open-concept Singapore Zoo, then a tram through the Night Safari.', '울타리 없는 싱가포르 동물원을 보고, 트램을 타고 나이트 사파리를 둘러봅니다.', 'オープンな展示のシンガポール動物園の後、トラムでナイトサファリへ。'], '3'],
+      [['City neighbourhoods', '시내 명소', '街歩き'], ['Chinatown, Little India and the view from the Marina Bay Sands SkyPark.', '차이나타운, 리틀 인디아를 둘러보고 마리나 베이 샌즈 스카이파크에서 전망을 즐깁니다.', 'チャイナタウン、リトル・インディアを巡り、マリーナベイ・サンズ・スカイパークから眺望を楽しみます。'], '4'],
+      [['Fly home', '귀국', '帰国'], ['Transfer to Changi Airport and the flight back to Colombo.', '창이 공항으로 이동해 콜롬보로 돌아갑니다.', 'チャンギ空港へ移動し、コロンボへ帰国。'], '5']
     ]
   }
   ]

@@ -529,3 +529,8 @@ html[lang=ko] .mcstats dd,html[lang=ja] .mcstats dd{font:800 22px/1.2 inherit}
 .smpbar svg{flex:none;width:20px;height:20px;margin-top:2px;color:#B7791F}
 .tc .smpb{align-self:flex-start;margin:0 0 8px}
 .mtile .cred{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 70px);font-size:11px;color:#fff;background:rgba(7,30,74,.65);padding:3px 8px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stkb{position:absolute;right:10px;bottom:10px;z-index:2;font-size:11.5px;font-weight:700;color:#fff;background:rgba(7,30,74,.7);padding:4px 10px;border-radius:999px;pointer-events:none}
+.stkb.cr{font-weight:500;font-size:10.5px;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.thero .box .stkb{right:18px;bottom:auto;top:18px}
+@media(min-width:1100px){.tgrid.t4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tgrid.t4{margin-top:28px}

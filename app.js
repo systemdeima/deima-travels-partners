@@ -84,7 +84,7 @@ const S = {
   mdTourH: ['Photos for promotion', '홍보용 사진', '販促用の写真'], mdSeeAll: ['See all {n} photos and download', '사진 {n}장 모두 보기·다운로드', '写真{n}枚をすべて見る・ダウンロード'],
   viewTour: ['View the tour', '투어 보기', 'ツアーを見る'],
   mdPhoto: ['Photo', '사진', '写真'],
-  mdStock: ['Free stock photos from Unsplash (Unsplash License): free for commercial use. Credit to the photographer is appreciated.', 'Unsplash 무료 스톡 사진입니다(Unsplash 라이선스). 상업적 사용이 무료이며, 사진작가 표기를 권장합니다.', 'Unsplashの無料ストック写真です（Unsplashライセンス）。商用利用も無料で、撮影者のクレジット表記を推奨します。'],
+  mdStock: ['Free stock photos from Unsplash and Pexels: free for commercial use. Credit to the photographer is appreciated.', 'Unsplash·Pexels 무료 스톡 사진입니다. 상업적 사용이 무료이며, 사진작가 표기를 권장합니다.', 'Unsplash・Pexelsの無料ストック写真です。商用利用も無料で、撮影者のクレジット表記を推奨します。'],
   mdView: ['View photo', '사진 보기', '写真を見る'],
   pkEy: ['For your marketing', '마케팅 자료', '販促素材'], pkH: ['Photos to sell our tours', '투어 판매용 사진', 'ツアー販売用の写真'],
   pkP: ['{n} photos sorted by package, ready for your brochures, website and social media. Download one by one or a whole package at once.', '패키지별로 정리한 사진 {n}장을 브로셔, 웹사이트, SNS에 바로 쓸 수 있습니다. 한 장씩 또는 패키지별로 한 번에 내려받으세요.', 'パッケージ別に整理した写真{n}枚を、パンフレット、ウェブサイト、SNSにすぐ使えます。1枚ずつ、またはパッケージごとにまとめてダウンロードできます。'],
@@ -97,6 +97,13 @@ const S = {
   askQ: ['Ask for a quote', '견적 요청하기', '見積もりを依頼'],
   hNoteOwn: ['Suggested hotels. Final hotels, room types and meal plans are set in your quotation.', '추천 호텔입니다. 최종 호텔, 객실, 식사 조건은 견적서에서 정해집니다.', '推奨ホテルです。最終的なホテル、客室、食事条件はお見積もりで決まります。'],
   hHotelS: ['Suggested hotel', '추천 호텔', '推奨ホテル'],
+  stkTag: ['Stock photo', '스톡 사진', 'ストック写真'],
+  stkNote: ['Free stock photos (Unsplash / Pexels) for promotion.', '홍보용 무료 스톡 사진입니다(Unsplash / Pexels).', '販促用の無料ストック写真です（Unsplash / Pexels）。'],
+  stkGolf: ['Stock photos from Unsplash and Pexels. They show golf in general, not the actual courses in this programme.', 'Unsplash·Pexels의 스톡 사진입니다. 이 일정의 실제 골프장이 아닌 일반 골프 이미지입니다.', 'Unsplash・Pexelsのストック写真です。本プログラムの実際のゴルフ場ではなく、一般的なゴルフのイメージです。'],
+  abEy: ['Holidays from Sri Lanka · flights from Colombo', '스리랑카 출발 해외여행 · 콜롬보 출발 항공', 'スリランカ発の海外旅行 · コロンボ発の航空便'],
+  abH: ['Outbound holidays', '해외 여행 상품', '海外旅行商品'],
+  abLead: ['Deima’s holidays for travellers leaving from Sri Lanka, with flights from Colombo (CMB).', '스리랑카에서 출발하는 여행객을 위한 Deima의 해외여행 상품으로, 콜롬보(CMB) 출발 항공이 포함됩니다.', 'スリランカから出発する旅行者向けのDeimaの海外旅行商品で、コロンボ（CMB）発の航空便付きです。'],
+  fStartAb: ['Colombo (CMB) return flights', '콜롬보(CMB) 왕복 항공', 'コロンボ（CMB）往復便'],
   calTour: ['Tour', '투어', 'ツアー'], calGd: ['Korean guide', '한국어 가이드', '韓国語ガイド'], calTotal: ['Estimated total', '예상 합계', '合計（目安）'], calPP: ['Per person', '1인당', 'お一人様あたり'],
   calNote: ['Estimate from Deima’s published rates, sharing twin rooms. Single rooms, children and 20 Dec – 10 Jan are priced separately. Over 10 travellers, the coach is estimated at USD {b} per person.', 'Deima 공시 요금(2인 1실) 기준 예상 금액입니다. 1인실, 아동, 12월 20일~1월 10일은 별도 요금입니다. 11명 이상은 버스 요금을 1인 USD {b}로 계산했습니다.', 'Deimaの公示料金（2名1室）に基づく目安です。1名1室、お子さま、12月20日〜1月10日は別料金です。11名以上はバス料金をお一人様USD {b}で計算しています。'],
   none: ['None', '없음', 'なし'], daysU: ['days', '일', '日'], fewer: ['Fewer', '줄이기', '減らす'], more: ['More', '늘리기', '増やす'],
@@ -181,7 +188,7 @@ const T = (a) => esc(t(a));
 const P = (name) => esc(t(D.places[name] || [name]));
 const usd = (n) => 'USD ' + n.toLocaleString('en-US');
 const durOf = (x) => x.dur || S.dur;
-const priceTag = (x) => x.onreq ? `<b>${T(S.onReq)}</b>` : `${T(S.from)} <b>${usd(pp(x))}</b>`;
+const priceTag = (x) => x.ptxt ? `${T(S.from)} <b>${T(x.ptxt)}</b>` : x.onreq ? `<b>${T(S.onReq)}</b>` : `${T(S.from)} <b>${usd(pp(x))}</b>`;
 const stopsOf = (x) => x.hotels.length ? uniq(x.hotels.map((h) => h[0])) : uniq(x.route.filter((r) => r !== 'Colombo'));
 const vehCost = (n) => { const r = D.transport.find((v) => v[0] >= n); return r ? r[1] : D.busPP * n; };
 const pp = (x, tier, n) => x.rates ? x.rates[tier || 0] + x.xpp + Math.round(vehCost(n || 2) / (n || 2)) : x.price;
@@ -208,19 +215,19 @@ const icon = {
 
 /* ---------- views ---------- */
 function vHome() {
-  const slides = D.tours.map((x, i) => `<button class="slide" data-tour="${x.id}"><img src="${x.img}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}"><span><b class="t bb">${T(x.theme)}</b><small>${T(durOf(x))}</small></span></button>`).join('');
+  const slides = D.tours.filter((x) => !x.abroad).map((x, i) => `<button class="slide" data-tour="${x.id}"><img src="${x.img}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}"><span><b class="t bb">${T(x.theme)}</b><small>${T(durOf(x))}</small></span></button>`).join('');
   const trust = S.trust.map(([a, b]) => `<li class="card"><span class="ib">${icon.check}</span><span><b>${T(a)}</b><small>${T(b)}</small></span></li>`).join('');
   const card = (x) => `<button class="tc" data-tour="${x.id}">
-    <div class="ph"><img src="${x.img}" alt="" loading="lazy"><span class="tag l">${T(x.theme)}</span><span class="tag r">${T(durOf(x))}</span></div>
+    <div class="ph"><img src="${x.img}" alt="" loading="lazy"><span class="tag l">${T(x.theme)}</span><span class="tag r">${T(durOf(x))}</span>${stk(x)}</div>
     <div class="bd">${x.sample ? `<span class="smpb">${T(S.smpTag)}</span>` : ''}<h3>${T(x.name)}</h3><p class="rt">${icon.pin}${x.route.slice(1, -1).map(P).join(' · ')}</p><p class="bl">${T(x.blurb)}</p>
     <div class="ft2"><span class="pr">${priceTag(x)}</span><span class="pr" style="text-align:right">${T(S.bestFor)}<b style="font-size:14px;white-space:normal">${T(x.best)}</b></span><span class="go">${icon.arrow}</span></div></div></button>`;
-  const cards = D.tours.filter((x) => !x.onreq).map(card).join(''), cards2 = D.tours.filter((x) => x.onreq).map(card).join('');
+  const cards = D.tours.filter((x) => !x.onreq).map(card).join(''), cards2 = D.tours.filter((x) => x.onreq && !x.abroad).map(card).join(''), cards3 = D.tours.filter((x) => x.abroad).map(card).join('');
   const rows = D.tours.map((x) => `<tr><td><button data-tour="${x.id}">${T(x.name)}</button></td>
     <td data-l="${T(S.cStops)}">${stopsOf(x).map(P).join(', ')}<br><small class="cdur">${T(durOf(x))}</small></td>
     <td data-l="${T(S.cMom)}">${T(x.moments)}</td>
     <td data-l="${T(S.cPace)}"><span class="pill">${T(x.pace)}</span></td>
     <td data-l="${T(S.cMeals)}">${T(x.meals)}</td>
-    <td data-l="${T(S.cPrice)}" class="num">${x.onreq ? `${T(x.sample ? S.smpTag : S.onReq)}` : usd(pp(x))}</td></tr>`).join('');
+    <td data-l="${T(S.cPrice)}" class="num">${x.ptxt ? T(x.ptxt) : x.onreq ? `${T(x.sample ? S.smpTag : S.onReq)}` : usd(pp(x))}</td></tr>`).join('');
   const svcIc = [icon.car, icon.ppl, icon.talk, icon.plane];
   const svc = S.svc.map(([h, p], i) => `<div class="card"><span class="ib">${svcIc[i]}</span><h3 class="bb">${T(h)}</h3><p>${T(p)}</p></div>`).join('');
   return `
@@ -256,6 +263,8 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <div class="tgrid">${cards}</div>
 <div class="center" style="margin-top:clamp(48px,6vw,72px)"><p class="ey">${T(S.moreEy)}</p><h2 class="h2 bb">${T(S.moreH)}</h2><p class="lead2">${T(S.moreLead)}</p></div>
 <div class="tgrid t5">${cards2}</div>
+<div class="center" style="margin-top:clamp(48px,6vw,72px)"><p class="ey">${T(S.abEy)}</p><h2 class="h2 bb">${T(S.abH)}</h2><p class="lead2">${T(S.abLead)}</p></div>
+<div class="tgrid t4">${cards3}</div>
 </div></section>
 
 <section class="w" id="gallery" style="padding-top:clamp(64px,8vw,96px)"><div class="gal">
@@ -441,11 +450,11 @@ function vTour(x) {
   const two = x.hotels.length && x.hotels[0].length > 2;
   const hot = x.hotels.map((h, i) => `<tr><td>${i + 1}</td><td>${P(h[0])}</td><td>${esc(h[1])}</td>${two ? `<td>${esc(h[2])}</td>` : x.own ? '' : '<td>Deluxe</td>'}</tr>`).join('');
   const more = D.tours.filter((o) => o.id !== x.id).map((o) => `<button data-tour="${o.id}"><img src="${o.img}" alt="" loading="lazy"><span class="bb">${T(o.theme)}</span></button>`).join('');
-  const facts = [[S.fDur, x.durL || S.fDurV], [S.fStart, S.fStartV], [S.fTrans, S.fTransV], [S.cMeals, x.meals], [S.cPace, x.pace], [S.bestFor, x.best], [S.fHi, x.key]];
+  const facts = [[S.fDur, x.durL || S.fDurV], [S.fStart, x.abroad ? S.fStartAb : S.fStartV], [S.fTrans, S.fTransV], [S.cMeals, x.meals], [S.cPace, x.pace], [S.bestFor, x.best], [S.fHi, x.key]];
   return `
 <div class="phead printonly"><img src="img/logo-color.png" alt="Deima Travels" width="499" height="160"><span>Deima Travels &amp; Tours (Pvt) Ltd · 483 Galle Road, Colombo 03<br>inboundtravel@deimagroup.com · +94 112 366 966 · +94 713 321 321</span></div>
 <div class="pwl printonly" id="pwl"></div>
-<section class="thero"><div class="box"><img src="${x.hero}" alt="" fetchpriority="high">
+<section class="thero"><div class="box"><img src="${x.hero}" alt="" fetchpriority="high">${stk(x)}
 <div class="w"><p class="crumb"><button data-go="home" data-then="tours">${T(S.tours)}</button> / ${T(x.theme)}</p><h1 class="bb">${T(x.name)}</h1></div>
 </div></section>
 <div class="w"><dl class="facts">${facts.map(([k, v]) => `<div><dt>${T(k)}</dt><dd>${T(v)}</dd></div>`).join('')}</dl></div>
@@ -453,8 +462,8 @@ ${x.sample ? `<div class="w"><p class="smpbar" role="note">${icon.check}<span><b
 <div class="w tlay">
 <div>
 <p class="intro">${T(x.intro)}</p>
-<h2 class="h3 bb">${T(S.routeH)}</h2>
-<div class="rmap card"><div class="mapbox">${mapSvg(x)}</div><div><ol class="route">${x.route.map((r) => `<li><span>${P(r)}</span></li>`).join('')}</ol><p class="note">${T(S.routeNote)}</p></div></div>
+${x.abroad ? '' : `<h2 class="h3 bb">${T(S.routeH)}</h2>
+<div class="rmap card"><div class="mapbox">${mapSvg(x)}</div><div><ol class="route">${x.route.map((r) => `<li><span>${P(r)}</span></li>`).join('')}</ol><p class="note">${T(S.routeNote)}</p></div></div>`}
 <h2 class="h3 bb">${T(S.daysH)}</h2>
 <ol class="days">${days}</ol>
 ${x.hotels.length ? `<h2 class="h3 bb">${T(S.hotH)}</h2>
@@ -474,7 +483,7 @@ ${x.rates ? `<h2 class="h3 bb grph">${T(S.grpH)}</h2>
 <p class="note">${T(S.terms)}</p>
 </div>
 <aside class="side">
-${x.onreq ? `<div class="price"><p class="ey">${T(S.rateEy)}</p>${x.sample ? `<p class="smpb">${T(S.smpTag)}</p>` : ''}<p class="amt onr">${T(S.onReq)}</p><p>${T(x.sample ? S.smpNote : S.onReqP)}</p><a class="btn" style="background:#7CC4FA;color:#071E4A;margin-top:12px" href="mailto:inboundtravel@deimagroup.com?subject=${encodeURIComponent('Quote request · ' + x.name[0])}">${T(S.askQ)}</a>
+${x.onreq ? `<div class="price"><p class="ey">${T(S.rateEy)}</p>${x.sample ? `<p class="smpb">${T(S.smpTag)}</p>` : ''}<p class="amt onr">${x.ptxt ? T(x.ptxt) : T(S.onReq)}</p><p>${T(x.pnote || (x.sample ? S.smpNote : S.onReqP))}</p><a class="btn" style="background:#7CC4FA;color:#071E4A;margin-top:12px" href="mailto:inboundtravel@deimagroup.com?subject=${encodeURIComponent('Quote request · ' + x.name[0])}">${T(S.askQ)}</a>
 <a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a></div>` : `<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${pp(x).toLocaleString('en-US')}</p><p>${x.rates ? T(S.rateFrom) : T(S.rateNote)} · ${T(x.meals)}</p>
 ${x.rates ? `<dl class="rb"><dt>${T(S.rbHotel)}</dt><dd><span>${T(S.h4)}</span><b>${usd(x.rates[0])}</b></dd><dd><span>${T(S.h5)}</span><b>${usd(x.rates[1])}</b></dd>
 <dt>${T(S.rbSight)}</dt><dd><span>${T(S.rbPP)}</span><b>${usd(x.xpp)}</b></dd>
@@ -613,14 +622,15 @@ function rfpInit() {
   });
 }
 
-const SU = (id, w, h) => `https://images.unsplash.com/${id}?w=${w}${h ? '&h=' + h : ''}&q=75&auto=format&fit=crop`;
+const SU = (id, w, h) => id.startsWith('http') ? `${id}?auto=compress&cs=tinysrgb&w=${w}${h ? '&h=' + h : ''}&fit=crop` : `https://images.unsplash.com/${id}?w=${w}${h ? '&h=' + h : ''}&q=75&auto=format&fit=crop`;
+const stk = (x) => x.stockCover ? `<span class="stkb">${T(S.stkTag)}</span>` : (x.credit ? `<span class="stkb cr">${esc(x.credit)}</span>` : '');
 const hasPics = (id) => D.media[id] || (D.stock && D.stock[id]);
 function mImg(k, i) { return `media/${k}/deima-${k}-${String(i).padStart(2, '0')}`; }
 function vMedia(sel) {
   const ids = D.tours.map((x) => x.id).filter(hasPics);
   const cur = ids.includes(sel) ? sel : ids[0], x = tour(cur), st = !D.media[cur] && D.stock[cur], m = D.media[cur] || { n: st.length };
   const tabs = ids.map((id) => `<button role="tab" aria-selected="${id === cur}" class="${id === cur ? 'on' : ''}" data-go="media-${id}"><img src="${D.media[id] ? mImg(id, 1).replace(`deima-${id}`, `t/deima-${id}`) + '.webp' : SU(D.stock[id][0][0], 120, 120)}" alt="" loading="lazy">${T(tour(id).theme)}<small>${D.media[id] ? D.media[id].n : D.stock[id].length}</small></button>`).join('');
-  const grid = st ? st.map(([pid, who, what], i) => `<figure class="mtile"><button type="button" class="mview" data-full="${SU(pid, 1800)}" aria-label="${T(S.mdView)} ${i + 1}"><img src="${SU(pid, 520)}" alt="${esc(what)}" loading="lazy" decoding="async"></button><a class="mdl" href="${SU(pid, 2400)}&fm=jpg&dl=deima-${cur}-${String(i + 1).padStart(2, '0')}.jpg" aria-label="${T(S.mdOne)} ${i + 1}">${icon.down}</a><figcaption class="cred">${T(S.mdPhoto)}: ${esc(who)} / Unsplash</figcaption></figure>`).join('') : Array.from({ length: m.n }, (_, i) => { const p = mImg(cur, i + 1), f = p.split('/').pop(); return `<figure class="mtile"><button type="button" class="mview" data-full="${p}.jpg" aria-label="${T(S.mdView)} ${i + 1}"><img src="${p.replace(`deima-${cur}`, `t/deima-${cur}`)}.webp" alt="${T(x.theme)} · ${i + 1}" loading="lazy" decoding="async"></button><a class="mdl" href="${p}.jpg" download="${f}.jpg" aria-label="${T(S.mdOne)} ${i + 1}">${icon.down}</a></figure>`; }).join('');
+  const grid = st ? st.map(([pid, who, what], i) => `<figure class="mtile"><button type="button" class="mview" data-full="${SU(pid, 1800)}" aria-label="${T(S.mdView)} ${i + 1}"><img src="${SU(pid, 520)}" alt="${esc(what)}" loading="lazy" decoding="async"></button><a class="mdl" href="${SU(pid, 2400)}&fm=jpg&dl=deima-${cur}-${String(i + 1).padStart(2, '0')}.jpg" aria-label="${T(S.mdOne)} ${i + 1}">${icon.down}</a><figcaption class="cred">${T(S.mdPhoto)}: ${esc(who)}${pid.startsWith('http') ? '' : ' / Unsplash'}</figcaption></figure>`).join('') : Array.from({ length: m.n }, (_, i) => { const p = mImg(cur, i + 1), f = p.split('/').pop(); return `<figure class="mtile"><button type="button" class="mview" data-full="${p}.jpg" aria-label="${T(S.mdView)} ${i + 1}"><img src="${p.replace(`deima-${cur}`, `t/deima-${cur}`)}.webp" alt="${T(x.theme)} · ${i + 1}" loading="lazy" decoding="async"></button><a class="mdl" href="${p}.jpg" download="${f}.jpg" aria-label="${T(S.mdOne)} ${i + 1}">${icon.down}</a></figure>`; }).join('');
   return `
 <section class="thero"><div class="box mdhero"><img src="img/hero-home.webp" alt="" fetchpriority="high">
 <div class="w"><p class="crumb"><button data-go="home">${T(S.home)}</button> / ${T(S.mdNav)}</p><p class="ey" style="color:#9CCBFB;margin-top:10px">${T(S.mdEy)}</p><h1 class="bb">${T(S.mdH)}</h1><p class="mclead">${T(S.mdLead)}</p></div>
@@ -637,7 +647,7 @@ function photoStrip(x) {
   const stp = !D.media[x.id] && D.stock && D.stock[x.id];
   const m = D.media[x.id] || (stp && { n: stp.length }); if (!m) return '';
   const k = Math.min(6, m.n);
-  return `<h2 class="h3 bb">${T(S.mdTourH)}</h2>
+  return `<h2 class="h3 bb">${T(S.mdTourH)}</h2>${stp ? `<p class="note" style="margin-top:-6px">${T(x.id === 'golf' ? S.stkGolf : S.stkNote)}</p>` : ''}
 <div class="pstrip">${Array.from({ length: k }, (_, i) => `<button data-go="media-${x.id}" aria-label="${T(S.mdView)} ${i + 1}"><img src="${stp ? SU(stp[i][0], 300, 300) : mImg(x.id, i + 1).replace(`deima-${x.id}`, `t/deima-${x.id}`) + '.webp'}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>
 <a class="tlink2 noprint" href="#${pre()}media-${x.id}" data-go="media-${x.id}">${icon.down} ${T(S.mdSeeAll).replace('{n}', m.n)} →</a>`;
 }
@@ -789,8 +799,8 @@ document.getElementById('menu').addEventListener('click', (e) => {
   e.currentTarget.setAttribute('aria-expanded', open ? 'true' : 'false');
 });
 window.addEventListener('afterprint', () => document.body.classList.remove('wl'));
-const FB = {}; D.tours.forEach((x) => { if (x.fbImg) { FB[x.img] = x.fbImg; FB[x.hero] = x.fbHero; } });
-document.addEventListener('error', (e) => { const im = e.target; if (im.tagName === 'IMG' && !im.dataset.fb && FB[im.getAttribute('src')]) { im.dataset.fb = 1; im.src = FB[im.getAttribute('src')]; } }, true);
+const FB = {}; D.tours.forEach((x) => { if ('fbImg' in x) { FB[x.img] = x.fbImg; FB[x.hero] = x.fbHero; } });
+document.addEventListener('error', (e) => { const im = e.target; if (im.tagName === 'IMG' && !im.dataset.fb && im.getAttribute('src') in FB) { im.dataset.fb = 1; if (FB[im.getAttribute('src')]) im.src = FB[im.getAttribute('src')]; else im.style.visibility = 'hidden'; } }, true);
 window.addEventListener('hashchange', () => render(true));
 window.addEventListener('popstate', () => render(true));
 window.addEventListener('scroll', () => document.getElementById('top').classList.toggle('s', scrollY > 10), { passive: true });
