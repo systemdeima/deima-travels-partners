@@ -48,8 +48,8 @@
     const world = new THREE.Group(); world.add(group); world.rotation.x = -0.62;
 
     // soft shadow disc under the island
-    const sh = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.28 }));
-    sh.scale.set((x1 - x0) * 0.62, (y1 - y0) * 0.52, 1); sh.position.z = -14; group.add(sh);
+    const sh = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.2 }));
+    sh.scale.set((x1 - x0) * 0.5, (y1 - y0) * 0.42, 1); sh.position.z = -14; group.add(sh);
 
     const scene = new THREE.Scene();
     scene.add(new THREE.HemisphereLight(0xcfe6ff, 0x071e4a, 1.25));
@@ -108,7 +108,7 @@
     function size() {
       const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return;
       renderer.setSize(w, h, false); camera.aspect = w / h;
-      const need = (y1 - y0) * 1.25; camera.position.z = need / 2 / Math.tan((camera.fov * Math.PI) / 360) * (w / h < 0.8 ? 1.25 : 1);
+      const need = (y1 - y0) * 1.02; camera.position.z = need / 2 / Math.tan((camera.fov * Math.PI) / 360) * (w / h < 0.8 ? 1.25 : 1);
       camera.updateProjectionMatrix();
     }
     const ro = new ResizeObserver(size); ro.observe(host); size();
