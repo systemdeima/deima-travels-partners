@@ -11,6 +11,27 @@ const S = {
   heroA: ['Your ground partner in', '스리랑카 현지,', 'スリランカの'],
   heroB: ['Sri Lanka', '믿을 수 있는 지상 파트너', '現地パートナーとして。'],
   heroLead: ['You sell the trip. We run every kilometre on the island: hotels, private chauffeur transport, sightseeing and experiences, from one partner desk in Colombo.', '상품 판매는 귀사가, 섬 안의 모든 일정은 저희가. 호텔, 전용 차량과 기사, 관광과 체험까지 콜롬보의 파트너 데스크 한 곳에서 책임집니다.', '販売は御社、島内のすべての手配は私たちに。ホテル、専用車とドライバー、観光・体験まで、コロンボのパートナーデスクが一括で対応します。'],
+  heroH: ['One island.<br><em>One desk.</em><br>Every detail on the ground.', '스리랑카 전역,<br><em>하나의 데스크</em>가<br>책임집니다', 'スリランカ全土を、<br><em>ひとつのデスク</em>で<br>お引き受けします'],
+  heroLead2: ['You sell the trip. We run every kilometre on the island: hotels, private chauffeur transport, sightseeing and experiences.', '상품 판매는 귀사가, 섬 안의 모든 일정은 저희가. 호텔, 전용 차량과 기사, 관광과 체험까지 맡습니다.', '販売は御社、島内のすべての手配は私たちに。ホテル、専用車とドライバー、観光・体験までお任せください。'],
+  facts: [
+    ['IATA', ['Accredited agent', '공인 대리점', '公認代理店']],
+    ['{n}', ['Ready-to-sell itineraries', '판매용 일정', '販売できる行程']],
+    ['24/7', ['Desk while guests travel', '여행 중 현장 지원', '旅行中の現地サポート']],
+    ['KO · JA', ['Specialist guides', '전문 가이드', '専門ガイド']]
+  ],
+  nowRoute: ['Route on screen', '지금 보는 루트', '表示中のルート'],
+  heroDrag: ['3D · drag to turn', '3D · 드래그해서 돌려 보기', '3D · ドラッグで回転'],
+  intro: ['Published rates for every tour. Quick confirmations. A desk in Colombo that stays with your guests until they fly home.', '모든 투어의 요금은 공개하고, 확정은 빠르게. 귀사의 고객이 출국할 때까지 콜롬보 데스크가 곁을 지킵니다.', 'すべてのツアー料金を公開し、確定はスピーディーに。お客様が出国されるまで、コロンボのデスクが寄り添います。'],
+  introHi: [['Published rates', 'stays with your guests'], ['요금은 공개', '곁을 지킵니다'], ['料金を公開', '寄り添います']],
+  tabSig: ['Signature', '대표 일정', '代表ツアー'], tabReq: ['Price on request', '요금 문의', '料金お問い合わせ'], tabAb: ['Outbound', '해외 여행', '海外旅行'],
+  allTours: ['tours in all', '개 일정', 'ツアー'],
+  swipe: ['Swipe for more', '옆으로 넘겨 더 보기', 'スワイプで他のツアー'],
+  doEy: ['What we handle', '저희가 맡는 일', '私たちが担うこと'],
+  doH: ['One desk for the whole trip', '여행 전체를 하나의 데스크에서', '旅のすべてを、ひとつの窓口で'],
+  chips: [['Airport welcome', '공항 영접', '空港お出迎え'], ['Private vehicle', '전용 차량', '専用車'], ['Hotel confirmation', '호텔 확정', 'ホテル確定'], ['On-trip support', '현장 대응', '現地対応']],
+  t247: ['Any hour of the trip', '여행 중 언제든지', '旅行中いつでも'], t247p: ['The Colombo desk answers your guests and your team around the clock.', '콜롬보 데스크가 고객과 귀사 담당자의 연락을 24시간 받습니다.', 'コロンボのデスクが、お客様と御社のご担当者からのご連絡を24時間お受けします。'],
+  mdMore: ['Open the library', '자료실 열기', 'ライブラリを開く'],
+  cmpOpen: ['Open the comparison table', '전체 투어 비교표 열기', 'ツアー比較表を開く'],
   seeTours: ['See all tours', '전체 투어 보기', 'すべてのツアーを見る'],
   prev: ['Previous', '이전', '前へ'], next: ['Next', '다음', '次へ'],
   trust: [
@@ -215,59 +236,75 @@ const icon = {
 
 /* ---------- views ---------- */
 function vHome() {
-  const slides = D.tours.filter((x) => !x.abroad).map((x, i) => `<button class="slide" data-tour="${x.id}"><img src="${x.img}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}"><span><b class="t bb">${T(x.theme)}</b><small>${T(durOf(x))}</small></span></button>`).join('');
-  const trust = S.trust.map(([a, b]) => `<li class="card"><span class="ib">${icon.check}</span><span><b>${T(a)}</b><small>${T(b)}</small></span></li>`).join('');
-  const card = (x) => `<button class="tc" data-tour="${x.id}">
+  const land = D.tours.filter((x) => !x.abroad);
+  const slides = land.map((x, i) => `<button class="slide" data-tour="${x.id}"><img src="${x.img}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}"><span><b class="t">${T(x.theme)}</b><small>${T(durOf(x))}</small></span></button>`).join('');
+  const card = (x, i) => `<button class="tc" data-tour="${x.id}" data-rv style="--i:${i % 4}">
     <div class="ph"><img src="${x.img}" alt="" loading="lazy"><span class="tag l">${T(x.theme)}</span><span class="tag r">${T(durOf(x))}</span>${stk(x)}</div>
     <div class="bd">${x.sample ? `<span class="smpb">${T(S.smpTag)}</span>` : ''}<h3>${T(x.name)}</h3><p class="rt">${icon.pin}${x.route.slice(1, -1).map(P).join(' · ')}</p><p class="bl">${T(x.blurb)}</p>
     <div class="ft2"><span class="pr">${priceTag(x)}</span><span class="pr" style="text-align:right">${T(S.bestFor)}<b style="font-size:14px;white-space:normal">${T(x.best)}</b></span><span class="go">${icon.arrow}</span></div></div></button>`;
-  const cards = D.tours.filter((x) => !x.onreq).map(card).join(''), cards2 = D.tours.filter((x) => x.onreq && !x.abroad).map(card).join(''), cards3 = D.tours.filter((x) => x.abroad).map(card).join('');
+  const groups = [['sig', S.tabSig, D.tours.filter((x) => !x.onreq)], ['req', S.tabReq, D.tours.filter((x) => x.onreq && !x.abroad)], ['ab', S.tabAb, D.tours.filter((x) => x.abroad)]];
+  const tabs = groups.map(([k, n, xs], i) => `<button role="tab" id="tab-${k}" aria-controls="tp-${k}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" data-tab="${k}">${T(n)} <span>${xs.length}</span></button>`).join('');
+  const panels = groups.map(([k, , xs], i) => `<div class="tpanel" role="tabpanel" id="tp-${k}" aria-labelledby="tab-${k}" ${i ? 'hidden' : ''}>${k === 'ab' ? `<p class="tnote">${T(S.abLead)}</p>` : k === 'req' ? `<p class="tnote">${T(S.moreLead)}</p>` : ''}<div class="tgrid g${xs.length}">${xs.map(card).join('')}</div></div>`).join('');
   const rows = D.tours.map((x) => `<tr><td><button data-tour="${x.id}">${T(x.name)}</button></td>
     <td data-l="${T(S.cStops)}">${stopsOf(x).map(P).join(', ')}<br><small class="cdur">${T(durOf(x))}</small></td>
     <td data-l="${T(S.cMom)}">${T(x.moments)}</td>
     <td data-l="${T(S.cPace)}"><span class="pill">${T(x.pace)}</span></td>
     <td data-l="${T(S.cMeals)}">${T(x.meals)}</td>
     <td data-l="${T(S.cPrice)}" class="num">${x.ptxt ? T(x.ptxt) : x.onreq ? `${T(x.sample ? S.smpTag : S.onReq)}` : usd(pp(x))}</td></tr>`).join('');
-  const svcIc = [icon.car, icon.ppl, icon.talk, icon.plane];
-  const svc = S.svc.map(([h, p], i) => `<div class="card"><span class="ib">${svcIc[i]}</span><h3 class="bb">${T(h)}</h3><p>${T(p)}</p></div>`).join('');
+  const marq = ['Sigiriya', 'Kandy', 'Nuwara Eliya', 'Ella', 'Yala Coast', 'Galle', 'Mirissa', 'Anuradhapura', 'Bentota', 'Udawalawe', 'Wilpattu', 'Dambulla'].map((p) => `<span>${P(p)}</span>`).join('<i aria-hidden="true">·</i>');
+  const nPics = Object.values(D.media).reduce((a, m) => a + m.n, 0);
+  const facts = S.facts.map(([k, l], i) => `<div data-rv style="--i:${i}"><b ${k === '{n}' ? `data-count="${D.tours.length}"` : ''}>${k === '{n}' ? D.tours.length : esc(k)}</b><small>${T(l)}</small></div>`).join('');
+  const hi = t(S.introHi);
+  let intro = T(S.intro); hi.forEach((h) => { intro = intro.replace(esc(h), `<mark>${esc(h)}</mark>`); });
+  const first = land[0];
   return `
-<section class="hero"><div class="box">
-<img class="bg" src="img/hero-home.webp" alt="" fetchpriority="high">
-<div class="veil"></div>
-<div class="w in">
-<div>
+<section class="hx" id="hero"><div class="w hxin">
+<div class="hxt">
 <p class="ey ey-line">${T(S.heroEy)}</p>
-<h1 class="bb">${T(S.heroA)} <span class="sc">${T(S.heroB)}</span></h1>
-<p class="lead">${T(S.heroLead)}</p>
-<div class="acts"><button class="btn" data-scroll="tours">${T(S.seeTours)} ${icon.arrow}</button><button class="btn ghost" data-scroll="compare">${T(S.cmpBtn)}</button></div>
+<h1 class="hh" data-split>${t(S.heroH)}</h1>
+<p class="lead">${T(S.heroLead2)}</p>
+<div class="acts"><button class="btn gold mag" data-scroll="tours">${T(S.seeTours)} ${icon.arrow}</button><button class="btn line" data-scroll="compare">${T(S.cmpBtn)}</button></div>
+<div class="hfacts">${facts}</div>
 </div>
-<div class="rail"><div class="dots"></div>
-<div class="track" id="track">${slides}</div>
-<div class="ctrl"><button id="pv" aria-label="${T(S.prev)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M15 6l-6 6 6 6"/></svg></button><button id="nx" aria-label="${T(S.next)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 6l6 6-6 6"/></svg></button><span class="ln"></span><span class="n"><span id="cnt">01</span><small> / ${String(D.tours.length).padStart(2, '0')}</small></span></div>
+<div class="stage" id="stage">
+<div class="isl3d" id="isl3d" aria-hidden="true"></div>
+<span class="drag" hidden>${T(S.heroDrag)}</span>
+<div class="rail"><div class="track" id="track">${slides}</div></div>
+<div class="now"><img id="nowImg" src="${first.img}" alt=""><div><small>${T(S.nowRoute)} · <span id="cnt">01</span> / ${String(land.length).padStart(2, '0')}</small><b id="nowName">${T(first.name)}</b><span id="nowPrice">${priceTag(first)}</span></div>
+<div class="nb"><button id="pv" aria-label="${T(S.prev)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M15 6l-6 6 6 6"/></svg></button><button id="nx" aria-label="${T(S.next)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 6l6 6-6 6"/></svg></button></div></div>
 </div>
-</div></div></section>
-
-<section class="w"><ul class="trust">${trust}</ul></section>
-<section class="w" id="licences" style="padding-top:clamp(28px,4vw,48px);padding-bottom:clamp(40px,5vw,64px)">
-<div class="center"><p class="ey">${T(S.licEy)}</p><h2 class="h2 bb">${T(S.licH)}</h2></div>
-<div class="certs">${D.certs.map((c, i) => `<article class="card cert">
-<button class="thumb" data-cert="${i}" aria-label="${T(S.licView)}: ${T(c.title)}"><img src="${c.img.replace('.jpg', '-t.webp')}" alt="" loading="lazy" decoding="async"></button>
-<div class="cb"><p class="iss">${T(c.issuer)}</p><h3>${T(c.title)}</h3>
-<dl><div><dt>${T(S.holder)}</dt><dd>${esc(c.holder)}</dd></div>${c.rows.map(([k, v]) => `<div><dt>${T(k)}</dt><dd>${T(v)}</dd></div>`).join('')}</dl>
-${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
-<button class="btn ghost" data-cert="${i}">${T(S.licView)}</button></div></article>`).join('')}</div>
-</section>
-
-<section class="dark" id="tours" style="margin-top:28px"><div class="w band">
-<div class="center"><p class="ey">${T(S.toursEy)}</p><h2 class="h2 bb">${T(S.toursA)} <span class="sc">${T(S.toursB)}</span></h2><p class="lead2">${T(S.toursLead)}</p></div>
-<div class="tgrid">${cards}</div>
-<div class="center" style="margin-top:clamp(48px,6vw,72px)"><p class="ey">${T(S.moreEy)}</p><h2 class="h2 bb">${T(S.moreH)}</h2><p class="lead2">${T(S.moreLead)}</p></div>
-<div class="tgrid t5">${cards2}</div>
-<div class="center" style="margin-top:clamp(48px,6vw,72px)"><p class="ey">${T(S.abEy)}</p><h2 class="h2 bb">${T(S.abH)}</h2><p class="lead2">${T(S.abLead)}</p></div>
-<div class="tgrid t4">${cards3}</div>
 </div></section>
 
-<section class="w" id="gallery" style="padding-top:clamp(64px,8vw,96px)"><div class="gal">
+<div class="marq" aria-hidden="true"><div class="mq">${marq}<i>·</i>${marq}<i>·</i></div></div>
+
+<section class="w intro" id="licences">
+<div class="fillwrap"><p class="fill" data-fill>${intro}</p></div>
+<div class="certs2">${D.certs.map((c, i) => `<article class="card cert2" data-rv style="--i:${i}">
+<button class="thumb" data-cert="${i}" aria-label="${T(S.licView)}: ${T(c.title)}"><img src="${c.img.replace('.jpg', '-t.webp')}" alt="" loading="lazy" decoding="async"></button>
+<div><p class="iss">${T(c.issuer)}</p><h3>${T(c.title)}</h3><p class="cr">${c.rows.slice(0, 2).map(([k, v]) => `${T(k)} ${T(v)}`).join(' · ')}</p><button class="lk" data-cert="${i}">${T(S.licView)} →</button></div></article>`).join('')}</div>
+</section>
+
+<section class="w sec" id="tours">
+<div class="shead"><div><p class="ey">${T(S.toursEy)}</p><h2 class="h2 bb">${T(S.toursA)} <span class="sc">${T(S.toursB)}</span></h2></div>
+<div class="tabs" role="tablist" aria-label="${T(S.tours)}">${tabs}</div></div>
+<p class="lead2">${T(S.toursLead)}</p>
+${panels}
+<p class="swipe">${T(S.swipe)} →</p>
+</section>
+
+<section class="sand" id="services"><div class="w sec">
+<p class="ey">${T(S.doEy)}</p><h2 class="h2 bb">${T(S.doH)}</h2>
+<div class="bento">
+<div class="bt b-big" data-rv style="--i:0"><span class="k">${T(S.svc[0][0])}</span><h3>${T(S.svc[0][0])}</h3><p>${T(S.svc[0][1])}</p><div class="chips">${S.chips.map((c) => `<span>${T(c)}</span>`).join('')}</div></div>
+<div class="bt b-w" id="korean-guides" data-rv style="--i:1"><span class="k">${T(S.kgEy)}</span><h3>${T(S.kgH)}</h3><p class="amt"><b>USD 150</b> <span>${T(S.kgPer)} · ${T(S.kgKo)}</span></p><p class="jp">${T(S.kgJp)}: ${T(S.kgOnReq)}</p></div>
+<div class="bt b-sand" data-rv style="--i:2"><span class="k">MICE</span><h3>${T(S.svc[1][0])}</h3><p>${T(S.svc[1][1])}</p><a class="lk" href="#${pre()}mice" data-go="mice">${T(S.mcMore)} →</a></div>
+<div class="bt b-blue b-wide" data-rv style="--i:4"><span class="k">${T(S.pkEy)}</span><h3>${T(S.pkH)}</h3><p>${T(S.pkP).replace('{n}', nPics)}</p><button class="lk" data-go="media">${icon.down} ${T(S.mdMore)}</button></div>
+<div class="bt b-w b-wide" data-rv style="--i:3"><span class="k">24 / 7</span><h3>${T(S.t247)}</h3><p>${T(S.t247p)}</p></div>
+<div class="bt b-w b-wide" data-rv style="--i:5"><span class="k">IATA</span><h3>${T(S.svc[3][0])}</h3><p>${T(S.svc[3][1])}</p></div>
+</div>
+</div></section>
+
+<section class="w" id="gallery" style="padding-top:clamp(64px,8vw,104px)"><div class="gal">
 <div class="gtxt">
 <p class="ey">${T(S.galEy)}</p>
 <h2 class="h2 bb">${T(S.galA)} <span class="sc">${T(S.galB)}</span></h2>
@@ -276,57 +313,35 @@ ${c.note ? `<p class="cn">${T(c.note)}</p>` : ''}
 <div class="gctl"><button id="gprev" aria-label="${T(S.prev)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M15 6l-6 6 6 6"/></svg></button><button id="gplay" aria-label="${T(S.galPause)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path id="gplayic" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button><button id="gnext" aria-label="${T(S.next)}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 6l6 6-6 6"/></svg></button><span class="gnum"><b id="gnum">01</b> / ${String(D.gallery.length).padStart(2, '0')}</span></div>
 <div class="gstrip"><div id="gstrip">${D.gallery.map(([n], i) => `<span data-g="${i}"><img src="img/gallery/g${String(n).padStart(2, '0')}.webp" alt="" draggable="false" loading="lazy"></span>`).join('')}</div></div>
 </div>
-<div class="gbig nz" id="gbig" aria-live="off">${D.gallery.map(([n, c], i) => `<figure class="${i === 0 ? 'on' : ''}"><img src="img/gallery/g${String(n).padStart(2, '0')}.webp" alt="${T(c)}" draggable="false" ${i > 1 ? 'loading="lazy"' : ''}><figcaption>${T(c)}</figcaption></figure>`).join('')}</div>
+<div class="gbig nz" id="gbig" data-reveal aria-live="off">${D.gallery.map(([n, c], i) => `<figure class="${i === 0 ? 'on' : ''}"><img src="img/gallery/g${String(n).padStart(2, '0')}.webp" alt="${T(c)}" draggable="false" ${i > 1 ? 'loading="lazy"' : ''}><figcaption>${T(c)}</figcaption></figure>`).join('')}</div>
 </div></section>
 
-<section class="w" id="korean-guides" style="padding-top:clamp(56px,7vw,80px)"><div class="kg">
-<div><p class="ey">${T(S.kgEy)}</p><h2 class="h2 bb">${T(S.kgH)}</h2><p class="kgp">${T(S.kgP)}</p></div>
-<div class="kgfee"><span class="ib">${icon.talk}</span><p class="kgl">${T(S.kgKo)}</p><p class="amt"><small>USD</small>150</p><p>${T(S.kgFee)}</p><p class="kgl kgj">${T(S.kgJp)}</p><p class="kgr">${T(S.kgOnReq)}</p></div>
-</div></section>
-
-<section class="w" id="compare" style="padding-top:clamp(64px,8vw,96px)">
+<section class="w sec" id="compare">
 <p class="ey">${T(S.cmpEy)}</p><h2 class="h2 bb">${T(S.cmpH)}</h2>
+<details class="cmpd" id="cmpd"><summary>${T(S.cmpOpen)}</summary>
 <div class="cmp"><table><thead><tr><th>${T(S.cTour)}</th><th>${T(S.cStops)}</th><th>${T(S.cMom)}</th><th>${T(S.cPace)}</th><th>${T(S.cMeals)}</th><th style="text-align:right">${T(S.cPrice)}</th></tr></thead><tbody>${rows}</tbody></table></div>
-<p class="note">${T(S.cmpNote)}</p>
+<p class="note">${T(S.cmpNote)}</p></details>
 </section>
 
-<section class="w" style="padding-top:clamp(64px,8vw,96px)">
-<div class="pkband card"><div><p class="ey">${T(S.pkEy)}</p><h2 class="h2 bb">${T(S.pkH)}</h2><p class="pkp">${T(S.pkP).replace('{n}', Object.values(D.media).reduce((a, m) => a + m.n, 0))}</p>
-<button class="btn" data-go="media">${icon.down} ${T(S.pkBtn)}</button></div>
-<div class="pkgrid">${D.tours.filter((x) => D.media[x.id]).slice(0, 8).map((x) => `<button data-go="media-${x.id}" aria-label="${T(S.mdTourH)}: ${T(x.theme)}"><img src="media/${x.id}/t/deima-${x.id}-01.webp" alt="" loading="lazy" decoding="async"><span>${T(x.theme)}</span></button>`).join('')}</div></div>
-</section>
-
-<section class="w" id="travel" style="padding-top:clamp(64px,8vw,96px)">
+<section class="w" id="travel" style="padding-bottom:clamp(64px,8vw,96px)">
 <p class="ey">${T(S.trvEy)}</p><h2 class="h2 bb">${T(S.trvH)}</h2>
-<div class="trv">${S.trv.map(([h, p, k], i) => `<div class="card"><span class="ib">${i ? icon.plane : icon.doc2}</span><p class="k">${esc(k)}</p><h3>${T(h)}</h3><p>${T(p)}</p></div>`).join('')}</div>
+<div class="trv">${S.trv.map(([h, p, k], i) => `<div class="card" data-rv style="--i:${i}"><span class="ib">${i ? icon.plane : icon.doc2}</span><p class="k">${esc(k)}</p><h3>${T(h)}</h3><p>${T(p)}</p></div>`).join('')}</div>
 <p class="note">${T(S.trvNote)}</p>
 </section>
 
-<section class="w" id="services" style="padding-top:clamp(72px,9vw,110px);padding-bottom:clamp(72px,9vw,110px)">
-<div class="center"><p class="ey">${T(S.svcEy)}</p><h2 class="h2 bb">${T(S.svcA)} <span class="sc">${T(S.svcB)}</span></h2></div>
-<div class="svc">${svc}</div>
-<div class="center" style="margin-top:28px"><a class="btn" href="#${pre()}mice" data-go="mice">${T(S.mcMore)} ${icon.arrow}</a></div>
-</section>
-
-<section class="w" id="terms-sum" style="padding-bottom:clamp(64px,8vw,96px)">
-<div class="tsum card">
-<div><p class="ey">${T(S.tmHomeEy)}</p><h2 class="h2 bb">${T(S.tmHomeA)} <span class="sc">${T(S.tmHomeB)}</span></h2>
-<a class="btn" href="#${pre()}terms" data-go="terms" style="margin-top:20px">${T(S.tmRead)} ${icon.arrow}</a></div>
-<ul>${S.tmCards.map(([h, p]) => `<li><b>${T(h)}</b><span>${T(p)}</span></li>`).join('')}</ul>
-</div></section>
-<section class="kit" id="contact"><img src="img/hero-beach.webp" alt="" loading="lazy"><div class="w ctin">
-<div class="cth"><p class="ey" style="color:#9CCBFB">${T(S.ctEy)}</p><h2 class="h2 bb" style="color:#fff">${T(S.ctA)} <span class="sc" style="color:#9CCBFB">${T(S.ctB)}</span></h2><p class="ctl">${T(S.ctLead)}</p></div>
+<section class="ctx" id="contact"><div class="w ctxin">
+<div><p class="ey">${T(S.ctEy)}</p><h2 class="h2 bb">${T(S.ctA)} <span class="sc">${T(S.ctB)}</span></h2><p class="ctl">${T(S.ctLead)}</p>
+<ul class="tms">${S.tmCards.slice(0, 2).map(([h, p]) => `<li><small>${T(h)}</small><b>${T(p)}</b></li>`).join('')}</ul>
+<a class="lk" href="#${pre()}terms" data-go="terms">${T(S.tmRead)} →</a></div>
 <div class="ctc">
-<a class="ct" href="mailto:inboundtravel@deimagroup.com"><span class="ib">${icon.mail}</span><span><small>${T(S.ctMail)}</small><b>inboundtravel@deimagroup.com</b></span></a>
-<div class="ct"><span class="ib">${icon.phone}</span><span><small>${T(S.ctPhone)}</small><b><a href="tel:+94112366966">+94 112 366 966</a><br><a href="tel:+94713321321">+94 713 321 321</a></b></span></div>
+<a class="ct ct1" href="mailto:inboundtravel@deimagroup.com"><span class="ib">${icon.mail}</span><span><small>${T(S.ctMail)}</small><b>inboundtravel@deimagroup.com</b></span>${icon.arrow}</a>
+<div class="ct"><span class="ib">${icon.phone}</span><span><small>${T(S.ctPhone)}</small><b><a href="tel:+94112366966">+94 112 366 966</a> · <a href="tel:+94713321321">+94 713 321 321</a></b></span></div>
 <div class="ct"><span class="ib">${icon.pin2}</span><span><small>${T(S.ctAddr)}</small><b>${T(S.ctAddrV)}</b></span></div>
 </div>
 </div></section>
 <dialog id="certbox" class="certbox"><form method="dialog"><button class="x" aria-label="${T(S.close)}">✕</button></form><img id="certimg" alt=""></dialog>
-
 `;
 }
-
 
 function mapSvg(x) {
   const pr = (lon, lat) => [(lon - 79.55) * 110, (9.95 - lat) * 110];
@@ -725,6 +740,9 @@ function render(scrollTop) {
   if (scrollTop) window.scrollTo(0, 0);
   clearTimeout(galTimer);
   if (view === 'home') { carousel(); galleryInit(); }
+  document.body.classList.toggle('home', view === 'home');
+  if (window.DTmotion) window.DTmotion.init(view);
+  if (window.DTisland) { if (view === 'home') window.DTisland.mount(D, D.tours.find((x) => !x.abroad)); else window.DTisland.unmount(); }
   if (view === 'mice') rfpInit();
   if (view.startsWith('media')) {
     const bx = document.getElementById('mbox'), im = document.getElementById('mimg'), dl = document.getElementById('mdl');
@@ -750,28 +768,45 @@ function guess() {
 
 function chrome() {
   const nav = document.getElementById('nav');
-  const items = [['licences', S.licences], ['tours', S.tours], ['gallery', S.galNav], ['compare', S.compare], ['travel', S.travelNav], ['services', S.services], ['contact', S.ctNav]];
-  items.splice(items.length - 1, 0, ['terms', S.tmNav]);
-  items.splice(items.findIndex((x) => x[0] === 'services') + 1, 0, ['mice', S.mcNav], ['media', S.mdNav]);
-  nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) || (k === 'terms' && view === 'terms') || (k === 'mice' && view === 'mice') || (k === 'media' && view.startsWith('media')) ? 'on' : ''}">${T(s)}</button>`).join('');
+  const items = [['tours', S.tours], ['compare', S.compare], ['services', S.services], ['mice', S.mcNav], ['media', S.mdNav], ['terms', S.tmNav], ['contact', S.ctNav]];
+  nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${k === 'contact' ? 'navct ' : ''}${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) || (k === 'terms' && view === 'terms') || (k === 'mice' && view === 'mice') || (k === 'media' && view.startsWith('media')) ? 'on' : ''}">${T(s)}</button>`).join('');
   document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
 }
 
 function scrollToId(id) {
+  if (id === 'compare') { const cd = document.getElementById('cmpd'); if (cd) cd.open = true; }
   const go = () => { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   if (view !== 'home' && !document.getElementById(id)) { setHash('home'); requestAnimationFrame(go); } else go();
 }
 
 function carousel() {
   const tr = document.getElementById('track'); if (!tr) return;
-  const cnt = document.getElementById('cnt');
-  const step = (d) => { const s = tr.querySelector('.slide'); if (s) tr.scrollBy({ left: d * (s.offsetWidth + 14), behavior: 'smooth' }); };
+  const land = D.tours.filter((x) => !x.abroad);
+  let cur = 0;
+  const show = (i) => {
+    cur = (i + land.length) % land.length; const x = land[cur];
+    document.getElementById('cnt').textContent = String(cur + 1).padStart(2, '0');
+    document.getElementById('nowImg').src = x.img; document.getElementById('nowName').textContent = t(x.name);
+    document.getElementById('nowPrice').innerHTML = priceTag(x);
+    document.getElementById('stage').dataset.tour = x.id;
+    window.dispatchEvent(new CustomEvent('dt-route', { detail: x }));
+  };
+  const step = (d) => {
+    const s = tr.querySelector('.slide');
+    if (s && tr.offsetParent && getComputedStyle(tr).overflowX !== 'visible' && tr.scrollWidth > tr.clientWidth + 4 && !document.getElementById('stage').classList.contains('is3d')) tr.scrollBy({ left: d * (s.offsetWidth + 14), behavior: 'smooth' });
+    else show(cur + d);
+  };
   document.getElementById('pv').onclick = () => step(-1);
   document.getElementById('nx').onclick = () => step(1);
-  tr.addEventListener('scroll', () => { const s = tr.querySelector('.slide'); if (!s) return; const i = Math.round(tr.scrollLeft / (s.offsetWidth + 14)); cnt.textContent = String(Math.min(i + 1, D.tours.length)).padStart(2, '0'); }, { passive: true });
+  tr.addEventListener('scroll', () => { const s = tr.querySelector('.slide'); if (!s) return; const i = Math.round(tr.scrollLeft / (s.offsetWidth + 14)); if (i !== cur) show(Math.min(i, land.length - 1)); }, { passive: true });
   tr.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { step(1); e.preventDefault(); } if (e.key === 'ArrowLeft') { step(-1); e.preventDefault(); } });
+  show(0);
+  /* tour tabs */
+  const tabs = [...document.querySelectorAll('[data-tab]')];
+  const pick = (b, focus) => { tabs.forEach((x) => { const on = x === b; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById('tp-' + x.dataset.tab).hidden = !on; }); if (focus) b.focus(); if (window.DTmotion) window.DTmotion.refresh(); };
+  tabs.forEach((b, i) => { b.onclick = () => pick(b); b.onkeydown = (e) => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); } }; });
+  const cd = document.getElementById('cmpd'); if (cd && matchMedia('(min-width: 900px)').matches) cd.open = true;
 }
-
 
 /* ---------- events ---------- */
 document.addEventListener('click', (e) => {
