@@ -45,7 +45,7 @@
     const isl = new THREE.Mesh(geo, [top, side]);
 
     const group = new THREE.Group(); group.add(isl);
-    const world = new THREE.Group(); world.add(group); world.rotation.x = -Math.PI / 2.35;
+    const world = new THREE.Group(); world.add(group); world.rotation.x = -0.62;
 
     // soft shadow disc under the island
     const sh = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.28 }));
@@ -98,7 +98,7 @@
     addEventListener('dt-route', onRoute);
 
     // drag to turn (limited), gentle float
-    let rotY = -0.28, rotX = 0, tY = -0.28, tX = 0, drag = null;
+    let rotY = -0.12, rotX = 0, tY = -0.12, tX = 0, drag = null;
     const cv = renderer.domElement;
     const down = (e) => { drag = { x: e.clientX, y: e.clientY, ry: tY, rx: tX }; cv.setPointerCapture(e.pointerId); };
     const move = (e) => { if (!drag) return; tY = Math.max(-0.9, Math.min(0.9, drag.ry + (e.clientX - drag.x) / 260)); tX = Math.max(-0.25, Math.min(0.3, drag.rx + (e.clientY - drag.y) / 500)); };
@@ -121,7 +121,7 @@
       const t = (performance.now() - t0) / 1000;
       rotY += (tY - rotY) * 0.08; rotX += (tX - rotX) * 0.08;
       group.rotation.z = rotY + Math.sin(t * 0.35) * 0.04;
-      world.rotation.x = -Math.PI / 2.35 + rotX;
+      world.rotation.x = -0.62 + rotX;
       world.position.y = Math.sin(t * 0.8) * 4;
       renderer.render(scene, camera);
       const w = host.clientWidth, h = host.clientHeight;
