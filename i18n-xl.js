@@ -3595,5 +3595,157 @@ window.DT_XL = {
 "stays with your guests": [
 "er der for jeres gæster",
 "נשאר עם האורחים שלכם"
+],
+"Sri Lanka Championship Golf Experience": [
+"Sri Lanka Championship Golf Experience",
+"חוויית גולף אליפויות בסרי לנקה"
+],
+"Three championship 18-hole rounds at Royal Colombo, Victoria (Digana) and Nuwara Eliya, with Kandy and tea country.": [
+"Tre mesterskabsrunder på 18 huller i Royal Colombo, Victoria (Digana) og Nuwara Eliya, med Kandy og teområderne.",
+"שלושה סבבי אליפות של 18 גומות ברויאל קולומבו, בוויקטוריה (דיגנה) ובנווארה אליה, עם קנדי וארץ התה."
+],
+"A private six-night golf tour across three historic championship courses: Royal Colombo Golf Club (est. 1879), the Donald Steel-designed Victoria Golf Resort above the Victoria Reservoir, and Nuwara Eliya Golf Club (est. 1889) in the tea hills. Two nights in each of Colombo, Kandy (Digana) and Nuwara Eliya, in 5-star and heritage hotels, with the Temple of the Tooth and a tea-estate visit between rounds.": [
+"En privat golfrejse på seks nætter over tre historiske mesterskabsbaner: Royal Colombo Golf Club (grundlagt 1879), Victoria Golf Resort tegnet af Donald Steel over Victoria-reservoiret og Nuwara Eliya Golf Club (grundlagt 1889) i tebakkerne. To nætter hver i Colombo, Kandy (Digana) og Nuwara Eliya på 5-stjernede og historiske hoteller, med Tandens Tempel og et besøg på en teplantage mellem runderne.",
+"טיול גולף פרטי של שישה לילות בשלושה מגרשי אליפות היסטוריים: Royal Colombo Golf Club (נוסד ב-1879), Victoria Golf Resort שתכנן דונלד סטיל מעל מאגר ויקטוריה, ו-Nuwara Eliya Golf Club (נוסד ב-1889) בגבעות התה. שני לילות בכל אחת מהערים קולומבו, קנדי (דיגנה) ונווארה אליה, במלונות 5 כוכבים ומלונות מורשת, עם מקדש השן וביקור באחוזת תה בין הסבבים."
+],
+"Golfers and executive groups": [
+"Golfspillere og ledergrupper",
+"שחקני גולף וקבוצות מנהלים"
+],
+"3 championship 18-hole rounds": [
+"3 mesterskabsrunder på 18 huller",
+"‏3 סבבי אליפות של 18 גומות"
+],
+"Royal Colombo, Victoria and Nuwara Eliya golf clubs, Temple of the Tooth, tea estate and tasting": [
+"Golfklubberne Royal Colombo, Victoria og Nuwara Eliya, Tandens Tempel, teplantage og smagning",
+"מועדוני הגולף רויאל קולומבו, ויקטוריה ונווארה אליה, מקדש השן, אחוזת תה וטעימות"
+],
+"6 nights in 5-star hotels and resorts, sharing a double or twin room": [
+"6 nætter på 5-stjernede hoteller og resorts i delt dobbelt- eller tomandsværelse",
+"‏6 לילות במלונות ובאתרי נופש 5 כוכבים, בחדר זוגי משותף"
+],
+"Daily buffet breakfast at all hotels": [
+"Daglig morgenbuffet på alle hoteller",
+"ארוחת בוקר מזנון כל יום בכל המלונות"
+],
+"3 rounds of 18-hole weekday green fees: Royal Colombo, Victoria Golf Resort and Nuwara Eliya Golf Club": [
+"3 runder greenfee på 18 huller på hverdage: Royal Colombo, Victoria Golf Resort og Nuwara Eliya Golf Club",
+"‏3 סבבי דמי מגרש ל-18 גומות בימי חול: רויאל קולומבו, Victoria Golf Resort ו-Nuwara Eliya Golf Club"
+],
+"Tee times reserved in advance": [
+"Starttider reserveret på forhånd",
+"זמני פתיחה שמורים מראש"
+],
+"Private air-conditioned vehicle (executive, or the luxury upgrade chosen) with an English-speaking chauffeur-guide": [
+"Privat køretøj med aircondition (executive eller den valgte luksusopgradering) med engelsktalende chauffør-guide",
+"רכב פרטי ממוזג (רכב מנהלים או שדרוג היוקרה שנבחר) עם נהג-מדריך דובר אנגלית"
+],
+"VIP airport meet-and-greet; highway tolls, fuel, parking and driver allowances": [
+"VIP-modtagelse i lufthavnen; motorvejsafgifter, brændstof, parkering og chaufførens diæter",
+"קבלת פנים VIP בשדה התעופה; אגרות כבישים, דלק, חניה ודמי שהייה לנהג"
+],
+"Bottled mineral water in the vehicle every day": [
+"Mineralvand i køretøjet hver dag",
+"מים מינרליים ברכב כל יום"
+],
+"All applicable Sri Lankan government taxes and VAT": [
+"Alle gældende srilankanske skatter og moms",
+"כל המיסים הממשלתיים ומע״מ בסרי לנקה"
+],
+"International airfare and Sri Lanka ETA / visa fees": [
+"Internationale flybilletter og gebyrer for ETA/visum til Sri Lanka",
+"טיסות בינלאומיות ודמי ETA / ויזה לסרי לנקה"
+],
+"Lunches, dinners and drinks not stated in the itinerary": [
+"Frokost, middag og drikkevarer, der ikke står i programmet",
+"ארוחות צהריים, ערב ומשקאות שלא צוינו במסלול"
+],
+"Caddie fees, golf buggies and club hire": [
+"Caddiegebyrer, golfvogne og leje af køller",
+"דמי קאדי, עגלות גולף והשכרת מקלות"
+],
+"Weekend and Sri Lankan public-holiday green-fee surcharges (about USD 25–45 per round)": [
+"Tillæg til greenfee i weekender og på srilankanske helligdage (ca. USD 25–45 pr. runde)",
+"תוספת לדמי המגרש בסופי שבוע ובחגים בסרי לנקה (כ-USD 25–45 לסבב)"
+],
+"Entrance tickets to sights (Temple of the Tooth, botanical gardens and others), charged at cost or added on request": [
+"Entré til seværdigheder (Tandens Tempel, botaniske haver m.fl.), betales efter regning eller tilføjes efter ønske",
+"כרטיסי כניסה לאתרים (מקדש השן, הגנים הבוטניים ועוד), לפי עלות בפועל או לפי בקשה"
+],
+"Personal expenses, laundry, spa treatments and tips for chauffeur and caddies": [
+"Personlige udgifter, vask, spabehandlinger og drikkepenge til chauffør og caddies",
+"הוצאות אישיות, כביסה, טיפולי ספא וטיפים לנהג ולקאדים"
+],
+"Travel and medical insurance": [
+"Rejse- og sygeforsikring",
+"ביטוח נסיעות ובריאות"
+],
+"Caddie about USD 20–30 per round (plus tip), shared buggy about USD 35–50 per round, premium club set about USD 45–65 per round, on advance request.": [
+"Caddie ca. USD 20–30 pr. runde (plus drikkepenge), delt golfvogn ca. USD 35–50 pr. runde, premium kølledsæt ca. USD 45–65 pr. runde efter forudgående bestilling.",
+"קאדי כ-USD 20–30 לסבב (בתוספת טיפ), עגלה משותפת כ-USD 35–50 לסבב, סט מקלות פרימיום כ-USD 45–65 לסבב, בהזמנה מראש."
+],
+"Tee times depend on course availability and club tournaments at the time of confirmation.": [
+"Starttider afhænger af ledighed på banen og klubturneringer på bekræftelsestidspunktet.",
+"זמני הפתיחה תלויים בזמינות המגרש ובתחרויות המועדון בעת האישור."
+],
+"Golf dress code is strictly enforced: collared shirts, tailored golf trousers or shorts and soft-spike shoes.": [
+"Golfens påklædningskrav håndhæves strengt: skjorter med krave, golfbukser eller -shorts og sko med bløde spikes.",
+"קוד הלבוש לגולף נאכף בקפדנות: חולצות עם צווארון, מכנסי גולף ארוכים או קצרים ונעלי סוליה רכה."
+],
+"Peak surcharges may apply 20 Dec – 10 Jan and during the Kandy Esala Perahera.": [
+"Der kan komme højsæsontillæg 20. dec. – 10. jan. og under Kandy Esala Perahera.",
+"ייתכנו תוספות עונת שיא בין 20 בדצמבר ל-10 בינואר ובזמן פסטיבל אסלה פרהרה בקנדי."
+],
+"Half-board dinners, the hill-country train (Kandy to Nanu Oya) or helicopter transfers between courses can be added.": [
+"Halvpension med middag, toget i højlandet (Kandy til Nanu Oya) eller helikoptertransfer mellem banerne kan tilføjes.",
+"אפשר להוסיף ארוחות ערב בחצי פנסיון, את רכבת ההרים (קנדי לננו אויה) או הסעות במסוק בין המגרשים."
+],
+"Arrival → Colombo": [
+"Ankomst → Colombo",
+"הגעה ← קולומבו"
+],
+"VIP meet-and-greet at the airport with your chauffeur-guide, then about 45 minutes on the expressway to a 5-star hotel in Colombo. Optional evening drive past Galle Face Green, Independence Square and the Dutch Hospital precinct.": [
+"VIP-modtagelse i lufthavnen med jeres chauffør-guide og derefter ca. 45 minutter ad motorvejen til et 5-stjernet hotel i Colombo. Valgfri aftentur forbi Galle Face Green, Uafhængighedspladsen og Dutch Hospital-kvarteret.",
+"קבלת פנים VIP בשדה התעופה עם הנהג-המדריך, ואז כ-45 דקות בכביש המהיר למלון 5 כוכבים בקולומבו. סיבוב ערב אופציונלי בגאלה פייס גרין, בכיכר העצמאות ובמתחם בית החולים ההולנדי."
+],
+"Royal Colombo Golf Club": [
+"Royal Colombo Golf Club",
+"Royal Colombo Golf Club"
+],
+"Morning round of 18 holes at Royal Colombo (par 71, 6,530 yards), a tree-lined parkland course founded in 1879. Afternoon free, or Geoffrey Bawa’s Number 11, Gangaramaya Temple or One Galle Face.": [
+"Formiddagsrunde på 18 huller i Royal Colombo (par 71, 6.530 yards), en parkbane med træer grundlagt i 1879. Fri eftermiddag eller Geoffrey Bawas Number 11, Gangaramaya-templet eller One Galle Face.",
+"סבב בוקר של 18 גומות ברויאל קולומבו (פאר 71, ‏6,530 יארד), מגרש פארק מוקף עצים שנוסד ב-1879. אחר הצהריים חופשי, או Number 11 של ג׳פרי באווה, מקדש גנגרמאיה או One Galle Face."
+],
+"About 3.5–4 hours to the hill capital, stopping at the Peradeniya Botanical Gardens. Evening visit to the Temple of the Tooth during the pooja ceremony and a Kandyan dance show.": [
+"Ca. 3,5–4 timer til bjergenes hovedstad med stop i den botaniske have i Peradeniya. Aftenbesøg i Tandens Tempel under puja-ceremonien og en kandyansk danseforestilling.",
+"כ-3.5–4 שעות לבירת ההרים, עם עצירה בגנים הבוטניים בפרדניה. ביקור ערב במקדש השן בזמן טקס הפוג׳ה ומופע ריקוד קנדיאני."
+],
+"Victoria Golf Resort, Digana": [
+"Victoria Golf Resort, Digana",
+"Victoria Golf Resort, דיגנה"
+],
+"18 holes at Victoria Golf Resort (par 73, 6,933 yards), designed by Donald Steel above the Victoria Reservoir with the Knuckles range behind. Afternoon at the clubhouse, pool or an optional Ayurvedic spa.": [
+"18 huller på Victoria Golf Resort (par 73, 6.933 yards), tegnet af Donald Steel over Victoria-reservoiret med Knuckles-bjergene bagved. Eftermiddag i klubhuset, ved poolen eller med valgfri ayurvedisk spa.",
+"‏18 גומות ב-Victoria Golf Resort (פאר 73, ‏6,933 יארד), שתכנן דונלד סטיל מעל מאגר ויקטוריה ורכס נאקלס ברקע. אחר הצהריים בבית המועדון, בבריכה או בספא איורוודי אופציונלי."
+],
+"About 2.5–3 hours up into the tea country. A private tour and master-led tasting at a working tea estate, then Gregory Lake or English high tea at The Grand Hotel.": [
+"Ca. 2,5–3 timer op i teområderne. En privat rundvisning og smagning med en tekender på en aktiv teplantage og derefter Gregory Lake eller engelsk high tea på The Grand Hotel.",
+"כ-2.5–3 שעות עלייה לארץ התה. סיור פרטי וטעימה בהנחיית מומחה באחוזת תה פעילה, ואז אגם גרגורי או תה מנחה אנגלי ב-The Grand Hotel."
+],
+"Nuwara Eliya Golf Club": [
+"Nuwara Eliya Golf Club",
+"Nuwara Eliya Golf Club"
+],
+"Morning round at Nuwara Eliya Golf Club (par 71, 6,070 yards), a hill classic founded in 1889 with narrow cypress-lined fairways and fast greens. Afternoon at Hakgala Botanical Garden or by the fire in the club lounge.": [
+"Formiddagsrunde i Nuwara Eliya Golf Club (par 71, 6.070 yards), en bjergklassiker fra 1889 med smalle fairways kantet af cypresser og hurtige greens. Eftermiddag i Hakgala Botanical Garden eller ved pejsen i klubbens lounge.",
+"סבב בוקר ב-Nuwara Eliya Golf Club (פאר 71, ‏6,070 יארד), קלאסיקה הררית משנת 1889 עם מסלולים צרים מוקפי ברושים וגרינים מהירים. אחר הצהריים בגן הבוטני הקגלה או ליד האח בטרקלין המועדון."
+],
+"Nuwara Eliya → airport": [
+"Nuwara Eliya → lufthavnen",
+"נווארה אליה ← שדה התעופה"
+],
+"About 5–5.5 hours down through the Kitulgala rainforest to Bandaranaike International Airport, arriving at least 3 hours before your flight.": [
+"Ca. 5–5,5 timer ned gennem regnskoven ved Kitulgala til Bandaranaike International Airport med ankomst mindst 3 timer før flyafgang.",
+"כ-5–5.5 שעות ירידה דרך יער הגשם של קיטולגאלה לנמל התעופה הבינלאומי בנדרנאיקה, עם הגעה לפחות 3 שעות לפני הטיסה."
 ]
 };

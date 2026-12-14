@@ -39,6 +39,16 @@ const S = {
   bldP: ['Pick dates, group size and interests, place stops on the map of Sri Lanka and send the plan to the partner desk. You get a priced quotation, usually within one working day.', '날짜, 인원, 관심사를 고르고 스리랑카 지도에 방문지를 놓은 뒤 파트너 데스크로 보내세요. 보통 영업일 기준 하루 안에 요금이 포함된 견적을 받습니다.', '日程、人数、関心を選び、スリランカの地図に訪問先を置いてパートナーデスクに送るだけ。通常1営業日以内に料金入りのお見積もりをお送りします。', 'Vælg datoer, gruppestørrelse og interesser, sæt stop på kortet over Sri Lanka, og send planen til partnerkontoret. I får et tilbud med priser, som regel inden for én arbejdsdag.', 'בחרו תאריכים, גודל קבוצה ותחומי עניין, סמנו עצירות על מפת סרי לנקה ושלחו את התוכנית לדלפק השותפים. תקבלו הצעת מחיר, בדרך כלל תוך יום עבודה אחד.'],
   bldPts: [['6 easy steps', '쉬운 6단계', 'かんたん6ステップ', '6 lette trin', '6 שלבים פשוטים'], ['21 places on the map', '지도 위 21곳', '地図上の21か所', '21 steder på kortet', '21 מקומות במפה'], ['Saved on your device', '기기에 자동 저장', '端末に自動保存', 'Gemmes på jeres enhed', 'נשמר במכשיר שלכם']],
   bldTour: ['Change this route in the trip builder', '일정 빌더에서 이 경로 바꾸기', '旅程ビルダーでこのルートを変更', 'Ret ruten i rejsebyggeren', 'שינוי המסלול בבונה המסלולים'],
+  gtFrom: ['per person · 6 golfers sharing · executive vehicle', '1인 · 골퍼 6명 2인 1실 · 이그제큐티브 차량', '1名 · ゴルファー6名（2名1室）· エグゼクティブ車両', 'pr. person · 6 golfspillere i delt værelse · executive-bil', 'לאדם · 6 שחקני גולף בחדר משותף · רכב מנהלים'],
+  gtPax: ['Golfers', '골퍼', 'ゴルファー', 'Golfspillere', 'שחקני גולף'],
+  gtExe: ['Executive', '이그제큐티브', 'エグゼクティブ', 'Executive', 'מנהלים'],
+  gtExeV: ['Toyota Prius / KDH high-roof van', '토요타 프리우스 / KDH 하이루프 밴', 'トヨタ・プリウス／KDHハイルーフバン', 'Toyota Prius / KDH-varevogn med højt tag', 'טויוטה פריוס / ואן KDH גבוה'],
+  gtLux: ['Luxury fleet', '럭셔리 차량', 'ラグジュアリー車両', 'Luksusbil', 'רכב יוקרה'],
+  gtLuxV: ['Mercedes E-Class / Toyota Alphard / luxury SUV', '메르세데스 E클래스 / 토요타 알파드 / 럭셔리 SUV', 'メルセデスEクラス／トヨタ・アルファード／高級SUV', 'Mercedes E-klasse / Toyota Alphard / luksus-SUV', 'מרצדס E / טויוטה אלפרד / רכב שטח יוקרתי'],
+  gtSgl: ['Single room supplement', '싱글룸 추가 요금', 'シングルルーム追加料金', 'Tillæg for enkeltværelse', 'תוספת לחדר יחיד'],
+  gtUp: ['Luxury vehicle upgrade · per vehicle, 7 days', '럭셔리 차량 업그레이드 · 차량당 7일', 'ラグジュアリー車両へのアップグレード · 1台あたり7日間', 'Opgradering til luksusbil · pr. køretøj, 7 dage', 'שדרוג לרכב יוקרה · לרכב, 7 ימים'],
+  gtCap: ['golfers', '명', '名', 'golfspillere', 'שחקנים'],
+  gtNote: ['USD per person sharing a double or twin room: 5-star hotels with breakfast, 3 rounds of 18-hole green fees, private chauffeur-guide and taxes. Korean guide USD 150 per day. Peak dates (20 Dec – 10 Jan, Kandy Esala Perahera) may carry a surcharge.', '더블/트윈 2인 1실 기준 1인 USD 요금: 5성급 호텔 조식, 18홀 그린피 3라운드, 전용 기사 겸 가이드, 세금 포함. 한국어 가이드는 1일 USD 150. 성수기(12월 20일~1월 10일, 캔디 에살라 페라헤라)에는 할증이 있을 수 있습니다.', 'ダブル／ツイン2名1室の1名あたりUSD料金：5つ星ホテル（朝食付き）、18ホールのグリーンフィー3ラウンド、専属ドライバーガイド、税金込み。韓国語ガイドは1日USD 150。繁忙期（12月20日〜1月10日、キャンディのエサラ・ペラヘラ）は割増の場合があります。', 'USD pr. person i delt dobbelt- eller tomandsværelse: 5-stjernede hoteller med morgenmad, 3 runder greenfee på 18 huller, privat chauffør-guide og skatter. Koreansk guide USD 150 pr. dag. I højsæsonen (20. dec. – 10. jan., Kandy Esala Perahera) kan der komme tillæg.', 'USD לאדם בחדר זוגי משותף: מלונות 5 כוכבים עם ארוחת בוקר, 3 סבבי גולף של 18 גומות, נהג-מדריך פרטי ומיסים. מדריך דובר קוריאנית USD 150 ליום. בעונת השיא (20 בדצמבר – 10 בינואר, אסלה פרהרה בקנדי) ייתכן תוספת.'],
   seeTours: ['See all tours', '전체 투어 보기', 'すべてのツアーを見る'],
   prev: ['Previous', '이전', '前へ'], next: ['Next', '다음', '次へ'],
   trust: [
@@ -513,15 +523,20 @@ ${x.rates ? `<h2 class="h3 bb grph">${T(S.grpH)}</h2>
 <p class="note">${T(S.terms)}</p>
 </div>
 <aside class="side">
-${x.onreq ? `<div class="price"><p class="ey">${T(S.rateEy)}</p>${x.sample ? `<p class="smpb">${T(S.smpTag)}</p>` : ''}<p class="amt onr">${x.ptxt ? T(x.ptxt) : T(S.onReq)}</p><p>${T(x.pnote || (x.sample ? S.smpNote : S.onReqP))}</p><a class="btn" style="background:#7CC4FA;color:#071E4A;margin-top:12px" href="mailto:inboundtravel@deimagroup.com?subject=${encodeURIComponent('Quote request · ' + x.name[0])}">${T(S.askQ)}</a>
+${x.gt ? `<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${Math.min(...x.gt.rows.map((r) => r[1])).toLocaleString('en-US')}</p><p>${T(S.gtFrom)}</p>
+<table class="gtab"><thead><tr><th>${T(S.gtPax)}</th><th>${T(S.gtExe)}</th><th>${T(S.gtLux)}</th></tr></thead><tbody>${x.gt.rows.map(([n, e, l]) => `<tr><td>${n}</td><td>${usd(e)}</td><td>${usd(l)}</td></tr>`).join('')}</tbody></table>
+<p class="gtv"><b>${T(S.gtExe)}</b> ${T(S.gtExeV)}<br><b>${T(S.gtLux)}</b> ${T(S.gtLuxV)}</p>
+<dl class="rb"><dd><span>${T(S.gtSgl)}</span><b>+ ${usd(x.gt.single)}</b></dd><dt>${T(S.gtUp)}</dt>${x.gt.lux.map(([n, c, p]) => `<dd><span>${T(n)} · ${esc(c)} ${T(S.gtCap)}</span><b>+ ${usd(p)}</b></dd>`).join('')}</dl>
+<p class="peak">${T(S.gtNote)}</p>
+<a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a></div>` : `${x.onreq ? `<div class="price"><p class="ey">${T(S.rateEy)}</p>${x.sample ? `<p class="smpb">${T(S.smpTag)}</p>` : ''}<p class="amt onr">${x.ptxt ? T(x.ptxt) : T(S.onReq)}</p><p>${T(x.pnote || (x.sample ? S.smpNote : S.onReqP))}</p><a class="btn" style="background:#7CC4FA;color:#071E4A;margin-top:12px" href="mailto:inboundtravel@deimagroup.com?subject=${encodeURIComponent('Quote request · ' + x.name[0])}">${T(S.askQ)}</a>
 <a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a></div>` : `<div class="price"><p class="ey">${T(S.rateEy)}</p><p class="amt"><small>USD</small>${pp(x).toLocaleString('en-US')}</p><p>${x.rates ? T(S.rateFrom) : T(S.rateNote)} · ${T(x.meals)}</p>
 ${x.rates ? `<dl class="rb"><dt>${T(S.rbHotel)}</dt><dd><span>${T(S.h4)}</span><b>${usd(x.rates[0])}</b></dd><dd><span>${T(S.h5)}</span><b>${usd(x.rates[1])}</b></dd>
 <dt>${T(S.rbSight)}</dt><dd><span>${T(S.rbPP)}</span><b>${usd(x.xpp)}</b></dd>
 <dt>${T(S.rbTrans)}</dt>${D.transport.map(([n, c, v]) => `<dd><span>${n} ${T(S.paxU)} · ${T(v)}</span><b>${usd(c)}</b></dd>`).join('')}<dd><span>${T(S.busRow)}</span><b>${T(S.busFrom).replace('{b}', D.busPP)}</b></dd></dl>
 <p class="peak">${T(S.peak)}</p>` : ''}<p>${T(S.rateTerms)}</p>
 <a class="tlink noprint" href="#${pre()}terms" data-go="terms">${T(S.tmTour)} →</a>
-</div>`}
-${x.onreq ? '' : calcHtml(x)}
+</div>`}`}
+${x.onreq || x.gt ? '' : calcHtml(x)}
 <div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p><p class="kgj2">${T(S.kgTourJp)}</p></div>
 <div class="card minec" style="padding:22px;font-size:15px;color:#2C3D63"><b style="color:var(--navy)">${T(S.mine)}</b><p style="margin:6px 0 0">${T(S.mineP)}</p>
 ${x.abroad ? '' : `<button class="btn small bldt noprint" data-build="${x.id}">${T(S.bldTour)} ${icon.arrow}</button>`}
@@ -678,7 +693,7 @@ function photoStrip(x) {
   const stp = !D.media[x.id] && D.stock && D.stock[x.id];
   const m = D.media[x.id] || (stp && { n: stp.length }); if (!m) return '';
   const k = Math.min(6, m.n);
-  return `<h2 class="h3 bb">${T(S.mdTourH)}</h2>${stp ? `<p class="note" style="margin-top:-6px">${T(x.id === 'golf' ? S.stkGolf : S.stkNote)}</p>` : ''}
+  return `<h2 class="h3 bb">${T(S.mdTourH)}</h2>${stp ? `<p class="note" style="margin-top:-6px">${T(x.id.startsWith('golf') ? S.stkGolf : S.stkNote)}</p>` : ''}
 <div class="pstrip">${Array.from({ length: k }, (_, i) => `<button data-go="media-${x.id}" aria-label="${T(S.mdView)} ${i + 1}"><img src="${stp ? SU(stp[i][0], 300, 300) : mImg(x.id, i + 1).replace(`deima-${x.id}`, `t/deima-${x.id}`) + '.webp'}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>
 <a class="tlink2 noprint" href="#${pre()}media-${x.id}" data-go="media-${x.id}">${icon.down} ${T(S.mdSeeAll).replace('{n}', m.n)} →</a>`;
 }

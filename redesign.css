@@ -265,3 +265,10 @@ html[lang=he] .thero h1.bb{font-family:'Frank Ruhl Libre',serif;font-weight:900;
 /* visible keyboard focus */
 :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
 .hx :focus-visible,.ctx :focus-visible,.bld :focus-visible,.b-big :focus-visible{outline-color:var(--gold)}
+/* golf price table */
+.gtab{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:14px}
+.gtab th{text-align:start;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--sky,#7CC4FA);padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.18)}
+.gtab td{padding:7px 4px;border-bottom:1px solid rgba(255,255,255,.1);font-variant-numeric:tabular-nums}
+.gtab td:first-child{font-weight:700}
+.gtv{font-size:12.5px;color:#C9D8F0;line-height:1.5}.gtv b{color:#fff}
+.price .rb dd{gap:12px}.price .rb dd b{white-space:nowrap;flex:none}

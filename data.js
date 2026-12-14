@@ -367,6 +367,58 @@ window.DT = {
     ]
   },
   {
+    id: 'golfch', own: true, lbl: { 'Kitulgala': ['end', -8, 18], 'Kandy': ['end', -8, 0] },
+    img: 'https://images.unsplash.com/photo-1699394426296-9c549c27fcaf?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1699394426296-9c549c27fcaf?w=1600&h=900&q=75&auto=format&fit=crop', fbImg: '', fbHero: '', stockCover: true,
+    ptxt: ['USD 1,680', 'USD 1,680', 'USD 1,680'],
+    gt: { rows: [[2, 1890, 2340], [4, 1740, 2190], [6, 1680, 1990]], single: 780, lux: [[['Luxury sedan (Mercedes-Benz E-Class / BMW 5 Series)', '럭셔리 세단 (메르세데스 E클래스 / BMW 5시리즈)', 'ラグジュアリーセダン（メルセデスEクラス／BMW 5シリーズ）', 'Luksussedan (Mercedes-Benz E-klasse / BMW 5-serie)', 'סדאן יוקרה (מרצדס E / BMW סדרה 5)'], '1–2', 900], [['Executive luxury MPV (Toyota Alphard / Vellfire)', '이그제큐티브 럭셔리 MPV (토요타 알파드 / 벨파이어)', 'エグゼクティブ高級ミニバン（トヨタ・アルファード／ヴェルファイア）', 'Luksus-MPV (Toyota Alphard / Vellfire)', 'רכב מנהלים מרווח (טויוטה אלפרד / וולפייר)'], '2–4', 1350], [['Full-size luxury SUV (Land Cruiser Prado / V8)', '대형 럭셔리 SUV (랜드크루저 프라도 / V8)', '大型高級SUV（ランドクルーザー・プラド／V8）', 'Stor luksus-SUV (Land Cruiser Prado / V8)', 'רכב שטח יוקרתי גדול (לנד קרוזר פראדו / V8)'], '2–4', 1400]] },
+    dur: ['7D / 6N', '7일 / 6박', '7日間 / 6泊'], durL: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
+    meals: ['Bed & breakfast', '조식 포함', '朝食付き'],
+    theme: ['Golf', '골프', 'ゴルフ'],
+    name: ['Sri Lanka Championship Golf Experience', '스리랑카 챔피언십 골프 여행', 'スリランカ・チャンピオンシップ・ゴルフ'],
+    blurb: ['Three championship 18-hole rounds at Royal Colombo, Victoria (Digana) and Nuwara Eliya, with Kandy and tea country.', '로열 콜롬보, 빅토리아(디가나), 누와라엘리야의 챔피언십 18홀 3라운드에 캔디와 차 산지까지.', 'ロイヤル・コロンボ、ビクトリア（ディガナ）、ヌワラエリヤで選手権18ホール×3ラウンド。キャンディと紅茶の高原も。'],
+    intro: ['A private six-night golf tour across three historic championship courses: Royal Colombo Golf Club (est. 1879), the Donald Steel-designed Victoria Golf Resort above the Victoria Reservoir, and Nuwara Eliya Golf Club (est. 1889) in the tea hills. Two nights in each of Colombo, Kandy (Digana) and Nuwara Eliya, in 5-star and heritage hotels, with the Temple of the Tooth and a tea-estate visit between rounds.', '역사 깊은 챔피언십 코스 세 곳을 도는 6박 프라이빗 골프 투어입니다. 1879년 개장한 로열 콜롬보 골프 클럽, 빅토리아 저수지 위 도널드 스틸 설계의 빅토리아 골프 리조트, 차 산지의 누와라엘리야 골프 클럽(1889년 개장)에서 라운드합니다. 콜롬보, 캔디(디가나), 누와라엘리야에서 각 2박하며 5성급·헤리티지 호텔에 머물고, 라운드 사이에 불치사와 차 농장을 방문합니다.', '歴史ある選手権コース3つを巡る6泊のプライベートゴルフツアー。1879年創設のロイヤル・コロンボ・ゴルフクラブ、ビクトリア貯水池を望むドナルド・スティール設計のビクトリア・ゴルフリゾート、紅茶の高原にあるヌワラエリヤ・ゴルフクラブ（1889年創設）でプレーします。コロンボ、キャンディ（ディガナ）、ヌワラエリヤに各2泊、5つ星とヘリテージホテルに滞在し、ラウンドの合間に仏歯寺と紅茶農園を訪れます。'],
+    pace: ['Easy to moderate', '여유~보통', 'ゆったり〜標準'], best: ['Golfers and executive groups', '골프 애호가 · 임원 단체', 'ゴルファー・役員グループ'],
+    key: ['3 championship 18-hole rounds', '챔피언십 18홀 3라운드', '選手権18ホール×3'],
+    route: ['Colombo', 'Kandy', 'Nuwara Eliya', 'Kitulgala', 'Colombo'],
+    moments: ['Royal Colombo, Victoria and Nuwara Eliya golf clubs, Temple of the Tooth, tea estate and tasting', '로열 콜롬보·빅토리아·누와라엘리야 골프 클럽, 불치사, 차 농장 견학과 시음', 'ロイヤル・コロンボ、ビクトリア、ヌワラエリヤのゴルフクラブ、仏歯寺、紅茶農園と試飲'],
+    hotels: [['Colombo', 'Cinnamon Grand / Shangri-La Colombo'], ['Colombo', 'Cinnamon Grand / Shangri-La Colombo'], ['Kandy', "Victoria Golf Resort chalets / Earl's Regency"], ['Kandy', "Victoria Golf Resort chalets / Earl's Regency"], ['Nuwara Eliya', 'The Grand Hotel / Heritance Tea Factory'], ['Nuwara Eliya', 'The Grand Hotel / Heritance Tea Factory']],
+    inc: [
+      ['6 nights in 5-star hotels and resorts, sharing a double or twin room', '5성급 호텔·리조트 6박 (더블/트윈 2인 1실)', '5つ星ホテル・リゾート6泊（ダブル／ツイン2名1室）'],
+      ['Daily buffet breakfast at all hotels', '모든 호텔 매일 조식 뷔페', '全ホテルで毎日朝食ビュッフェ'],
+      ['3 rounds of 18-hole weekday green fees: Royal Colombo, Victoria Golf Resort and Nuwara Eliya Golf Club', '평일 18홀 그린피 3라운드: 로열 콜롬보, 빅토리아 골프 리조트, 누와라엘리야 골프 클럽', '平日18ホールのグリーンフィー3ラウンド：ロイヤル・コロンボ、ビクトリア・ゴルフリゾート、ヌワラエリヤ・ゴルフクラブ'],
+      ['Tee times reserved in advance', '티타임 사전 예약', 'ティータイムの事前予約'],
+      ['Private air-conditioned vehicle (executive, or the luxury upgrade chosen) with an English-speaking chauffeur-guide', '영어 기사 겸 가이드가 동행하는 전용 에어컨 차량 (이그제큐티브 또는 선택한 럭셔리 업그레이드)', '英語のドライバーガイド付き専用エアコン車（エグゼクティブまたは選択したラグジュアリー車両）'],
+      ['VIP airport meet-and-greet; highway tolls, fuel, parking and driver allowances', 'VIP 공항 영접, 고속도로 통행료·연료·주차비·기사 수당', 'VIP空港出迎え、高速料金・燃料・駐車料金・ドライバー手当'],
+      ['Bottled mineral water in the vehicle every day', '차량 내 생수 매일 제공', '車内のミネラルウォーター（毎日）'],
+      ['All applicable Sri Lankan government taxes and VAT', '스리랑카 정부 세금 및 부가세 전부', 'スリランカの政府税およびVAT']
+    ],
+    exc: [
+      ['International airfare and Sri Lanka ETA / visa fees', '국제선 항공권, 스리랑카 ETA/비자 비용', '国際線航空券、スリランカETA／ビザ代'],
+      ['Lunches, dinners and drinks not stated in the itinerary', '일정에 없는 점심·저녁·음료', '旅程にない昼食・夕食・飲み物'],
+      ['Caddie fees, golf buggies and club hire', '캐디피, 골프 카트, 클럽 대여', 'キャディ料金、カート、クラブレンタル'],
+      ['Weekend and Sri Lankan public-holiday green-fee surcharges (about USD 25–45 per round)', '주말·스리랑카 공휴일 그린피 할증 (라운드당 약 USD 25~45)', '週末・スリランカの祝日のグリーンフィー割増（1ラウンド約USD 25〜45）'],
+      ['Entrance tickets to sights (Temple of the Tooth, botanical gardens and others), charged at cost or added on request', '관광지 입장료 (불치사, 식물원 등), 실비 또는 요청 시 추가', '観光地の入場料（仏歯寺、植物園など）、実費または依頼に応じて追加'],
+      ['Personal expenses, laundry, spa treatments and tips for chauffeur and caddies', '개인 경비, 세탁, 스파, 기사·캐디 팁', '個人的な費用、洗濯、スパ、ドライバー・キャディへのチップ'],
+      ['Travel and medical insurance', '여행자·의료 보험', '旅行・医療保険']
+    ],
+    tips: [
+      ['Caddie about USD 20–30 per round (plus tip), shared buggy about USD 35–50 per round, premium club set about USD 45–65 per round, on advance request.', '캐디 라운드당 약 USD 20~30(팁 별도), 공용 카트 라운드당 약 USD 35~50, 프리미엄 클럽 세트 라운드당 약 USD 45~65 (사전 요청).', 'キャディ1ラウンド約USD 20〜30（チップ別）、共用カート約USD 35〜50、プレミアムクラブセット約USD 45〜65（事前予約）。'],
+      ['Tee times depend on course availability and club tournaments at the time of confirmation.', '티타임은 예약 확정 시점의 코스 상황과 클럽 대회 일정에 따라 정해집니다.', 'ティータイムは予約確定時のコースの空きとクラブの大会日程によります。'],
+      ['Golf dress code is strictly enforced: collared shirts, tailored golf trousers or shorts and soft-spike shoes.', '골프 복장 규정이 엄격합니다: 깃 있는 셔츠, 골프 바지/반바지, 소프트 스파이크 신발.', 'ゴルフのドレスコードは厳格です：襟付きシャツ、ゴルフ用のパンツ／ショートパンツ、ソフトスパイクシューズ。'],
+      ['Peak surcharges may apply 20 Dec – 10 Jan and during the Kandy Esala Perahera.', '12월 20일~1월 10일과 캔디 에살라 페라헤라 기간에는 성수기 할증이 있을 수 있습니다.', '12月20日〜1月10日とキャンディのエサラ・ペラヘラ期間は繁忙期料金がかかる場合があります。'],
+      ['Half-board dinners, the hill-country train (Kandy to Nanu Oya) or helicopter transfers between courses can be added.', '하프 보드 석식, 고원 열차(캔디→나누오야), 코스 간 헬리콥터 이동을 추가할 수 있습니다.', 'ハーフボードの夕食、高原列車（キャンディ→ナヌオヤ）、コース間のヘリコプター移動も追加できます。']
+    ],
+    days: [
+      [['Arrival → Colombo', '도착 → 콜롬보', '到着 → コロンボ'], ['VIP meet-and-greet at the airport with your chauffeur-guide, then about 45 minutes on the expressway to a 5-star hotel in Colombo. Optional evening drive past Galle Face Green, Independence Square and the Dutch Hospital precinct.', '공항에서 전담 기사 겸 가이드의 VIP 영접 후 고속도로로 약 45분, 콜롬보의 5성급 호텔로 이동합니다. 원하면 저녁에 골페이스 그린, 독립 광장, 더치 호스피털 지구를 둘러봅니다.', '空港で専属ドライバーガイドがVIPお出迎え。高速道路で約45分、コロンボの5つ星ホテルへ。希望に応じて夕方にゴール・フェイス・グリーン、独立記念広場、ダッチ・ホスピタル地区へ。']],
+      [['Royal Colombo Golf Club', '로열 콜롬보 골프 클럽', 'ロイヤル・コロンボ・ゴルフクラブ'], ['Morning round of 18 holes at Royal Colombo (par 71, 6,530 yards), a tree-lined parkland course founded in 1879. Afternoon free, or Geoffrey Bawa’s Number 11, Gangaramaya Temple or One Galle Face.', '1879년 개장한 숲길의 파크랜드 코스 로열 콜롬보(파71, 6,530야드)에서 오전 18홀. 오후는 자유 시간 또는 제프리 바와의 넘버 11, 강가라마야 사원, 원 골페이스 방문.', '1879年創設の並木のパークランドコース、ロイヤル・コロンボ（パー71、6,530ヤード）で午前18ホール。午後は自由行動、またはジェフリー・バワの「ナンバー11」、ガンガラーマ寺院、ワン・ゴール・フェイスへ。']],
+      [['Colombo → Kandy', '콜롬보 → 캔디', 'コロンボ → キャンディ'], ['About 3.5–4 hours to the hill capital, stopping at the Peradeniya Botanical Gardens. Evening visit to the Temple of the Tooth during the pooja ceremony and a Kandyan dance show.', '약 3.5~4시간 이동해 고원의 수도 캔디로. 페라데니야 식물원을 들르고, 저녁에는 푸자 의식 중인 불치사와 캔디안 댄스 공연을 봅니다.', '約3.5〜4時間で丘陵の古都キャンディへ。ペラデニヤ植物園に立ち寄り、夕方はプージャの儀式が行われる仏歯寺とキャンディアンダンスを鑑賞。']],
+      [['Victoria Golf Resort, Digana', '빅토리아 골프 리조트, 디가나', 'ビクトリア・ゴルフリゾート（ディガナ）'], ['18 holes at Victoria Golf Resort (par 73, 6,933 yards), designed by Donald Steel above the Victoria Reservoir with the Knuckles range behind. Afternoon at the clubhouse, pool or an optional Ayurvedic spa.', '너클스 산맥을 배경으로 빅토리아 저수지 위에 도널드 스틸이 설계한 빅토리아 골프 리조트(파73, 6,933야드)에서 18홀. 오후는 클럽하우스, 수영장 또는 선택 아유르베다 스파.', 'ナックルズ山脈を背に、ビクトリア貯水池を望むドナルド・スティール設計のビクトリア・ゴルフリゾート（パー73、6,933ヤード）で18ホール。午後はクラブハウス、プール、またはアーユルヴェーダ・スパ（任意）。']],
+      [['Kandy → Nuwara Eliya', '캔디 → 누와라엘리야', 'キャンディ → ヌワラエリヤ'], ['About 2.5–3 hours up into the tea country. A private tour and master-led tasting at a working tea estate, then Gregory Lake or English high tea at The Grand Hotel.', '약 2.5~3시간 차 산지로 올라갑니다. 운영 중인 차 농장에서 프라이빗 견학과 전문가 시음, 이후 그레고리 호수 산책 또는 그랜드 호텔의 영국식 하이 티.', '約2.5〜3時間で紅茶の高原へ。稼働中の茶園でプライベート見学と専門家による試飲、その後グレゴリー湖の散策かザ・グランドホテルの英国式ハイティー。']],
+      [['Nuwara Eliya Golf Club', '누와라엘리야 골프 클럽', 'ヌワラエリヤ・ゴルフクラブ'], ['Morning round at Nuwara Eliya Golf Club (par 71, 6,070 yards), a hill classic founded in 1889 with narrow cypress-lined fairways and fast greens. Afternoon at Hakgala Botanical Garden or by the fire in the club lounge.', '1889년 개장한 고원의 명문 누와라엘리야 골프 클럽(파71, 6,070야드)에서 오전 라운드. 사이프러스가 늘어선 좁은 페어웨이와 빠른 그린. 오후는 학갈라 식물원 또는 클럽 라운지의 벽난로 곁에서.', '1889年創設の高原の名門、ヌワラエリヤ・ゴルフクラブ（パー71、6,070ヤード）で午前のラウンド。糸杉の並ぶ狭いフェアウェイと速いグリーン。午後はハッガラ植物園か、クラブラウンジの暖炉のそばで。']],
+      [['Nuwara Eliya → airport', '누와라엘리야 → 공항', 'ヌワラエリヤ → 空港'], ['About 5–5.5 hours down through the Kitulgala rainforest to Bandaranaike International Airport, arriving at least 3 hours before your flight.', '키툴갈라 열대우림을 지나 약 5~5.5시간 내려가 반다라나이케 국제공항에 출발 3시간 전까지 도착합니다.', 'キトゥルガラの熱帯雨林を抜けて約5〜5.5時間、出発の3時間前までにバンダラナイケ国際空港へ。']]
+    ]
+  },
+  {
     id: 'golf', own: true, sample: true, onreq: true, lbl: { 'Hambantota': ['end', -8, 4], 'Yala': ['start', 8, 4] },
     img: 'https://images.unsplash.com/photo-1535132011086-b8818f016104?w=900&h=510&q=75&auto=format&fit=crop', hero: 'https://images.unsplash.com/photo-1535132011086-b8818f016104?w=1600&h=900&q=75&auto=format&fit=crop', fbImg: '', fbHero: '', stockCover: true,
     dur: ['7D / 6N', '7일 / 6박', '7日間 / 6泊'], durL: ['7 days / 6 nights', '7일 / 6박', '7日間 / 6泊'],
@@ -616,3 +668,4 @@ window.DT = {
   }
   ]
 };
+window.DT.stock.golfch = window.DT.stock.golf;
