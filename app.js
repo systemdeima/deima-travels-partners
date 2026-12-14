@@ -475,7 +475,7 @@ function vTour(x) {
   const days = x.days.map((d, i) => {
     const h = x.hotels[i];
     const stay = h ? `${T(S.night)} · ${P(h[0])}` : (i === x.days.length - 1 ? T(S.depart) : '');
-    return `<li class="card"><div class="dn"><small>${T(S.day)}</small><b>${d[2] || i + 1}</b></div><div><h4>${dayTitle(d[0])}</h4><p>${T(d[1])}</p>${stay ? `<span class="stay">${icon.bed}${stay}</span>` : ''}</div></li>`;
+    return `<li class="card" data-rv><div class="dn"><small>${T(S.day)}</small><b>${d[2] || i + 1}</b></div><div><h4>${dayTitle(d[0])}</h4><p>${T(d[1])}</p>${stay ? `<span class="stay">${icon.bed}${stay}</span>` : ''}</div></li>`;
   }).join('');
   const two = x.hotels.length && x.hotels[0].length > 2;
   const hot = x.hotels.map((h, i) => `<tr><td>${i + 1}</td><td>${P(h[0])}</td><td>${esc(h[1])}</td>${two ? `<td>${esc(h[2])}</td>` : x.own ? '' : '<td>Deluxe</td>'}</tr>`).join('');
@@ -484,7 +484,7 @@ function vTour(x) {
   return `
 <div class="phead printonly"><img src="img/logo-color.png" alt="Deima Travels" width="499" height="160"><span>Deima Travels &amp; Tours (Pvt) Ltd · 483 Galle Road, Colombo 03<br>inboundtravel@deimagroup.com · +94 112 366 966 · +94 713 321 321</span></div>
 <div class="pwl printonly" id="pwl"></div>
-<section class="thero"><div class="box"><img src="${x.hero}" alt="" fetchpriority="high">${stk(x)}
+<section class="thero"><div class="box" data-reveal><img src="${x.hero}" alt="" fetchpriority="high">${stk(x)}
 <div class="w"><p class="crumb"><button data-go="home" data-then="tours">${T(S.tours)}</button> / ${T(x.theme)}</p><h1 class="bb">${T(x.name)}</h1></div>
 </div></section>
 <div class="w"><dl class="facts">${facts.map(([k, v]) => `<div><dt>${T(k)}</dt><dd>${T(v)}</dd></div>`).join('')}</dl></div>
@@ -495,7 +495,7 @@ ${x.sample ? `<div class="w"><p class="smpbar" role="note">${icon.check}<span><b
 ${x.abroad ? '' : `<h2 class="h3 bb">${T(S.routeH)}</h2>
 <div class="rmap card"><div class="mapbox">${mapSvg(x)}</div><div><ol class="route">${x.route.map((r) => `<li><span>${P(r)}</span></li>`).join('')}</ol><p class="note">${T(S.routeNote)}</p></div></div>`}
 <h2 class="h3 bb">${T(S.daysH)}</h2>
-<ol class="days">${days}</ol>
+<div class="tlw"><span class="tlp" aria-hidden="true"><i></i></span><ol class="days tl">${days}</ol></div>
 ${x.hotels.length ? `<h2 class="h3 bb">${T(S.hotH)}</h2>
 <div class="card htab${two ? ' two' : ''}"><table><thead><tr><th>${T(S.hDay)}</th><th>${T(S.hLoc)}</th>${two ? `<th>${T(S.h4)}</th><th>${T(S.h5)}</th>` : x.own ? `<th>${T(S.hHotelS)}</th>` : `<th>${T(S.hHotel)}</th><th>${T(S.hRoom)}</th>`}</tr></thead><tbody>${hot}</tbody></table></div>
 <p class="note">${T(x.own ? S.hNoteOwn : S.hNote)}</p>` : ''}
@@ -736,12 +736,26 @@ function setHash(v) {
 function savedLang() { try { return localStorage.getItem('dt-lang'); } catch (e) { return null; } }
 function keepLang() { try { localStorage.setItem('dt-lang', lang); } catch (e) { /* storage unavailable */ } }
 
+/* Danish/Hebrew text and the builder's translations load only when a page needs them */
+const loaded = {};
+function loadJs(src) { return loaded[src] || (loaded[src] = new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); })); }
+function needLang(l) {
+  const v = (document.querySelector('script[src^="app.js"]') || {}).src || '', q = v.includes('?') ? v.slice(v.indexOf('?')) : '';
+  const wait = [];
+  if (IX[l] >= 3 && !window.DT_XL) wait.push(loadJs('i18n-xl.js' + q));
+  if (l !== 'en' && !window.DTB_XL) wait.push(loadJs('i18n-builder.js' + q));
+  if (!wait.length) return false;
+  if (IX[l] >= 3 && !window.DT_XL) { document.getElementById('app').style.opacity = '0'; }
+  Promise.all(wait).catch(() => null).then(() => { document.getElementById('app').style.opacity = ''; render(false); });
+  return !!(IX[l] >= 3 && !window.DT_XL);
+}
 const app = document.getElementById('app');
 function render(scrollTop) {
   const r = parse();
   lang = r.l || savedLang() || guess();
   if (!LANGS.includes(lang)) lang = 'en';
   view = r.v;
+  if (needLang(lang)) return;
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
   let html, title = 'Deima Travels Partners';

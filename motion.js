@@ -110,6 +110,13 @@
     }
     document.querySelectorAll('[data-split]').forEach((el) => { if (still) el.classList.add('go'); else split(el); });
     document.querySelectorAll('[data-fill]').forEach((el) => { if (still) el.classList.add('done'); else fill(el); });
+    /* day-by-day progress line on tour pages */
+    const tl = document.querySelector('.tlw');
+    if (tl && !still) {
+      const bar = tl.querySelector('.tlp i');
+      const upd = () => { const r = tl.getBoundingClientRect(), p = Math.max(0, Math.min(1, (innerHeight * 0.6 - r.top) / r.height)); bar.style.transform = `scaleY(${p.toFixed(3)})`; };
+      on(window, 'scroll', upd, { passive: true }); upd();
+    } else if (tl) tl.querySelector('.tlp i').style.transform = 'scaleY(1)';
     if (!still && fine()) {
       document.querySelectorAll('.tc').forEach(tilt);
       document.querySelectorAll('.mag').forEach(magnet);

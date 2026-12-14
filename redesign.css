@@ -244,3 +244,24 @@ html[lang=ko] .bld h3{font-family:'Noto Serif KR',serif;font-weight:700}html[lan
 .bld li{font-size:13.5px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16)}
 @media(max-width:800px){.bld{grid-template-columns:1fr}.bld .btn{justify-self:start}}
 .bldt{margin-top:14px}
+
+/* tour page: hero reveal, facts over the hero, day timeline */
+.thero .box{border-radius:28px}
+.facts{position:relative;z-index:2;margin-top:-34px!important;background:#fff;border-radius:20px;box-shadow:0 24px 50px -30px rgba(11,43,107,.5)}
+.tlw{position:relative}
+.tlp{position:absolute;inset-block:34px 40px;inset-inline-start:50px;width:2px;background:var(--line);border-radius:2px}
+.tlp i{position:absolute;inset:0;background:var(--blue);transform-origin:top;transform:scaleY(0);border-radius:2px}
+.days.tl li{position:relative;background:#fff}
+.days.tl .dn{position:relative;z-index:1;width:58px}
+.days.tl .dn b{display:grid;place-items:center;width:46px;height:46px;margin:4px auto 0;border-radius:50%;background:var(--navy);color:#fff;font-family:'DM Sans',sans-serif;font-weight:700;font-size:18px}
+.days.tl .stay{color:var(--goldink)}
+@media(max-width:600px){.tlp{inset-inline-start:42px}}
+@media print{.tlp{display:none}}
+.thero h1.bb{font-family:Fraunces,Georgia,serif;font-weight:600;text-transform:none;letter-spacing:-.015em;line-height:1.05;font-size:clamp(38px,5vw,72px)}
+html[lang=ko] .thero h1.bb{font-family:'Noto Serif KR',serif;font-weight:900;font-size:clamp(32px,4.2vw,58px);line-height:1.2}
+html[lang=ja] .thero h1.bb{font-family:'Noto Serif JP',serif;font-weight:900;font-size:clamp(30px,4vw,54px);line-height:1.25}
+html[lang=he] .thero h1.bb{font-family:'Frank Ruhl Libre',serif;font-weight:900;line-height:1.15}
+
+/* visible keyboard focus */
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.hx :focus-visible,.ctx :focus-visible,.bld :focus-visible,.b-big :focus-visible{outline-color:var(--gold)}
