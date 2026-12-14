@@ -5,20 +5,21 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Deima Travels Partners">
 <meta property="og:title" content="Deima Travels · Sri Lanka ground partner">
-<meta property="og:description" content="Eight ready-to-sell 7-day Sri Lanka tours, Korean and Japanese guides, MICE and corporate events. English · 한국어 · 日本語">
+<meta property="og:description" content="Eight ready-to-sell 7-day Sri Lanka tours, Korean and Japanese guides, MICE and corporate events. English · 한국어 · 日本語 · Dansk · עברית">
 <meta property="og:image" content="https://systemdeima.github.io/deima-travels-partners/img/og.jpg">
 <meta property="og:url" content="https://systemdeima.github.io/deima-travels-partners/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deima Travels Partners</title>
 <meta name="claude:search" content="A partner website for travel agencies and tour operators who want to sell Sri Lanka tours run by Deima Travels. It shows eight ready-made 7-day tours with day-by-day plans, hotels, prices and inclusions, and a comparison table. Ivory, navy and tea-gold look with serif headings and a 3D island hero, available in English, Korean and Japanese.">
-<meta name="description" content="Deima Travels is your ground partner in Sri Lanka. Eight ready-to-sell 7-day tours, Korean and Japanese guides, MICE and corporate events, and a partner desk in Colombo. English, 한국어, 日本語.">
+<meta name="description" content="Deima Travels is your ground partner in Sri Lanka. Eight ready-to-sell 7-day tours, Korean and Japanese guides, MICE and corporate events, and a partner desk in Colombo. English, 한국어, 日本語, Dansk, עברית.">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Allura&family=DM+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&family=Noto+Serif+KR:wght@600;700;900&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=30">
-<link rel="stylesheet" href="redesign.css?v=30">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Allura&family=DM+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&family=Noto+Serif+KR:wght@600;700;900&family=Noto+Sans+Hebrew:wght@400;500;700;900&family=Frank+Ruhl+Libre:wght@500;700;900&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=32">
+<link rel="stylesheet" href="redesign.css?v=32">
+<link rel="stylesheet" href="builder.css?v=32">
 <style>
 /* VOICE: a confident island ground-handler talking to agency buyers; warm, plain, factual.
    IDEA: a travel brochure you can scan: big photo covers, then every fact in tables and lists.
@@ -76,8 +77,11 @@ html[lang=ko] .h2,html[lang=ja] .h2{font-size:clamp(28px,3.2vw,42px)}
 <a class="logo" href="#" data-go="home" aria-label="Deima Travels home"><img class="lc" src="img/logo-color.png" alt="Deima Travels" width="499" height="160"><img class="lw" src="img/logo-white.png" alt="Deima Travels" width="499" height="160"></a>
 <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <nav class="nav" id="nav" aria-label="Main"></nav>
-<div class="lang" role="group" aria-label="Language">
-<button data-lang="en" lang="en">EN</button><button data-lang="ko" lang="ko">한국어</button><button data-lang="ja" lang="ja">日本語</button>
+<div class="lang">
+<button class="lcur" id="lcur" aria-haspopup="true" aria-expanded="false" aria-controls="lmenu" aria-label="Language"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><b>EN</b><svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M7 10l5 5 5-5"/></svg></button>
+<div class="lmenu" id="lmenu" hidden>
+<button data-lang="en" lang="en" dir="ltr"><span>EN</span>English</button><button data-lang="ko" lang="ko" dir="ltr"><span>KO</span>한국어</button><button data-lang="ja" lang="ja" dir="ltr"><span>JA</span>日本語</button><button data-lang="da" lang="da" dir="ltr"><span>DA</span>Dansk</button><button data-lang="he" lang="he" dir="rtl"><span>HE</span>עברית</button>
+</div>
 </div>
 </div>
 </header>
@@ -93,10 +97,15 @@ html[lang=ko] .h2,html[lang=ja] .h2{font-size:clamp(28px,3.2vw,42px)}
 </style>
 <footer class="ft" id="foot"></footer>
 
-<script src="data.js?v=30"></script>
-<script src="mice.js?v=30"></script>
-<script src="motion.js?v=30"></script>
-<script src="island3d.js?v=30"></script>
-<script src="app.js?v=30"></script>
+<script src="data.js?v=32"></script>
+<script src="i18n-xl.js?v=32"></script>
+<script src="mice.js?v=32"></script>
+<script src="lkpath.js?v=32"></script>
+<script src="i18n-builder.js?v=32"></script>
+<script src="quote.js?v=32"></script>
+<script src="builder.js?v=32"></script>
+<script src="motion.js?v=32"></script>
+<script src="island3d.js?v=32"></script>
+<script src="app.js?v=32"></script>
 </body>
 </html>

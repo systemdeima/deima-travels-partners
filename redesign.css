@@ -200,3 +200,47 @@ html:not(.still) .hh.go .sl{transform:none;opacity:1}
 
 @media (prefers-reduced-motion:reduce){.mq{animation:none}.tc{transform:none!important}.mag{transform:none!important}}
 @media print{.hx,.marq,.isl3d{display:none}}
+
+/* language menu (5 languages) */
+.lang{position:relative;background:none!important;padding:0!important}
+.lang .lcur{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 12px;border-radius:999px;border:0;background:#E6EEF8;color:var(--navy);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.lang .lcur .ic{width:17px;height:17px}.lang .lcur .chev{width:14px;height:14px;opacity:.7}
+body.home .top:not(.glass) .lang .lcur{background:rgba(255,255,255,.14);color:#fff}
+.lmenu{position:absolute;inset-inline-end:0;top:calc(100% + 8px);z-index:60;min-width:190px;background:#fff;border-radius:16px;padding:6px;box-shadow:0 24px 50px -20px rgba(7,30,74,.45),0 0 0 1px var(--line);display:grid;gap:2px}
+.lmenu[hidden]{display:none}
+.lmenu button{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:8px 12px;border:0;border-radius:10px;background:none;color:var(--ink)!important;font:inherit;font-size:15px;font-weight:500;cursor:pointer;text-align:start}
+.lmenu button span{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;color:var(--goldink);width:22px}
+.lmenu button:hover,.lmenu button:focus-visible{background:var(--sand)}
+.lang .lmenu button.on,body.home .top .lang .lmenu button.on{background:var(--navy)!important;color:#fff!important}.lang .lmenu button.on span{color:var(--gold)}
+body.home .top:not(.glass) .lang .lmenu button:not(.on){color:var(--ink)!important;background:none}
+
+/* Danish */
+html[lang=da] .hh{font-size:clamp(44px,5.2vw,78px)}
+
+/* Hebrew (right to left) */
+html[lang=he] body{font-family:'Noto Sans Hebrew','DM Sans',system-ui,sans-serif}
+html[lang=he] .bb,html[lang=he] .hh,html[lang=he] .fill,html[lang=he] .bt h3,html[lang=he] .sc{font-family:'Frank Ruhl Libre','Noto Sans Hebrew',serif;font-style:normal;letter-spacing:0}
+html[lang=he] .hh{font-weight:900;font-size:clamp(40px,5vw,74px);line-height:1.12}
+html[lang=he] .bb{font-weight:700;line-height:1.15}
+html[lang=he] .ey{letter-spacing:0}
+html[dir=rtl] .ic:not(.keep){transform:scaleX(-1)}
+html[dir=rtl] .lang .lcur .ic,html[dir=rtl] .ib .ic{transform:none}
+html[dir=rtl] .marq{direction:ltr}
+html[dir=rtl] .hx::before{right:auto;left:-10%}
+html[dir=rtl] .stage .rail{margin-right:0;margin-left:calc(-1 * clamp(16px,3vw,32px))}
+html[dir=rtl] .cmp th,html[dir=rtl] .cmp td{text-align:right}
+html[dir=rtl] .num,html[dir=rtl] .cmp .num{text-align:left!important}
+html[dir=rtl] .now .nb{margin-left:0;margin-right:6px}
+html[dir=rtl] [dir=ltr],html[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}
+html[lang=da] h1,html[lang=da] h2,html[lang=da] h3,html[lang=da] .bb{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+
+/* trip builder entry */
+.bld{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;background:var(--navy);color:#fff;border-radius:24px;padding:clamp(22px,3vw,36px)}
+.bld .ey{color:var(--gold);margin:0}
+.bld h3{margin:8px 0 0;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(22px,2.4vw,32px);line-height:1.2}
+html[lang=ko] .bld h3{font-family:'Noto Serif KR',serif;font-weight:700}html[lang=ja] .bld h3{font-family:'Noto Serif JP',serif;font-weight:700}html[lang=he] .bld h3{font-family:'Frank Ruhl Libre',serif;font-weight:700}
+.bld p{margin:10px 0 0;color:#C9D8F0;max-width:680px}
+.bld ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.bld li{font-size:13.5px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16)}
+@media(max-width:800px){.bld{grid-template-columns:1fr}.bld .btn{justify-self:start}}
+.bldt{margin-top:14px}

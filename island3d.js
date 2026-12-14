@@ -88,7 +88,7 @@
         const p = at(r), home = r === 'Colombo';
         const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.6, 22, 6), home ? gold : white); stem.rotation.x = Math.PI / 2; stem.position.set(p.x, p.y, p.z + 11); routeG.add(stem);
         const head = new THREE.Mesh(new THREE.SphereGeometry(home ? 5 : 4, 16, 12), home ? gold : white); head.position.set(p.x, p.y, p.z + 24); routeG.add(head);
-        const el = document.createElement('span'); el.textContent = (D.places[r] ? D.places[r][{ en: 0, ko: 1, ja: 2 }[document.documentElement.lang] || 0] : r) || r;
+        const el = document.createElement('span'); el.textContent = window.DTP ? window.DTP(r) : r;
         if (home) el.className = 'home';
         labels.appendChild(el); tags.push([el, head]);
       });

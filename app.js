@@ -1,7 +1,8 @@
 {
 const D = window.DT;
-const LANGS = ['en', 'ko', 'ja'];
-const IX = { en: 0, ko: 1, ja: 2 };
+const LANGS = ['en', 'ko', 'ja', 'da', 'he'];
+const IX = { en: 0, ko: 1, ja: 2, da: 3, he: 4 };
+const LNAME = { en: ['EN', 'English'], ko: ['KO', '한국어'], ja: ['JA', '日本語'], da: ['DA', 'Dansk'], he: ['HE', 'עברית'] };
 
 /* Interface text: [English, Korean, Japanese] */
 const S = {
@@ -32,6 +33,12 @@ const S = {
   t247: ['Any hour of the trip', '여행 중 언제든지', '旅行中いつでも'], t247p: ['The Colombo desk answers your guests and your team around the clock.', '콜롬보 데스크가 고객과 귀사 담당자의 연락을 24시간 받습니다.', 'コロンボのデスクが、お客様と御社のご担当者からのご連絡を24時間お受けします。'],
   mdMore: ['Open the library', '자료실 열기', 'ライブラリを開く'],
   cmpOpen: ['Open the comparison table', '전체 투어 비교표 열기', 'ツアー比較表を開く'],
+  bldBtn: ['Build a custom trip', '맞춤 일정 만들기', 'オーダーメイド旅程を作る', 'Byg en skræddersyet rejse', 'בניית טיול בהתאמה אישית'],
+  bldEy: ['Trip builder', '일정 빌더', '旅程ビルダー', 'Rejsebygger', 'בונה מסלולים'],
+  bldH: ['Not quite the right tour? Build your own route.', '딱 맞는 투어가 없나요? 직접 경로를 만드세요.', 'ぴったりのツアーがなければ、ルートを自分で作れます。', 'Passer ingen af rejserne helt? Byg jeres egen rute.', 'אין טיול שמתאים בדיוק? בנו מסלול משלכם.'],
+  bldP: ['Pick dates, group size and interests, place stops on the map of Sri Lanka and send the plan to the partner desk. You get a priced quotation, usually within one working day.', '날짜, 인원, 관심사를 고르고 스리랑카 지도에 방문지를 놓은 뒤 파트너 데스크로 보내세요. 보통 영업일 기준 하루 안에 요금이 포함된 견적을 받습니다.', '日程、人数、関心を選び、スリランカの地図に訪問先を置いてパートナーデスクに送るだけ。通常1営業日以内に料金入りのお見積もりをお送りします。', 'Vælg datoer, gruppestørrelse og interesser, sæt stop på kortet over Sri Lanka, og send planen til partnerkontoret. I får et tilbud med priser, som regel inden for én arbejdsdag.', 'בחרו תאריכים, גודל קבוצה ותחומי עניין, סמנו עצירות על מפת סרי לנקה ושלחו את התוכנית לדלפק השותפים. תקבלו הצעת מחיר, בדרך כלל תוך יום עבודה אחד.'],
+  bldPts: [['6 easy steps', '쉬운 6단계', 'かんたん6ステップ', '6 lette trin', '6 שלבים פשוטים'], ['21 places on the map', '지도 위 21곳', '地図上の21か所', '21 steder på kortet', '21 מקומות במפה'], ['Saved on your device', '기기에 자동 저장', '端末に自動保存', 'Gemmes på jeres enhed', 'נשמר במכשיר שלכם']],
+  bldTour: ['Change this route in the trip builder', '일정 빌더에서 이 경로 바꾸기', '旅程ビルダーでこのルートを変更', 'Ret ruten i rejsebyggeren', 'שינוי המסלול בבונה המסלולים'],
   seeTours: ['See all tours', '전체 투어 보기', 'すべてのツアーを見る'],
   prev: ['Previous', '이전', '前へ'], next: ['Next', '다음', '次へ'],
   trust: [
@@ -203,7 +210,14 @@ const S = {
 };
 
 let lang = 'en', view = 'home';
-const t = (a) => (Array.isArray(a) ? (a[IX[lang]] ?? a[0]) : a);
+/* Danish and Hebrew come from i18n-xl.js, a dictionary keyed by the English text: { English: [Danish, Hebrew] } */
+const t = (a) => {
+  if (!Array.isArray(a)) return a;
+  const i = IX[lang];
+  if (a[i] != null) return a[i];
+  if (i >= 3 && typeof a[0] === 'string') { const x = window.DT_XL && window.DT_XL[a[0]]; if (x && x[i - 3]) return x[i - 3]; }
+  return a[0];
+};
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const T = (a) => esc(t(a));
 const P = (name) => esc(t(D.places[name] || [name]));
@@ -254,7 +268,7 @@ function vHome() {
   const marq = ['Sigiriya', 'Kandy', 'Nuwara Eliya', 'Ella', 'Yala Coast', 'Galle', 'Mirissa', 'Anuradhapura', 'Bentota', 'Udawalawe', 'Wilpattu', 'Dambulla'].map((p) => `<span>${P(p)}</span>`).join('<i aria-hidden="true">·</i>');
   const nPics = Object.values(D.media).reduce((a, m) => a + m.n, 0);
   const facts = S.facts.map(([k, l], i) => `<div data-rv style="--i:${i}"><b ${k === '{n}' ? `data-count="${D.tours.length}"` : ''}>${k === '{n}' ? D.tours.length : esc(k)}</b><small>${T(l)}</small></div>`).join('');
-  const hi = t(S.introHi);
+  const hi = S.introHi[IX[lang]] || (IX[lang] >= 3 ? S.introHi[0].map((h) => { const x = window.DT_XL && window.DT_XL[h]; return x ? x[IX[lang] - 3] : h; }) : S.introHi[0]);
   let intro = T(S.intro); hi.forEach((h) => { intro = intro.replace(esc(h), `<mark>${esc(h)}</mark>`); });
   const first = land[0];
   return `
@@ -290,6 +304,7 @@ function vHome() {
 <p class="lead2">${T(S.toursLead)}</p>
 ${panels}
 <p class="swipe">${T(S.swipe)} →</p>
+<div class="bld" data-rv><div><p class="ey">${T(S.bldEy)}</p><h3>${T(S.bldH)}</h3><p>${T(S.bldP)}</p><ul>${S.bldPts.map((x) => `<li>${T(x)}</li>`).join('')}</ul></div><button class="btn gold" data-build>${T(S.bldBtn)} ${icon.arrow}</button></div>
 </section>
 
 <section class="sand" id="services"><div class="w sec">
@@ -509,6 +524,7 @@ ${x.rates ? `<dl class="rb"><dt>${T(S.rbHotel)}</dt><dd><span>${T(S.h4)}</span><
 ${x.onreq ? '' : calcHtml(x)}
 <div class="card kgcard"><p class="ey">${T(S.kgAdd)}</p><h3>${T(S.kgShort)}</h3><p class="amt"><small>USD</small>150 <span>${T(S.kgPer)}</span></p><p>${T(S.kgTour)}</p><p class="kgj2">${T(S.kgTourJp)}</p></div>
 <div class="card minec" style="padding:22px;font-size:15px;color:#2C3D63"><b style="color:var(--navy)">${T(S.mine)}</b><p style="margin:6px 0 0">${T(S.mineP)}</p>
+${x.abroad ? '' : `<button class="btn small bldt noprint" data-build="${x.id}">${T(S.bldTour)} ${icon.arrow}</button>`}
 <p class="tct"><a href="mailto:inboundtravel@deimagroup.com">inboundtravel@deimagroup.com</a><br><a href="tel:+94112366966">+94 112 366 966</a> · <a href="tel:+94713321321">+94 713 321 321</a></p></div>
 <div class="card share noprint"><img src="img/qr/${qrName('tour-' + x.id)}.png" alt="QR code" width="120" height="120"><div><h3>${T(S.qrH)}</h3><p>${T(S.qrP)}</p><a href="img/qr/${qrName('tour-' + x.id)}.png" download="Deima-${x.id}-${lang}-QR.png">${T(S.qrDl)}</a></div></div>
 <div class="card prt noprint"><h3>${T(S.prH)}</h3>
@@ -708,7 +724,7 @@ function footer() {
 function pre() { return lang === 'en' ? '' : lang + '-'; }
 function parse() {
   let h = (location.hash || '').slice(1), l = null;
-  const m = h.match(/^(en|ko|ja)(?:-|$)(.*)$/);
+  const m = h.match(/^(en|ko|ja|da|he)(?:-|$)(.*)$/);
   if (m) { l = m[1]; h = m[2]; }
   return { l, v: h || 'home' };
 }
@@ -727,6 +743,7 @@ function render(scrollTop) {
   if (!LANGS.includes(lang)) lang = 'en';
   view = r.v;
   document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
   let html, title = 'Deima Travels Partners';
   if (view.startsWith('tour-') && tour(view.slice(5))) { const x = tour(view.slice(5)); html = vTour(x); title = t(x.name) + ' · Deima Travels'; }
   else if (view === 'media' || view.startsWith('media-')) { html = vMedia(view.slice(6)); title = t(S.mdH) + ' · Deima Travels'; }
@@ -763,14 +780,15 @@ function render(scrollTop) {
 }
 function guess() {
   const n = (navigator.language || 'en').toLowerCase();
-  return n.startsWith('ko') ? 'ko' : n.startsWith('ja') ? 'ja' : 'en';
+  return n.startsWith('ko') ? 'ko' : n.startsWith('ja') ? 'ja' : n.startsWith('da') ? 'da' : (n.startsWith('he') || n.startsWith('iw')) ? 'he' : 'en';
 }
 
 function chrome() {
   const nav = document.getElementById('nav');
   const items = [['tours', S.tours], ['compare', S.compare], ['services', S.services], ['mice', S.mcNav], ['media', S.mdNav], ['terms', S.tmNav], ['contact', S.ctNav]];
   nav.innerHTML = items.map(([k, s]) => `<button data-nav="${k}" class="${k === 'contact' ? 'navct ' : ''}${(k === 'home' && view === 'home') || (k === 'tours' && view.startsWith('tour-')) || (k === 'terms' && view === 'terms') || (k === 'mice' && view === 'mice') || (k === 'media' && view.startsWith('media')) ? 'on' : ''}">${T(s)}</button>`).join('');
-  document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
+  document.querySelectorAll('.lang [data-lang]').forEach((b) => { b.classList.toggle('on', b.dataset.lang === lang); b.setAttribute('aria-current', b.dataset.lang === lang ? 'true' : 'false'); });
+  const lc = document.getElementById('lcur'); if (lc) lc.querySelector('b').textContent = LNAME[lang][0];
 }
 
 function scrollToId(id) {
@@ -812,10 +830,12 @@ function carousel() {
 document.addEventListener('click', (e) => {
   const cb = e.target.closest('[data-cert]');
   if (cb) { const c = D.certs[+cb.dataset.cert]; const d = document.getElementById('certbox'); const im = document.getElementById('certimg'); im.src = c.img; im.alt = t(c.title); try { d.showModal(); } catch (err) { d.setAttribute('open', ''); } return; }
+  const bb = e.target.closest('[data-build]');
+  if (bb && window.DeimaTrip) { e.preventDefault(); const x = bb.dataset.build ? tour(bb.dataset.build) : null; window.DeimaTrip.open(x ? { stops: stopsOf(x), nights: parseInt((durOf(x)[0].match(/\d+/g) || [])[1] || '6', 10) } : {}); return; }
   const el = e.target.closest('[data-tour],[data-go],[data-nav],[data-scroll],[data-lang]');
   if (!el) return;
   const nav = document.getElementById('nav');
-  if (el.dataset.lang) { lang = el.dataset.lang; keepLang(); setHashKeep(); return; }
+  if (el.dataset.lang) { lang = el.dataset.lang; keepLang(); langMenu(false); setHashKeep(); return; }
   e.preventDefault();
   nav.classList.remove('open'); document.getElementById('menu').setAttribute('aria-expanded', 'false');
   if (el.dataset.tour) setHash('tour-' + el.dataset.tour);
@@ -839,5 +859,19 @@ document.addEventListener('error', (e) => { const im = e.target; if (im.tagName 
 window.addEventListener('hashchange', () => render(true));
 window.addEventListener('popstate', () => render(true));
 window.addEventListener('scroll', () => document.getElementById('top').classList.toggle('s', scrollY > 10), { passive: true });
+/* language menu */
+function langMenu(open) {
+  const b = document.getElementById('lcur'), m = document.getElementById('lmenu'); if (!b || !m) return;
+  m.hidden = !open; b.setAttribute('aria-expanded', open);
+  if (open) (m.querySelector('.on') || m.querySelector('button')).focus();
+}
+document.getElementById('lcur').addEventListener('click', (e) => { e.stopPropagation(); langMenu(document.getElementById('lmenu').hidden); });
+document.addEventListener('click', (e) => { if (!e.target.closest('.lang')) langMenu(false); });
+document.getElementById('lmenu').addEventListener('keydown', (e) => {
+  const bs = [...e.currentTarget.querySelectorAll('button')], i = bs.indexOf(document.activeElement);
+  if (e.key === 'Escape') { langMenu(false); document.getElementById('lcur').focus(); }
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); bs[(i + (e.key === 'ArrowDown' ? 1 : -1) + bs.length) % bs.length].focus(); }
+});
 render(false);
+window.DTP = (name) => t(D.places[name] || [name]);
 }
