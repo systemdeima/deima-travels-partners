@@ -15,7 +15,7 @@ const S = {
   heroH: ['One island.<br><em>One desk.</em><br>Every detail on the ground.', '스리랑카 전역,<br><em>하나의 데스크</em>가<br>책임집니다', 'スリランカ全土を、<br><em>ひとつのデスク</em>で<br>お引き受けします'],
   heroLead2: ['You sell the trip. We run every kilometre on the island: hotels, private chauffeur transport, sightseeing and experiences.', '상품 판매는 귀사가, 섬 안의 모든 일정은 저희가. 호텔, 전용 차량과 기사, 관광과 체험까지 맡습니다.', '販売は御社、島内のすべての手配は私たちに。ホテル、専用車とドライバー、観光・体験までお任せください。'],
   facts: [
-    ['IATA', ['Accredited agent', '공인 대리점', '公認代理店']],
+    ['CAA', ['Licensed · B-209', '면허 · B-209', '免許 · B-209', 'Licenseret · B-209', 'בעלי רישיון · B-209']],
     ['{n}', ['Ready-to-sell itineraries', '판매용 일정', '販売できる行程']],
     ['24/7', ['Desk while guests travel', '여행 중 현장 지원', '旅行中の現地サポート']],
     ['KO · JA', ['Specialist guides', '전문 가이드', '専門ガイド']]
@@ -52,7 +52,6 @@ const S = {
   seeTours: ['See all tours', '전체 투어 보기', 'すべてのツアーを見る'],
   prev: ['Previous', '이전', '前へ'], next: ['Next', '다음', '次へ'],
   trust: [
-    [['IATA Accredited', 'IATA 공인', 'IATA公認'], ['Air ticketing in-house', '항공권 자체 발권', '航空券を自社発券']],
     [['CAA licensed', '민간항공청 면허', '民間航空局 免許'], ['Air transport licence B-209', '항공 운송 면허 B-209', '航空運送事業免許 B-209']],
     [['Partner rates', '파트너 요금', 'パートナー料金'], ['Group and series terms', '그룹·시리즈 조건 협의', '団体・シリーズ条件をご相談']],
     [['Airport welcome', '공항 환영 서비스', '空港でのお出迎え'], ['Garlands and meet-and-assist', '화환 환영과 수속 지원', '花輪のお出迎えとサポート']],
@@ -73,10 +72,10 @@ const S = {
     [['Ground handling', '지상 수배', '地上手配'], ['Airport meet-and-greet, hotels from heritage bungalows to beach resorts, and private chauffeurs for any group size.', '공항 영접, 헤리티지 방갈로부터 해변 리조트까지 호텔, 인원에 맞춘 전용 기사 차량.', '空港でのお出迎え、歴史あるバンガローからビーチリゾートまでのホテル、人数に合わせた専用車。']],
     [['Groups, MICE & events', '그룹 · MICE · 이벤트', '団体・MICE・イベント'], ['Incentive trips, conferences and destination weddings, planned end to end on the island.', '인센티브 여행, 컨퍼런스, 데스티네이션 웨딩을 처음부터 끝까지 기획합니다.', '報奨旅行、会議、海外ウェディングを島内で一貫して手配します。']],
     [['Korean & Japanese guides', '한국어 · 일본어 가이드', '韓国語・日本語ガイド'], ['Professional Korean- and Japanese-speaking guides can join any tour or custom itinerary. Korean guides are USD 150 per day; Japanese guide rates on request.', '전문 한국어·일본어 가이드가 모든 투어와 맞춤 일정에 동행합니다. 한국어 가이드는 1일 USD 150, 일본어 가이드 요금은 별도 문의입니다.', 'プロの韓国語・日本語ガイドが、どのツアーやオーダーメイドの行程にも同行します。韓国語ガイドは1日150米ドル、日本語ガイドの料金はお問い合わせください。']],
-    [['Flights, visas & add-ons', '항공 · 비자 · 추가 일정', '航空券・ビザ・追加プラン'], ['IATA ticketing, Sri Lanka visa guidance and a Maldives extension for any tour.', 'IATA 항공권 발권, 스리랑카 비자 안내, 모든 투어에 몰디브 연장 가능.', 'IATA航空券発券、スリランカのビザ案内、どのツアーにもモルディブ延泊を追加可能。']]
+    [['Flights, visas & add-ons', '항공 · 비자 · 추가 일정', '航空券・ビザ・追加プラン'], ['Air ticketing, Sri Lanka visa guidance and a Maldives extension for any tour.', '항공권 발권, 스리랑카 비자 안내, 모든 투어에 몰디브 연장 가능.', '航空券の発券、スリランカのビザ案内、どのツアーにもモルディブ延泊を追加可能。', 'Flybilletter, vejledning om visum til Sri Lanka og en Maldiverne-forlængelse til enhver rejse.', 'כרטוס טיסות, הכוונה לגבי ויזה לסרי לנקה והרחבה למלדיביים לכל טיול.']]
   ],
   fAbout: ['Inbound tours and ground handling across Sri Lanka. A Deima Group company.', '스리랑카 전역의 인바운드 투어와 지상 수배. Deima Group 계열사.', 'スリランカ全土のインバウンドツアーと地上手配。Deima Groupの一員です。'],
-  fLic: ['Licences', '인가', '認可'], fLic1: ['IATA Accredited', 'IATA 공인', 'IATA公認'], fLic2: ['CAA Air Transport Licence B-209', '민간항공청 항공 운송 면허 B-209', '民間航空局 航空運送事業免許 B-209'], fLic3: ['Company No. PV 00215901', '회사 번호 PV 00215901', '会社番号 PV 00215901'],
+  fLic: ['Licences', '인가', '認可'], fLic2: ['CAA Air Transport Licence B-209', '민간항공청 항공 운송 면허 B-209', '民間航空局 航空運送事業免許 B-209'], fLic3: ['Company No. PV 00215901', '회사 번호 PV 00215901', '会社番号 PV 00215901'],
   kgEy: ['For Korean and Japanese groups', '한국·일본 단체 고객을 위해', '韓国・日本からのお客さまに'],
   kgH: ['Korean & Japanese guides', '한국어 · 일본어 전문 가이드', '韓国語・日本語の専門ガイド'],
   kgP: ['Add a professional Korean- or Japanese-speaking guide to any of our tours, or to a custom itinerary, so your guests hear Sri Lanka’s history, food and culture in their own language.', '모든 투어 또는 맞춤 일정에 한국어 또는 일본어 전문 가이드를 추가할 수 있습니다. 고객이 스리랑카의 역사와 음식, 문화를 모국어로 들을 수 있습니다.', 'すべてのツアーやオーダーメイドの行程に、プロの韓国語または日本語ガイドを追加できます。スリランカの歴史や食、文化をお客さまの母国語でご案内します。'],
@@ -325,7 +324,7 @@ ${panels}
 <div class="bt b-sand" data-rv style="--i:2"><span class="k">MICE</span><h3>${T(S.svc[1][0])}</h3><p>${T(S.svc[1][1])}</p><a class="lk" href="#${pre()}mice" data-go="mice">${T(S.mcMore)} →</a></div>
 <div class="bt b-blue b-wide" data-rv style="--i:4"><span class="k">${T(S.pkEy)}</span><h3>${T(S.pkH)}</h3><p>${T(S.pkP).replace('{n}', nPics)}</p><button class="lk" data-go="media">${icon.down} ${T(S.mdMore)}</button></div>
 <div class="bt b-w b-wide" data-rv style="--i:3"><span class="k">24 / 7</span><h3>${T(S.t247)}</h3><p>${T(S.t247p)}</p></div>
-<div class="bt b-w b-wide" data-rv style="--i:5"><span class="k">IATA</span><h3>${T(S.svc[3][0])}</h3><p>${T(S.svc[3][1])}</p></div>
+<div class="bt b-w b-wide" data-rv style="--i:5"><span class="k">${T(S.svc[3][0])}</span><h3>${T(S.svc[3][0])}</h3><p>${T(S.svc[3][1])}</p></div>
 </div>
 </div></section>
 
@@ -729,7 +728,7 @@ function footer() {
   return `<div class="w grid">
 <div><img src="img/logo-white.png" alt="Deima Travels" width="499" height="160" style="height:54px;width:auto"><p>${T(S.fAbout)}</p></div>
 <div><b>${T(S.tours)}</b><p>${D.tours.map((x) => `<a href="#${pre()}tour-${x.id}" data-tour="${x.id}" style="color:rgba(255,255,255,.8);text-decoration:none">${T(x.theme)}</a>`).join('<br>')}</p></div>
-<div><b>${T(S.fLic)}</b><p>${T(S.fLic1)}<br>${T(S.fLic2)}<br>${T(S.fLic3)}<br><a href="#${pre()}terms" data-go="terms" style="color:#7CC4FA">${T(S.tmTitle)}</a></p></div>
+<div><b>${T(S.fLic)}</b><p>${T(S.fLic2)}<br>${T(S.fLic3)}<br><a href="#${pre()}terms" data-go="terms" style="color:#7CC4FA">${T(S.tmTitle)}</a></p></div>
 <div><b>${T(S.ctEy)}</b><p><a href="mailto:inboundtravel@deimagroup.com">inboundtravel@deimagroup.com</a><br><a href="tel:+94112366966" style="color:rgba(255,255,255,.8)">+94 112 366 966</a><br><a href="tel:+94713321321" style="color:rgba(255,255,255,.8)">+94 713 321 321</a><br>No. 483 1/1 Galle Road, Colombo 03</p></div>
 <div class="fqr"><img src="img/qr/${lang === 'en' ? 'home' : lang}.png" alt="QR code" width="104" height="104"><p>${T(S.qrHome)}</p></div>
 </div><div class="w bot">© ${new Date().getFullYear()} Deima Travels &amp; Tours · ${T(S.fTag)}</div>`;

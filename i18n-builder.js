@@ -564,12 +564,6 @@ window.DTB_XL = {
 "Tilføj fly",
 "הוספת טיסות"
 ],
-"Deima's IATA ticketing team adds flight options.": [
-"Deima의 IATA 발권팀이 항공 옵션을 추가합니다.",
-"DeimaのIATA発券チームが航空便の候補を追加します。",
-"Deimas IATA-billetteam tilføjer flymuligheder.",
-"צוות הכרטוס של Deima המוסמך על ידי IATA יוסיף אפשרויות טיסה."
-],
 "Visa / ETA help": [
 "비자 / ETA 지원",
 "ビザ / ETAのサポート",
@@ -2261,5 +2255,11 @@ window.DTB_XL = {
 "電話番号をご確認ください。",
 "Tjek telefonnummeret.",
 "בדקו את מספר הטלפון."
+],
+"Deima's ticketing team adds flight options.": [
+"Deima 발권팀이 항공 옵션을 추가합니다.",
+"Deimaの発券チームが航空便の候補を追加します。",
+"Deimas billetteam tilføjer flymuligheder.",
+"צוות הכרטוס של Deima יוסיף אפשרויות טיסה."
 ]
 };
