@@ -7,6 +7,17 @@
    Settings (keys, folders) are in ~/b2b-config.php, outside the web folder and outside git. */
 declare(strict_types=1);
 $C = require dirname(__DIR__) . '/b2b-config.php';
+/* Fallback for the code mailer: at most once a minute, after this page has been sent to the visitor,
+   e-mail any waiting codes (cron does the same every 2 minutes; this keeps codes moving if cron stops). */
+register_shutdown_function(function () {
+  $lock = dirname(__DIR__) . '/b2b-gate/.mail-run';
+  if (@filemtime($lock) > time() - 60) return;
+  @touch($lock);
+  if (function_exists('litespeed_finish_request')) litespeed_finish_request(); elseif (function_exists('fastcgi_finish_request')) fastcgi_finish_request();
+  if (!defined('B2B_INLINE')) define('B2B_INLINE', 1);
+  $m = dirname(__DIR__) . '/b2b-gate/mailer.php';
+  if (is_file($m)) { try { require $m; } catch (\Throwable $e) { @file_put_contents(dirname(__DIR__) . '/logs/b2b-mailer.log', date('c') . ' gate run failed: ' . $e->getMessage() . "\n", FILE_APPEND); } }
+});
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: same-origin');
 
