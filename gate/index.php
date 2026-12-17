@@ -7,7 +7,6 @@
    Settings (keys, folders) are in ~/b2b-config.php, outside the web folder and outside git. */
 declare(strict_types=1);
 $C = require dirname(__DIR__) . '/b2b-config.php';
-header('X-Robots-Tag: noindex, nofollow, noarchive');
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: same-origin');
 
@@ -67,7 +66,10 @@ function json(array $a, int $code = 200): void { http_response_code($code); head
 $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $path = '/' . ltrim(rawurldecode($path), '/');
 
-if ($path === '/robots.txt') { header('Content-Type: text/plain'); echo "User-agent: *\nDisallow: /\n"; exit; }
+/* Search engines may list the front page (the lock screen with the company introduction); everything behind it needs a code. */
+if ($path === '/robots.txt') { header('Content-Type: text/plain'); echo "User-agent: *\nAllow: /\$\nDisallow: /_gate/\nSitemap: https://business.deima.travel/sitemap.xml\n"; exit; }
+if ($path === '/sitemap.xml') { header('Content-Type: application/xml'); echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://business.deima.travel/</loc></url></urlset>'; exit; }
+if ($path === '/og.jpg') { $f = realpath($C['site'] . '/img/og.jpg'); if ($f) { header('Content-Type: image/jpeg'); header('Cache-Control: public, max-age=86400'); readfile($f); } else http_response_code(404); exit; }
 
 /* ---------- lock screen actions ---------- */
 if ($path === '/_gate/login' && $_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -96,6 +98,7 @@ if (!$p) {
   $isPage = $path === '/' || preg_match('/\.html?$/', $path);
   if (!$isPage) { http_response_code(401); header('Content-Type: text/plain'); header('Cache-Control: no-store'); echo 'Sign in at https://business.deima.travel/'; exit; }
   header('Content-Type: text/html; charset=utf-8'); header('Cache-Control: no-store');
+  if ($path !== '/') header('X-Robots-Tag: noindex');
   readfile(__DIR__ . '/lock.html'); exit;
 }
 
@@ -112,6 +115,7 @@ $types = ['html' => 'text/html; charset=utf-8', 'css' => 'text/css; charset=utf-
   'mp4' => 'video/mp4', 'webm' => 'video/webm', 'txt' => 'text/plain; charset=utf-8', 'webmanifest' => 'application/manifest+json'];
 $ext = strtolower(pathinfo($real, PATHINFO_EXTENSION));
 header('Content-Type: ' . ($types[$ext] ?? 'application/octet-stream'));
+header('X-Robots-Tag: noindex, nofollow');
 header('Cache-Control: private, max-age=' . ($ext === 'html' ? 0 : 3600));
 
 if ($ext === 'html') {
