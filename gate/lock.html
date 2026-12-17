@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Deima Travels Partners</title>
+<link rel="icon" type="image/png" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+Hebrew:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Same brand as the partner site: logo navy and royal blue on sky white; Bebas Neue + DM Sans. */
+:root{--bg:#F3F8FD;--ink:#10224A;--soft:#4A5A7A;--navy:#0B2B6B;--deep:#071E4A;--blue:#1E5BD8;--sky:#7CC4FA;--line:#DCE8F6;--ok:#127A4A;--warn:#B4630A}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:16px/1.55 "DM Sans","Noto Sans KR","Noto Sans JP","Noto Sans Hebrew",system-ui,sans-serif;color:var(--ink);background:var(--deep)}
+.wrap{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.art{position:relative;overflow:hidden;color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:space-between;
+ background:radial-gradient(900px 500px at 20% 110%,rgba(30,91,216,.55),transparent 60%),radial-gradient(700px 420px at 90% -10%,rgba(124,196,250,.35),transparent 60%),linear-gradient(160deg,#0B2B6B,#071E4A 70%)}
+.art::after{content:"";position:absolute;right:-120px;bottom:-140px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(124,196,250,.25);box-shadow:0 0 0 60px rgba(124,196,250,.05),0 0 0 120px rgba(124,196,250,.035)}
+.brand{font:400 30px/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.08em}.brand small{display:block;font:700 11px "DM Sans";letter-spacing:.32em;color:var(--sky);margin-top:6px}
+.art h1{font:400 clamp(48px,6vw,84px)/.92 "Bebas Neue",Impact,sans-serif;letter-spacing:.02em;margin:0 0 18px}
+.art p{max-width:30em;color:#C9D7F0;margin:0}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:#C9D7F0}.facts b{display:block;font:400 30px/1 "Bebas Neue";color:#fff;letter-spacing:.04em}
+.side{background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:40px clamp(20px,5vw,64px)}
+.lang{align-self:flex-end;display:flex;gap:4px;margin-bottom:28px;flex-wrap:wrap}.lang button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;font:700 12.5px "DM Sans";color:var(--soft);cursor:pointer}.lang button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 30px 60px -40px rgba(7,30,74,.5);max-width:460px;width:100%;align-self:center}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--bg);border-radius:14px;padding:4px;margin-bottom:22px}
+.tabs button{border:0;background:none;border-radius:11px;padding:10px 8px;font:700 14px "DM Sans";color:var(--soft);cursor:pointer}.tabs button[aria-selected=true]{background:#fff;color:var(--navy);box-shadow:0 2px 8px rgba(7,30,74,.12)}
+h2{font:400 34px/1 "Bebas Neue";letter-spacing:.03em;margin:0 0 6px;color:var(--navy)}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+input,select{width:100%;min-height:48px;border:1px solid #C9D6EA;border-radius:12px;padding:10px 14px;font:inherit;color:var(--ink);background:#fff}
+input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.code{letter-spacing:.35em;font-weight:700;font-size:20px;text-align:center;text-transform:uppercase}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;margin-top:18px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:700 16px "DM Sans";cursor:pointer}
+.btn.line{background:#fff;color:var(--navy);border:1px solid #C9D6EA}
+.note{font-size:13px;color:var(--soft);margin:14px 0 0}
+.steps{display:grid;gap:8px;margin:4px 0 6px;padding:0;list-style:none;counter-reset:s}.steps li{display:flex;gap:10px;font-size:14px;color:var(--soft)}.steps li::before{counter-increment:s;content:counter(s);flex:none;width:22px;height:22px;border-radius:50%;background:var(--bg);color:var(--navy);font:700 12px/22px "DM Sans";text-align:center}
+.status{border-radius:14px;padding:12px 14px;font-size:14px;margin-top:14px}.status.ok{background:#E8F6EF;color:var(--ok)}.status.wait{background:#FFF4E5;color:var(--warn)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+[hidden]{display:none!important}
+[dir=rtl] .lang{align-self:flex-start}[dir=rtl] .art::after{right:auto;left:-120px}
+html[lang=ko] .art h1,html[lang=ja] .art h1,html[lang=he] .art h1,html[lang=ko] h2,html[lang=ja] h2,html[lang=he] h2{font-family:"Noto Sans KR","Noto Sans JP","Noto Sans Hebrew",sans-serif;font-weight:700;letter-spacing:0;line-height:1.15}
+html[lang=ko] .art h1,html[lang=ja] .art h1,html[lang=he] .art h1{font-size:clamp(34px,4.2vw,56px)}
+.status.err{background:#FDECEC;color:#A12020}
+.btn[disabled]{opacity:.6;cursor:wait}
+/* the 24-hour bar shown on top of the partner site */
+.demoLabel{font:700 11px "DM Sans";letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:34px 0 8px;text-align:center}
+.timer{max-width:460px;width:100%;align-self:center;display:flex;align-items:center;gap:12px;background:var(--deep);color:#fff;border-radius:16px;padding:10px 14px;font-size:14px}
+.timer b{font:400 24px/1 "Bebas Neue";letter-spacing:.06em;color:var(--sky);font-variant-numeric:tabular-nums}
+.timer .bar{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.15);overflow:hidden}.timer .bar i{display:block;height:100%;width:62%;background:linear-gradient(90deg,var(--sky),var(--blue))}
+.timer a{color:#fff;font-weight:700;white-space:nowrap}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}.art{padding:28px 22px;min-height:auto}.art h1{font-size:46px}.facts{display:none}.side{padding:24px 16px 40px}.lang{align-self:center}}
+@media (prefers-reduced-motion:no-preference){.card{animation:in .6s cubic-bezier(.2,.7,.2,1)}@keyframes in{from{opacity:0;transform:translateY(14px)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="art" aria-label="Deima Travels Partners">
+    <div class="brand">DEIMA TRAVELS<small data-i="kick"></small></div>
+    <div>
+      <h1 data-i="h1"></h1>
+      <p data-i="lead"></p>
+      <div class="facts"><div><b>8</b><span data-i="f1"></span></div><div><b>5</b><span data-i="f2"></span></div><div><b>24 h</b><span data-i="f3"></span></div></div>
+    </div>
+    <p style="font-size:13px;color:#8FA6CF" data-i="private"></p>
+  </section>
+
+  <section class="side">
+    <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ko">한국어</button><button data-l="ja">日本語</button><button data-l="da">Dansk</button><button data-l="he">עברית</button></div>
+    <div class="card">
+      <div class="status wait" id="expMsg" hidden data-i="expired"></div>
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-t="p" data-i="tabP"></button>
+        <button role="tab" aria-selected="false" data-t="g" data-i="tabG"></button>
+      </div>
+      <form data-v="p" id="fLogin" novalidate>
+        <h2 data-i="pH"></h2>
+        <p class="sub" data-i="pSub"></p>
+        <label for="pe" data-i="pEmail"></label><input id="pe" name="email" type="email" placeholder="you@agency.com" autocomplete="email" dir="ltr" required>
+        <label for="pc" data-i="pCode"></label><input id="pc" name="code" class="code" placeholder="••••••••" maxlength="12" autocomplete="one-time-code" dir="ltr" required>
+        <button class="btn" type="submit" data-i="pGo"></button>
+        <div class="status" id="pMsg" hidden role="status"></div>
+        <p class="note" data-i="pLost"></p>
+      </form>
+      <div data-v="g" hidden>
+        <form id="fReq" novalidate>
+          <h2 data-i="gH"></h2>
+          <p class="sub" data-i="gSub"></p>
+          <ol class="steps"><li data-i="g1"></li><li data-i="g2"></li><li data-i="g3"></li></ol>
+          <div class="row2"><div><label for="gn" data-i="gName"></label><input id="gn" name="name" autocomplete="name" required></div><div><label for="ga" data-i="gCo"></label><input id="ga" name="company" autocomplete="organization" required></div></div>
+          <label for="ge" data-i="gEmail"></label><input id="ge" name="email" type="email" autocomplete="email" dir="ltr" required>
+          <div class="row2"><div><label for="gc" data-i="gCountry"></label><input id="gc" name="country" autocomplete="country-name"></div><div><label for="gw" data-i="gWeb"></label><input id="gw" name="web" type="url" dir="ltr"></div></div>
+          <input name="website2" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+          <button class="btn" type="submit" data-i="gGo"></button>
+          <div class="status" id="gMsg" hidden role="status"></div>
+        </form>
+        <button class="btn line" type="button" id="haveCode" data-i="gHave"></button>
+      </div>
+    </div>
+  </section>
+</div>
+<script>(function(){
+var S={
+en:{kick:'Partner site',h1:'Your ground partner<br>in Sri Lanka',lead:'Net rates, eight ready-to-sell tours, photo kits and the trip builder — for travel agencies and tour operators we work with.',f1:'ready-to-sell tours',f2:'languages',f3:'guest pass',private:'Private site · not listed on search engines',
+ tabP:'I’m a partner',tabG:'Get a 24-hour pass',pH:'Partner sign-in',pSub:'Use the e-mail you registered with and the partner code Deima Travels sent you.',pEmail:'Registered e-mail',pCode:'Partner code',pGo:'Open the partner site',pLost:'Lost your code? Write to inboundtravel@deimagroup.com and we’ll send a new one.',
+ gH:'24-hour guest pass',gSub:'Not a partner yet? Tell us who you are. Once our team approves, we e-mail you a code that opens the full site for 24 hours.',g1:'Send this short request',g2:'Our partner desk approves it, usually within a working day',g3:'Enter the code from the e-mail — the 24 hours start then',
+ gName:'Your name',gCo:'Agency / company',gEmail:'Work e-mail',gCountry:'Country',gWeb:'Website (optional)',gGo:'Request a 24-hour pass',gHave:'I already have a code',
+ wait:'One moment…',sent:'Request sent. We’ll e-mail {e} as soon as it is approved.',pending:'We already have a request from {e}. We’ll e-mail you as soon as it is approved.',partner:'{e} is a partner e-mail. Sign in with your partner code.',
+ form:'Please fill in your name, company and a valid e-mail.',down:'We can’t reach the server right now. Please try again in a minute.',wrong:'That e-mail and code don’t match.',locked:'Too many tries. Please wait an hour or ask the partner desk for help.',
+ expiredCode:'This 24-hour pass has ended. You can ask for a new one.',expired:'Your 24-hour pass has ended. Ask for a new one below, or sign in as a partner.',loginForm:'Enter your e-mail and the code from the e-mail.'},
+ko:{kick:'파트너 사이트',h1:'스리랑카의<br>현지 파트너',lead:'함께하는 여행사와 투어 운영사를 위한 넷 요금, 바로 판매할 수 있는 8개 투어, 사진 키트와 여행 빌더.',f1:'판매용 투어',f2:'개 언어',f3:'게스트 패스',private:'비공개 사이트 · 검색엔진에 노출되지 않습니다',
+ tabP:'파트너입니다',tabG:'24시간 패스 받기',pH:'파트너 로그인',pSub:'등록한 이메일과 Deima Travels가 보낸 파트너 코드를 입력하세요.',pEmail:'등록 이메일',pCode:'파트너 코드',pGo:'파트너 사이트 열기',pLost:'코드를 잃어버리셨나요? inboundtravel@deimagroup.com 으로 연락 주시면 새 코드를 보내 드립니다.',
+ gH:'24시간 게스트 패스',gSub:'아직 파트너가 아니신가요? 간단히 소개해 주세요. 팀이 승인하면 24시간 동안 전체 사이트를 볼 수 있는 코드를 이메일로 보내 드립니다.',g1:'짧은 요청서를 보냅니다',g2:'파트너 데스크가 승인합니다 (보통 1영업일 이내)',g3:'이메일로 받은 코드를 입력하면 그때부터 24시간이 시작됩니다',
+ gName:'이름',gCo:'여행사 / 회사',gEmail:'업무 이메일',gCountry:'국가',gWeb:'웹사이트 (선택)',gGo:'24시간 패스 요청',gHave:'이미 코드가 있어요',
+ wait:'잠시만요…',sent:'요청을 보냈습니다. 승인되는 대로 {e} 로 이메일을 보내 드립니다.',pending:'{e} 의 요청이 이미 접수되어 있습니다. 승인되면 이메일로 알려 드립니다.',partner:'{e} 은(는) 파트너 이메일입니다. 파트너 코드로 로그인하세요.',
+ form:'이름, 회사, 올바른 이메일을 입력해 주세요.',down:'지금 서버에 연결할 수 없습니다. 잠시 후 다시 시도해 주세요.',wrong:'이메일과 코드가 일치하지 않습니다.',locked:'시도 횟수가 너무 많습니다. 1시간 후에 다시 시도하거나 파트너 데스크에 문의하세요.',
+ expiredCode:'이 24시간 패스는 끝났습니다. 새 패스를 요청할 수 있습니다.',expired:'24시간 패스가 끝났습니다. 아래에서 새 패스를 요청하거나 파트너로 로그인하세요.',loginForm:'이메일과 메일로 받은 코드를 입력하세요.'},
+ja:{kick:'パートナーサイト',h1:'スリランカの<br>現地パートナー',lead:'お取引のある旅行会社・ツアーオペレーター向けに、ネット料金、すぐに販売できる8つのツアー、写真キット、旅程ビルダーをご用意しています。',f1:'販売用ツアー',f2:'言語',f3:'ゲストパス',private:'非公開サイト · 検索エンジンには表示されません',
+ tabP:'パートナーです',tabG:'24時間パスを申し込む',pH:'パートナーログイン',pSub:'登録したメールアドレスと、Deima Travelsからお送りしたパートナーコードを入力してください。',pEmail:'登録メールアドレス',pCode:'パートナーコード',pGo:'パートナーサイトを開く',pLost:'コードをお忘れの場合は inboundtravel@deimagroup.com までご連絡ください。新しいコードをお送りします。',
+ gH:'24時間ゲストパス',gSub:'まだパートナーではありませんか? 会社のことを簡単にお知らせください。承認後、24時間すべてのページを見られるコードをメールでお送りします。',g1:'この簡単な申し込みを送信',g2:'パートナーデスクが承認(通常1営業日以内)',g3:'メールのコードを入力すると、その時点から24時間有効',
+ gName:'お名前',gCo:'旅行会社 / 会社名',gEmail:'会社のメールアドレス',gCountry:'国',gWeb:'ウェブサイト(任意)',gGo:'24時間パスを申し込む',gHave:'コードを持っています',
+ wait:'少々お待ちください…',sent:'申し込みを送信しました。承認され次第 {e} にメールをお送りします。',pending:'{e} からの申し込みはすでに受け付けています。承認され次第メールでお知らせします。',partner:'{e} はパートナーのメールアドレスです。パートナーコードでログインしてください。',
+ form:'お名前、会社名、正しいメールアドレスを入力してください。',down:'現在サーバーに接続できません。少し後にもう一度お試しください。',wrong:'メールアドレスとコードが一致しません。',locked:'試行回数が多すぎます。1時間後にお試しいただくか、パートナーデスクへご連絡ください。',
+ expiredCode:'この24時間パスは終了しました。新しいパスを申し込めます。',expired:'24時間パスが終了しました。下から新しいパスを申し込むか、パートナーとしてログインしてください。',loginForm:'メールアドレスと、メールで届いたコードを入力してください。'},
+da:{kick:'Partnerside',h1:'Din lokale partner<br>i Sri Lanka',lead:'Nettopriser, otte færdige ture klar til salg, fotopakker og rejsebyggeren — til de rejsebureauer og turoperatører, vi arbejder med.',f1:'ture klar til salg',f2:'sprog',f3:'gæstepas',private:'Privat side · vises ikke i søgemaskiner',
+ tabP:'Jeg er partner',tabG:'Få et 24-timers pas',pH:'Log ind som partner',pSub:'Brug den e-mail, du er registreret med, og den partnerkode, Deima Travels har sendt dig.',pEmail:'Registreret e-mail',pCode:'Partnerkode',pGo:'Åbn partnersiden',pLost:'Mistet din kode? Skriv til inboundtravel@deimagroup.com, så sender vi en ny.',
+ gH:'24-timers gæstepas',gSub:'Endnu ikke partner? Fortæl os, hvem du er. Når vores team har godkendt det, sender vi dig en kode, der åbner hele siden i 24 timer.',g1:'Send denne korte forespørgsel',g2:'Vores partnerafdeling godkender den, som regel inden for en arbejdsdag',g3:'Indtast koden fra e-mailen — så starter de 24 timer',
+ gName:'Dit navn',gCo:'Bureau / virksomhed',gEmail:'Arbejdsmail',gCountry:'Land',gWeb:'Hjemmeside (valgfri)',gGo:'Anmod om et 24-timers pas',gHave:'Jeg har allerede en kode',
+ wait:'Et øjeblik …',sent:'Forespørgslen er sendt. Vi skriver til {e}, så snart den er godkendt.',pending:'Vi har allerede en forespørgsel fra {e}. Vi skriver, så snart den er godkendt.',partner:'{e} er en partner-e-mail. Log ind med din partnerkode.',
+ form:'Udfyld navn, virksomhed og en gyldig e-mail.',down:'Vi kan ikke nå serveren lige nu. Prøv igen om et øjeblik.',wrong:'E-mail og kode passer ikke sammen.',locked:'For mange forsøg. Vent en time, eller kontakt partnerafdelingen.',
+ expiredCode:'Dette 24-timers pas er udløbet. Du kan anmode om et nyt.',expired:'Dit 24-timers pas er udløbet. Anmod om et nyt nedenfor, eller log ind som partner.',loginForm:'Indtast din e-mail og koden fra e-mailen.'},
+he:{kick:'אתר שותפים',h1:'השותף המקומי שלכם<br>בסרי לנקה',lead:'מחירי נטו, שמונה טיולים מוכנים למכירה, ערכות תמונות ובונה הטיולים — לסוכנויות הנסיעות ולמפעילי התיירות שאנחנו עובדים איתם.',f1:'טיולים מוכנים למכירה',f2:'שפות',f3:'כרטיס אורח',private:'אתר פרטי · לא מופיע במנועי חיפוש',
+ tabP:'אני שותף',tabG:'כרטיס ל-24 שעות',pH:'כניסת שותפים',pSub:'השתמשו באימייל שאיתו נרשמתם ובקוד השותף ש-Deima Travels שלחה לכם.',pEmail:'אימייל רשום',pCode:'קוד שותף',pGo:'כניסה לאתר השותפים',pLost:'איבדתם את הקוד? כתבו אל inboundtravel@deimagroup.com ונשלח קוד חדש.',
+ gH:'כרטיס אורח ל-24 שעות',gSub:'עדיין לא שותפים? ספרו לנו מי אתם. אחרי אישור הצוות נשלח לכם במייל קוד שפותח את כל האתר ל-24 שעות.',g1:'שלחו את הבקשה הקצרה הזו',g2:'מחלקת השותפים מאשרת, בדרך כלל תוך יום עבודה',g3:'הזינו את הקוד מהמייל — 24 השעות מתחילות אז',
+ gName:'השם שלכם',gCo:'סוכנות / חברה',gEmail:'אימייל עבודה',gCountry:'מדינה',gWeb:'אתר (לא חובה)',gGo:'בקשת כרטיס ל-24 שעות',gHave:'כבר יש לי קוד',
+ wait:'רגע אחד…',sent:'הבקשה נשלחה. נשלח מייל אל {e} ברגע שהיא תאושר.',pending:'כבר קיבלנו בקשה מ-{e}. נשלח מייל ברגע שהיא תאושר.',partner:'{e} הוא אימייל של שותף. היכנסו עם קוד השותף.',
+ form:'מלאו שם, חברה ואימייל תקין.',down:'אין חיבור לשרת כרגע. נסו שוב בעוד רגע.',wrong:'האימייל והקוד אינם תואמים.',locked:'יותר מדי ניסיונות. המתינו שעה או פנו למחלקת השותפים.',
+ expiredCode:'כרטיס ה-24 שעות הזה הסתיים. אפשר לבקש כרטיס חדש.',expired:'כרטיס ה-24 שעות שלכם הסתיים. בקשו כרטיס חדש למטה, או היכנסו כשותפים.',loginForm:'הזינו את האימייל ואת הקוד מהמייל.'}};
+var L='en';try{L=localStorage.getItem('dt-lang')||''}catch(e){}
+if(!S[L]){var n=(navigator.language||'en').slice(0,2);L={ko:'ko',ja:'ja',da:'da',he:'he',iw:'he'}[n]||'en';}
+function t(k){return (S[L]&&S[L][k])||S.en[k]||k}
+function apply(){var h=document.documentElement;h.lang=L;h.dir=L==='he'?'rtl':'ltr';
+ document.querySelectorAll('[data-i]').forEach(function(el){var k=el.getAttribute('data-i');if(k==='h1')el.innerHTML=t(k);else el.textContent=t(k)});
+ document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===L)});}
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-l');try{localStorage.setItem('dt-lang',L)}catch(e){}apply()}});
+function tab(w){document.querySelectorAll('[role=tab]').forEach(function(x){x.setAttribute('aria-selected',x.getAttribute('data-t')===w)});document.querySelectorAll('[data-v]').forEach(function(v){v.hidden=v.getAttribute('data-v')!==w})}
+document.querySelectorAll('[role=tab]').forEach(function(b){b.onclick=function(){tab(b.getAttribute('data-t'))}});
+document.getElementById('haveCode').onclick=function(){tab('p');document.getElementById('pe').focus()};
+function say(id,cls,msg){var m=document.getElementById(id);m.className='status '+cls;m.textContent=msg;m.hidden=false}
+function post(url,form){return fetch(url,{method:'POST',body:new FormData(form),credentials:'same-origin'}).then(function(r){return r.json()})}
+document.getElementById('fLogin').onsubmit=function(e){e.preventDefault();var f=this,b=f.querySelector('.btn');
+ if(!f.email.value.trim()||f.code.value.replace(/[^A-Za-z0-9]/g,'').length<6){say('pMsg','err',t('loginForm'));return}
+ b.disabled=true;say('pMsg','wait',t('wait'));
+ post('/_gate/login',f).then(function(r){if(r.ok){location.replace('/'+location.hash);return}b.disabled=false;say('pMsg','err',t(r.why==='expired'?'expiredCode':r.why==='form'?'loginForm':r.why)||t('wrong'))})
+  .catch(function(){b.disabled=false;say('pMsg','err',t('down'))})};
+document.getElementById('fReq').onsubmit=function(e){e.preventDefault();var f=this,b=f.querySelector('.btn'),em=f.email.value.trim();
+ if(!f.name.value.trim()||!f.company.value.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){say('gMsg','err',t('form'));return}
+ b.disabled=true;say('gMsg','wait',t('wait'));
+ post('/_gate/request',f).then(function(r){b.disabled=false;if(!r.ok){say('gMsg','err',t(r.why));return}
+  if(r.r==='partner'){tab('p');document.getElementById('pe').value=em;say('pMsg','wait',t('partner').replace('{e}',em));return}
+  say('gMsg','ok',t(r.r==='pending'?'pending':'sent').replace('{e}',em));b.hidden=true})
+  .catch(function(){b.disabled=false;say('gMsg','err',t('down'))})};
+if(/[?&]expired=1/.test(location.search)){var x=document.getElementById('expMsg');x.hidden=false;tab('g');}
+apply();
+})();
+</script>
+</body>
+</html>

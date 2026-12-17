@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Deima Travels Partners · Sign in</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bebas-neue@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/700.css">
+<style>
+/* Same brand as the partner site: logo navy and royal blue on sky white; Bebas Neue + DM Sans. */
+:root{--bg:#F3F8FD;--ink:#10224A;--soft:#4A5A7A;--navy:#0B2B6B;--deep:#071E4A;--blue:#1E5BD8;--sky:#7CC4FA;--line:#DCE8F6;--ok:#127A4A;--warn:#B4630A}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:16px/1.55 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--deep)}
+.wrap{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.art{position:relative;overflow:hidden;color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:space-between;
+ background:radial-gradient(900px 500px at 20% 110%,rgba(30,91,216,.55),transparent 60%),radial-gradient(700px 420px at 90% -10%,rgba(124,196,250,.35),transparent 60%),linear-gradient(160deg,#0B2B6B,#071E4A 70%)}
+.art::after{content:"";position:absolute;right:-120px;bottom:-140px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(124,196,250,.25);box-shadow:0 0 0 60px rgba(124,196,250,.05),0 0 0 120px rgba(124,196,250,.035)}
+.brand{font:400 30px/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.08em}.brand small{display:block;font:700 11px "DM Sans";letter-spacing:.32em;color:var(--sky);margin-top:6px}
+.art h1{font:400 clamp(48px,6vw,84px)/.92 "Bebas Neue",Impact,sans-serif;letter-spacing:.02em;margin:0 0 18px}
+.art p{max-width:30em;color:#C9D7F0;margin:0}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:#C9D7F0}.facts b{display:block;font:400 30px/1 "Bebas Neue";color:#fff;letter-spacing:.04em}
+.side{background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:40px clamp(20px,5vw,64px)}
+.lang{align-self:flex-end;display:flex;gap:4px;margin-bottom:28px;flex-wrap:wrap}.lang button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;font:700 12.5px "DM Sans";color:var(--soft);cursor:pointer}.lang button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 30px 60px -40px rgba(7,30,74,.5);max-width:460px;width:100%;align-self:center}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--bg);border-radius:14px;padding:4px;margin-bottom:22px}
+.tabs button{border:0;background:none;border-radius:11px;padding:10px 8px;font:700 14px "DM Sans";color:var(--soft);cursor:pointer}.tabs button[aria-selected=true]{background:#fff;color:var(--navy);box-shadow:0 2px 8px rgba(7,30,74,.12)}
+h2{font:400 34px/1 "Bebas Neue";letter-spacing:.03em;margin:0 0 6px;color:var(--navy)}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+input,select{width:100%;min-height:48px;border:1px solid #C9D6EA;border-radius:12px;padding:10px 14px;font:inherit;color:var(--ink);background:#fff}
+input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.code{letter-spacing:.35em;font-weight:700;font-size:20px;text-align:center;text-transform:uppercase}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;margin-top:18px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:700 16px "DM Sans";cursor:pointer}
+.btn.line{background:#fff;color:var(--navy);border:1px solid #C9D6EA}
+.note{font-size:13px;color:var(--soft);margin:14px 0 0}
+.steps{display:grid;gap:8px;margin:4px 0 6px;padding:0;list-style:none;counter-reset:s}.steps li{display:flex;gap:10px;font-size:14px;color:var(--soft)}.steps li::before{counter-increment:s;content:counter(s);flex:none;width:22px;height:22px;border-radius:50%;background:var(--bg);color:var(--navy);font:700 12px/22px "DM Sans";text-align:center}
+.status{border-radius:14px;padding:12px 14px;font-size:14px;margin-top:14px}.status.ok{background:#E8F6EF;color:var(--ok)}.status.wait{background:#FFF4E5;color:var(--warn)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+[hidden]{display:none!important}
+/* the 24-hour bar shown on top of the partner site */
+.demoLabel{font:700 11px "DM Sans";letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:34px 0 8px;text-align:center}
+.timer{max-width:460px;width:100%;align-self:center;display:flex;align-items:center;gap:12px;background:var(--deep);color:#fff;border-radius:16px;padding:10px 14px;font-size:14px}
+.timer b{font:400 24px/1 "Bebas Neue";letter-spacing:.06em;color:var(--sky);font-variant-numeric:tabular-nums}
+.timer .bar{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.15);overflow:hidden}.timer .bar i{display:block;height:100%;width:62%;background:linear-gradient(90deg,var(--sky),var(--blue))}
+.timer a{color:#fff;font-weight:700;white-space:nowrap}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}.art{padding:28px 22px;min-height:auto}.art h1{font-size:46px}.facts{display:none}.side{padding:24px 16px 40px}.lang{align-self:center}}
+@media (prefers-reduced-motion:no-preference){.card{animation:in .6s cubic-bezier(.2,.7,.2,1)}@keyframes in{from{opacity:0;transform:translateY(14px)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="art" aria-label="Deima Travels Partners">
+    <div class="brand">DEIMA TRAVELS<small>Partner site</small></div>
+    <div>
+      <h1>Your ground partner<br>in Sri Lanka</h1>
+      <p>Net rates, eight ready-to-sell tours, photo kits and the trip builder — for travel agencies and tour operators we work with.</p>
+      <div class="facts"><div><b>8</b>ready-to-sell tours</div><div><b>5</b>languages</div><div><b>24 h</b>guest pass</div></div>
+    </div>
+    <p style="font-size:13px;color:#8FA6CF">Private site · not listed on search engines</p>
+  </section>
+
+  <section class="side">
+    <div class="lang" role="group" aria-label="Language"><button aria-pressed="true">EN</button><button>한국어</button><button>日本語</button><button>Dansk</button><button>עברית</button></div>
+
+    <div class="card">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-t="p">I’m a partner</button>
+        <button role="tab" aria-selected="false" data-t="g">Get a 24-hour pass</button>
+      </div>
+
+      <!-- Partner sign-in: no timer -->
+      <div data-v="p">
+        <h2>Partner sign-in</h2>
+        <p class="sub">Use the e-mail you registered with and the partner code Deima Travels sent you.</p>
+        <label for="pe">Registered e-mail</label><input id="pe" type="email" placeholder="you@agency.com" autocomplete="email">
+        <label for="pc">Partner code</label><input id="pc" class="code" placeholder="••••••••" maxlength="8" autocomplete="one-time-code">
+        <button class="btn" type="button">Open the partner site</button>
+        <p class="note">Lost your code? Write to the partner desk and we’ll send a new one.</p>
+      </div>
+
+      <!-- Guest: request, then enter the code staff send -->
+      <div data-v="g" hidden>
+        <h2>24-hour guest pass</h2>
+        <p class="sub">Not a partner yet? Tell us who you are. Once our team approves, we e-mail you a code that opens the full site for 24 hours.</p>
+        <ol class="steps"><li>Send this short request</li><li>Our partner desk approves it (usually within a working day)</li><li>Enter the code from the e-mail — the 24 hours start then</li></ol>
+        <div class="row2"><div><label for="gn">Your name</label><input id="gn" autocomplete="name"></div><div><label for="ga">Agency / company</label><input id="ga" autocomplete="organization"></div></div>
+        <label for="ge">Work e-mail</label><input id="ge" type="email" autocomplete="email">
+        <div class="row2"><div><label for="gc">Country</label><input id="gc" autocomplete="country-name"></div><div><label for="gw">Website (optional)</label><input id="gw" type="url"></div></div>
+        <button class="btn" type="button">Request a 24-hour pass</button>
+        <div class="status wait">✓ Request sent. We’ll e-mail <b>you@agency.com</b> as soon as it is approved.</div>
+        <button class="btn line" type="button">I already have a code</button>
+      </div>
+    </div>
+
+    <p class="demoLabel">After a guest signs in · bar at the top of the partner site</p>
+    <div class="timer" role="timer"><span>Guest pass</span><b>14:52:08</b><span class="bar" aria-hidden="true"><i></i></span><a href="#">Become a partner</a></div>
+    <p class="note" style="text-align:center;max-width:460px;align-self:center">When the 24 hours end, the site locks again and the guest can ask for a new pass. Partners never see this bar.</p>
+  </section>
+</div>
+<script>
+document.querySelectorAll('[role=tab]').forEach(function(b){b.onclick=function(){document.querySelectorAll('[role=tab]').forEach(function(x){x.setAttribute('aria-selected',x===b)});document.querySelectorAll('[data-v]').forEach(function(v){v.hidden=v.getAttribute('data-v')!==b.getAttribute('data-t')})}});
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.lang button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})}});
+</script>
+</body>
+</html>
